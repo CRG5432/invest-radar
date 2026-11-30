@@ -1,0 +1,75 @@
+{
+  "date": "2026-11-30",
+  "title": "Nvidia mit Rekordzahlen, aber Aktien und Kreditmarkt bleiben nervös",
+  "summary": "Nvidia hat für das dritte Quartal 115,8 Mrd. USD Umsatz gemeldet und für das nächste Quartal noch mehr in Aussicht gestellt. Trotzdem liegen Chip-Aktien und die Schuldner-Firmen (Oracle, CoreWeave) weit unter ihren Höchstständen, und die US-Zinsen stehen nahe 5 %. Die Erkenntnis: Die Verkäufer der Schaufeln verdienen glänzend, der Druck sitzt bei denen, die auf Kredit bauen.",
+  "stimmung": "gelb",
+  "stimmung_text": "Gewinne der Ausrüster sind riesig, doch Zinsen und Kreditstress dämpfen die Stimmung",
+  "themen": [
+    {
+      "titel": "Nvidia: Umsatz mehr als verdoppelt, Ausblick noch höher",
+      "text": "Nvidia meldete für das Quartal bis Ende Oktober 115,8 Mrd. USD Umsatz, 103 % mehr als vor einem Jahr. Das Rechenzentrum-Geschäft machte 107,6 Mrd. USD aus. Für das nächste Quartal erwartet die Firma rund 130 Mrd. USD, ohne China-Geschäft. Es war laut Berichten die erste Telefonkonferenz mit Finanzchefin Colette Kress als Interims-Chefin nach dem Rücktritt von Jensen Huang; diese Angabe stammt aus einer Zusammenfassung, nicht aus der Firmenmitteilung selbst. Das ist das Cisco-Muster: Der Ausrüster verdient am Bau, solange die Kunden bauen.",
+      "bauer": ["Hyperscaler (Microsoft, Google, Amazon, Meta)", "Oracle, CoreWeave und andere Neocloud-Firmen, teils auf Kredit"],
+      "profiteure": ["Nvidia, TSMC und weitere Zulieferer (aktuell)", "Spätere Nutzer, falls Rechenleistung billiger wird"],
+      "quellen": [
+        { "titel": "Nvidia: Ergebnisse Q3 Geschäftsjahr 2027", "url": "https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-Announces-Financial-Results-for-Third-Quarter-Fiscal-2027/" },
+        { "titel": "Guru3D: Nvidia Q3 FY2027", "url": "https://www.guru3d.com/story/nvidia-q3-fy2027-usd-1158-billion-revenue-data-center-usd-1076-billion-usd-130-billion-q4/" }
+      ]
+    },
+    {
+      "titel": "Schulden für Rechenzentren: Oracle und CoreWeave unter Druck",
+      "text": "Oracle hat laut Berichten allein für Partner-Rechenzentren rund 72 Mrd. USD Schulden zusammengestellt, darunter 16,3 Mrd. USD für einen Standort in Michigan. CoreWeave nimmt weiter Kredite auf, unter anderem eine 7,5-Mrd.-Linie unter Führung von Blackstone und ein durch Chips besichertes Darlehen. Berichte nennen zudem, dass US-Banken bei Oracle-Rechenzentren zurückhaltender werden und Kreditausfallversicherungen teurer werden. Die genauen Daten dieser Meldungen konnte ich nicht alle bestätigen. Im Datensystem liegen Oracle und CoreWeave rund 57 % bzw. 68 % unter ihrem Hoch, das passt zum Bild von Kreditstress.",
+      "bauer": ["Oracle, CoreWeave, Meta und xAI über Zweckgesellschaften", "Kreditgeber wie Blackstone und Anleihefonds"],
+      "profiteure": ["Besitzer von Strom, Netz, Land und Kühlung, deren Wert auch nach einem Crash bleibt", "Spätere Käufer günstiger Rechenkapazität"],
+      "quellen": [
+        { "titel": "Webull: Oracle, CoreWeave und die KI-Finanzierung", "url": "https://www.webull.com/news/15599659975181312" },
+        { "titel": "The Next Web: Oracle und die Finanzierung in Michigan", "url": "https://thenextweb.com/news/oracle-data-centre-16-billion-financing-stargate" },
+        { "titel": "Longbridge: 120 Mrd. USD ausserhalb der Bilanz", "url": "https://longbridge.com/news/270721000" }
+      ]
+    },
+    {
+      "titel": "Kreisgeschäfte: Nvidia stützt seine Kunden mit Garantien",
+      "text": "Nvidia gibt laut Data Center Knowledge Kreditgarantien von rund 118 Mrd. USD für Rechenzentren seiner Kunden, rund 4,25 Gigawatt über neun Standorte. Dazu kommt die Absichtserklärung zur Investition in OpenAI, die an Chipkäufe geknüpft sein soll. Wenn der Chip-Verkäufer das Risiko seiner Kunden mitträgt, ist ein Teil der Nachfrage von Nvidia selbst finanziert. Das ist kein Beweis für eine Blase, aber genau das Muster, das 2000 bei Telekomausrüstern vorkam.",
+      "bauer": ["Nvidia (Garantien)", "OpenAI und Neocloud-Kunden"],
+      "profiteure": ["Nvidia, solange die Kunden zahlen können", "Strom- und Netzanbieter, die unabhängig vom Chip-Lieferanten gebraucht werden"],
+      "quellen": [
+        { "titel": "Data Center Knowledge: Nvidia und 118 Mrd. USD Garantien", "url": "https://www.datacenterknowledge.com/data-center-chips/nvidia-ai-surge-comes-with-118-billion-in-guarantees" },
+        { "titel": "Bisnow: Nvidia-Zahlen lassen Blasenfrage offen", "url": "https://www.bisnow.com/news/national/data-center-capital-markets/nvidias-earnings-show-continued-ai-boom-but-leave-bubble-questions-unanswered-131989" }
+      ]
+    },
+    {
+      "titel": "Zinsen nahe 5 %: Gegenwind für Kredit-Bauer",
+      "text": "Die US-Rendite für 10-jährige Anleihen liegt laut Datensystem bei 4,94 %. Schwab rechnet mit einer Zinserhöhung der US-Notenbank im Dezember und einer weiteren Anfang 2027; die Rendite hatte im Oktober kurz die 5 % berührt. Hohe Zinsen verteuern Schulden für Rechenzentren und drücken Bewertungen von Wachstumsaktien. Aktuelle Marktpreise für den Dezember-Entscheid konnte ich nicht bestätigen.",
+      "bauer": ["Kreditnehmer mit variablen oder auslaufenden Krediten"],
+      "profiteure": ["Firmen mit viel eigenem Geld (Microsoft, Alphabet, Amazon)", "Sparer mit kurzen Laufzeiten"],
+      "quellen": [
+        { "titel": "24/7 Wall St: Schwabs Zinsprognose und Märkte", "url": "https://247wallst.com/cards/schwab-s-house-view-has-the-fed-still-hiking-which-reprices-nvda-podcast-episode-01m7a5q62vnjradn30kbejxxak" }
+      ]
+    }
+  ],
+  "warnzeichen": [
+    { "name": "Überkapazität (GPU-Mietpreise)", "status": "gruen", "text": "Ein nicht bestätigter Bericht nennt steigende Mietpreise für H100- und A100-Chips im Jahr 2026. Nvidia meldet weiter ausverkaufte Nachfrage. Keine Zeichen von Überangebot gefunden." },
+    { "name": "Schulden für Rechenzentren", "status": "rot", "text": "Oracle und CoreWeave liegen im Schnitt rund 62 % unter ihrem Hoch. Berichte nennen zweistellige Milliardenkredite und Zweckgesellschaften ausserhalb der Bilanz." },
+    { "name": "Investitionen vs. KI-Umsätze", "status": "gelb", "text": "Nvidia-Umsatz wächst um 103 %, doch die Endkunden-Umsätze der KI-Firmen sind deutlich kleiner als die Bauausgaben. Die Lücke ist weiter offen." },
+    { "name": "Kreisgeschäfte", "status": "gelb", "text": "Garantien von rund 118 Mrd. USD und die OpenAI-Absichtserklärung zeigen, dass Nvidia einen Teil seiner Nachfrage mitfinanziert." },
+    { "name": "Zinsen & Geldpolitik", "status": "rot", "text": "10-Jahres-Rendite bei 4,94 %, Berichte erwarten eine Zinserhöhung im Dezember. Das ist Gegenwind für schuldenfinanziertes Bauen." }
+  ],
+  "ideen": [
+    {
+      "titel": "Strom, Netz und Kühlung als Boden",
+      "text": "Rechenzentren brauchen Strom und Kühlung, egal welche Firma am Ende gewinnt. Anbieter wie ABB, Vertiv oder Energieversorger könnten auch nach einem Chip-Zyklus gebraucht werden. Gegenargument: Vertiv liegt rund 52 % unter dem Hoch, auch dieser Bereich ist vom Hype abhängig.",
+      "horizont": "2–5 Jahre",
+      "risiko": "mittel"
+    },
+    {
+      "titel": "Nutzer der billigen Rechenleistung",
+      "text": "Wie Google und Netflix von billiger Glasfaser profitierten, könnten Firmen profitieren, die KI günstig einkaufen statt sie zu bauen. Das sind breit gestreute Software- und Dienstleistungsfirmen, am einfachsten über den Welt-ETF. Gegenargument: Heute ist die Rechenleistung noch knapp und teuer, der Effekt kommt nur bei Überangebot.",
+      "horizont": "3–5 Jahre",
+      "risiko": "mittel"
+    }
+  ],
+  "andere_richtungen": [
+    { "titel": "US-Zinsen und Franken", "text": "Steigende US-Zinsen belasten Aktienbewertungen weltweit. Der Dollar kostet aktuell 0,84 CHF; ein schwächerer Dollar mindert den Ertrag von US-Anlagen für Schweizer Anleger." },
+    { "titel": "China und Exportkontrollen", "text": "Nvidia rechnet in seinem Ausblick mit null China-Umsatz im Rechenzentrum-Geschäft. Politische Entscheide bleiben ein Risiko für Chip-Aktien." }
+  ],
+  "fuer_dich": "Weitermachen wie bisher: 60 % Welt-ETF, 40 % KI-Wette, monatlich sparen. Die KI-Wette ist im Moment schwankend (Chip-ETF rund 36 % unter dem Hoch), das ist für langfristiges Sparen eher ein günstigerer Einstieg als ein Alarmzeichen. Eine Anpassung ist nur nötig, wenn dich ein weiterer Rückgang nervös macht."
+}
