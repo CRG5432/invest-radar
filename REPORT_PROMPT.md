@@ -11,9 +11,16 @@ Um 2000 verlegten Telekomfirmen auf Kredit weltweit Glasfaser. Cisco verkaufte d
 - Gibt es Kreisgeschäfte, etwa Nvidia investiert in Kunden, die dann Nvidia-Chips kaufen?
 - Andere Richtungen ausserhalb von KI: Zinsen, Energie, Rohstoffe, Regulierung, Schweiz und CHF, Geopolitik (Taiwan, Exportkontrollen).
 
+## Sparsam arbeiten (wichtig)
+- Lies **nur** `docs/brief.json` (kompakte Zusammenfassung). **Nicht** `docs/data.json` öffnen, die Datei ist gross.
+- Lies vom Archiv nur `docs/reports/index.json` und höchstens den letzten Bericht, um Wiederholungen zu vermeiden.
+- Höchstens **5 Web-Suchen** und höchstens **2 Seitenabrufe** (WebFetch). Meist reichen die Suchergebnisse.
+- Nicht im Repo herumsuchen. Alles Nötige steht hier.
+- Schreib die Datei in einem Durchgang, ohne Entwürfe.
+
 ## Ablauf
-1. Lies `docs/data.json`: aktuelle Kurse, Thermometer und News, die das System bereits gesammelt hat.
-2. Recherchiere im Web die wichtigsten Entwicklungen der letzten 7 Tage zu den Themen oben. Nutze seriöse Quellen wie Reuters, Bloomberg, FT, WSJ, CNBC, NZZ, Handelszeitung oder Firmenmitteilungen.
+1. Lies `docs/brief.json`: Thermometer, Kursveränderungen und aktuelle Schlagzeilen.
+2. Recherchiere im Web gezielt die 3–4 wichtigsten Entwicklungen der letzten 7 Tage (Budget siehe oben). Nutze seriöse Quellen wie Reuters, Bloomberg, FT, WSJ, CNBC, NZZ, Handelszeitung oder Firmenmitteilungen.
 3. Schreib den Bericht als JSON nach `docs/reports/JJJJ-MM-TT.json` (heutiges Datum).
 4. Ergänze `docs/reports/index.json` vorne um `{"date": "JJJJ-MM-TT", "file": "JJJJ-MM-TT.json", "title": "..."}`.
 5. Committe mit der Nachricht `Wochenbericht JJJJ-MM-TT` und pushe auf `main`.
@@ -29,7 +36,7 @@ Um 2000 verlegten Telekomfirmen auf Kredit weltweit Glasfaser. Cisco verkaufte d
   "themen": [
     {
       "titel": "…",
-      "text": "3–5 Sätze, einfach erklärt, ohne Fachjargon (oder Fachwörter kurz erklären)",
+      "text": "Max. 4 Sätze, einfach erklärt, ohne Fachjargon (oder Fachwörter kurz erklären)",
       "bauer": ["Wer baut oder zahlt"],
       "profiteure": ["Wer davon später profitieren könnte"],
       "quellen": [{ "titel": "Reuters: …", "url": "https://…" }]
@@ -53,7 +60,7 @@ Um 2000 verlegten Telekomfirmen auf Kredit weltweit Glasfaser. Cisco verkaufte d
 ```
 
 ## Regeln
-- 3–5 Themen, 2–4 Ideen, 1–3 andere Richtungen.
+- Genau 3 Themen (je max. 4 Sätze), 2 Ideen, 1–2 andere Richtungen, 5 Warnzeichen (je 1–2 Sätze). Kurz und klar.
 - Nur Fakten, die du in Quellen gefunden hast. Bei Themen immer Quellen-Links angeben.
 - Ideen sind Denkanstösse und keine Kaufbefehle. Nenne immer auch das Gegenargument.
 - Nicht reisserisch. Wenn wenig passiert ist, sag das ehrlich.

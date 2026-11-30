@@ -277,6 +277,15 @@ def main():
         "extra": {t: quotes[t] for t in cfg.get("indicators_extra", []) if t in quotes},
     }
     OUT.write_text(json.dumps(data, ensure_ascii=False, indent=1), encoding="utf-8")
+    # Kompakte Fassung für den Wochenbericht (spart Tokens): nur Zahlen und Schlagzeilen
+    brief = {
+        "stand": data["generated"][:16],
+        "thermometer": {i["name"]: f'{i["value"]} ({i["light"]})' for i in data["indicators"]},
+        "auffaellig": alerts,
+        "kurse": {g["name"]: {i["name"]: {k: (i["q"] or {}).get(k) for k in ("d1", "w1", "m1", "ytd", "fromHigh")} for i in g["items"]} for g in groups},
+        "schlagzeilen": {t["name"]: [f'{n["title"]} ({n["source"]})' for n in t["news"][:4]] for t in themes},
+    }
+    (ROOT / "docs" / "brief.json").write_text(json.dumps(brief, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
     missing = [t for t in dict.fromkeys(tickers) if t not in quotes]
     print(f"OK: {len(quotes)} Kurse, {sum(len(t['news']) for t in themes)} Themen-News. Fehlend: {missing}")
 
