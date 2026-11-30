@@ -7,6 +7,8 @@ import json
 import re
 import sys
 import time
+import http.cookiejar
+import urllib.error
 import urllib.parse
 import urllib.request
 import xml.etree.ElementTree as ET
@@ -17,7 +19,13 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 CONFIG = ROOT / "config" / "watchlist.json"
 OUT = ROOT / "docs" / "data.json"
-UA = "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124 Safari/537.36"
+UA = "Mozilla/5.0"  # ausführliche Browser-Kennungen bekommen bei Yahoo 429
+
+
+JAR = http.cookiejar.CookieJar()
+OPENER = urllib.request.build_opener(urllib.request.HTTPCookieProcessor(JAR))
+CRUMB = None
+YAHOO_FAILS = 0  # aufeinanderfolgende Yahoo-Fehler; ab 4 wird Yahoo für diesen Lauf übersprungen
 
 
 def get(url, tries=3):
@@ -25,13 +33,28 @@ def get(url, tries=3):
     for i in range(tries):
         try:
             req = urllib.request.Request(url, headers={"User-Agent": UA, "Accept-Language": "de-CH,de;q=0.9,en;q=0.8"})
-            with urllib.request.urlopen(req, timeout=25) as r:
+            with OPENER.open(req, timeout=20) as r:
                 return r.read()
         except Exception as e:  # noqa: BLE001
             last = e
-            wait = 8 * (i + 1) if "429" in str(e) else 1.5 * (i + 1)
-            time.sleep(wait)
+            if isinstance(e, urllib.error.HTTPError) and e.code in (401, 403, 404):
+                break
+            time.sleep(3 * (i + 1) if "429" in str(e) else 1.5 * (i + 1))
     raise last
+
+
+def yahoo_session():
+    """Cookie + Crumb holen (wie es der Yahoo-Webauftritt macht); hilft gegen 401/429 auf Cloud-IPs."""
+    global CRUMB
+    try:
+        OPENER.open(urllib.request.Request("https://fc.yahoo.com", headers={"User-Agent": UA}), timeout=15).read()
+    except Exception:  # noqa: BLE001  (antwortet mit 404, setzt aber das Cookie)
+        pass
+    try:
+        CRUMB = get("https://query2.finance.yahoo.com/v1/test/getcrumb", tries=2).decode().strip() or None
+    except Exception as e:  # noqa: BLE001
+        print(f"  ! Crumb: {e}", file=sys.stderr)
+    print(f"Yahoo-Session: {'mit' if CRUMB else 'ohne'} Crumb")
 
 
 def pct(a, b):
@@ -41,17 +64,25 @@ def pct(a, b):
 
 
 def quote(ticker):
+    global YAHOO_FAILS
+    if YAHOO_FAILS >= 4:
+        return None
     q = urllib.parse.quote(ticker)
+    extra = f"&crumb={urllib.parse.quote(CRUMB)}" if CRUMB else ""
     data = None
-    for host in ("query1", "query2"):
+    for host in ("query2", "query1"):
         try:
-            raw = get(f"https://{host}.finance.yahoo.com/v8/finance/chart/{q}?range=1y&interval=1d")
+            raw = get(f"https://{host}.finance.yahoo.com/v8/finance/chart/{q}?range=1y&interval=1d{extra}", tries=2)
             data = json.loads(raw)["chart"]["result"][0]
             break
         except Exception as e:  # noqa: BLE001
             print(f"  ! {ticker} via {host}: {e}", file=sys.stderr)
     if not data:
+        YAHOO_FAILS += 1
+        if YAHOO_FAILS == 4:
+            print("  ! Yahoo blockiert – restliche Kurse aus letztem Stand", file=sys.stderr)
         return None
+    YAHOO_FAILS = 0
     meta = data["meta"]
     ts = data.get("timestamp") or []
     closes = (data.get("indicators", {}).get("quote") or [{}])[0].get("close") or []
@@ -192,6 +223,7 @@ def main():
             old.update({k: {"q": v} for k, v in prev.get("extra", {}).items()})
         except Exception:  # noqa: BLE001
             pass
+    yahoo_session()
     tickers = [i["t"] for g in cfg["groups"] for i in g["items"]] + cfg.get("indicators_extra", [])
     quotes = {}
     for t in dict.fromkeys(tickers):
