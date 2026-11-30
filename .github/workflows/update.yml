@@ -1,0 +1,39 @@
+name: Daten aktualisieren
+
+on:
+  schedule:
+    # Mo–Fr: vor Börsenstart Europa, Mittag, nach US-Schluss (UTC)
+    - cron: "15 6 * * 1-5"
+    - cron: "0 12 * * 1-5"
+    - cron: "30 21 * * 1-5"
+    # Wochenende: einmal (Krypto & News)
+    - cron: "0 9 * * 0,6"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Kurse und News holen
+        run: python -u scripts/fetch.py
+      - name: Speichern
+        run: |
+          git config user.name "invest-radar-bot"
+          git config user.email "invest-radar-bot@users.noreply.github.com"
+          git add docs/data.json
+          git diff --cached --quiet && exit 0
+          git commit -m "Daten $(date -u +%Y-%m-%dT%H:%MZ)"
+          git pull --rebase --autostash
+          git push

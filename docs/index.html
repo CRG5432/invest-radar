@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="de-CH">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Invest-Radar</title>
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><circle cx='16' cy='16' r='14' fill='%230f766e'/><path d='M7 21l6-6 4 4 8-9' stroke='white' stroke-width='3' fill='none' stroke-linecap='round' stroke-linejoin='round'/></svg>">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <div class="wrap top-in">
+    <div>
+      <h1>Invest-Radar</h1>
+      <p class="sub" id="stand">Lade Daten …</p>
+    </div>
+    <nav>
+      <a href="#thermo">Thermometer</a>
+      <a href="#bericht">Wochenbericht</a>
+      <a href="#plan">Plan</a>
+      <a href="#watch">Watchlist</a>
+      <a href="#themen">Themen</a>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap">
+  <div id="alerts"></div>
+
+  <section id="thermo">
+    <h2>Markt-Thermometer</h2>
+    <p class="lead">Fünf Signale, die zeigen, wie heiss die KI-Party gerade ist. Lauter Grün heisst nicht «kaufen» und Rot nicht «verkaufen». Sie zeigen nur, wo wir gerade im Zyklus stehen.</p>
+    <div class="grid thermo" id="indicators"></div>
+  </section>
+
+  <section id="bericht">
+    <h2>Wochenbericht</h2>
+    <div id="report" class="card report"><p class="muted">Noch kein Bericht vorhanden. Der erste kommt mit der wöchentlichen Analyse.</p></div>
+    <details class="archive" id="archive-wrap" hidden>
+      <summary>Frühere Berichte</summary>
+      <ul id="archive"></ul>
+    </details>
+  </section>
+
+  <section id="plan">
+    <h2>Dein Sparplan</h2>
+    <div class="card plan">
+      <div class="plan-ctl">
+        <label for="betrag">Pro Monat</label>
+        <input type="range" id="betrag" min="50" max="500" step="10" value="150">
+        <output id="betrag-out">150 CHF</output>
+      </div>
+      <div class="plan-ctl">
+        <label for="anteil">Anteil KI-Wette</label>
+        <input type="range" id="anteil" min="0" max="60" step="5" value="40">
+        <output id="anteil-out">40 %</output>
+      </div>
+      <div class="bar" aria-hidden="true"><span class="bar-kern" id="bar-kern"></span><span class="bar-ki" id="bar-ki"></span></div>
+      <div class="plan-split">
+        <div><span class="dot kern"></span><b id="kern-chf"></b> Kern, z.&nbsp;B. <i>Vanguard FTSE All-World (VWRL)</i></div>
+        <div><span class="dot ki"></span><b id="ki-chf"></b> KI-Wette, z.&nbsp;B. <i>Xtrackers AI &amp; Big Data (XAIX)</i></div>
+      </div>
+      <div class="plan-proj" id="proj"></div>
+      <p class="fine">Hochrechnung mit angenommenen 6 % pro Jahr für den Kern und 9 % für die KI-Wette. Das sind reine Annahmen. Die Realität schwankt stark und kann auch Verluste bringen.</p>
+    </div>
+    <details class="card muster">
+      <summary>Das Glasfaser-Muster: worauf dieser Radar achtet</summary>
+      <div class="muster-grid">
+        <div><h4>1990er bis 2000</h4><p>Telekomfirmen verlegen auf Kredit weltweit Glasfaser. Cisco verkauft die Ausrüstung und wird zur wertvollsten Firma der Welt.</p></div>
+        <div><h4>2000 bis 2002</h4><p>Es gibt viel mehr Leitung als Nachfrage. Global Crossing und WorldCom gehen pleite, Cisco fällt um 85 %.</p></div>
+        <div><h4>Danach</h4><p>Die Glasfaser liegt spottbillig herum. Google, Amazon und Netflix bauen darauf ihr Geschäft auf.</p></div>
+        <div><h4>Heute</h4><p>Nvidia ist das neue Cisco, die Rechenzentren sind die neue Glasfaser. Die Frage lautet: Wer nutzt später die billige Rechenleistung?</p></div>
+      </div>
+    </details>
+  </section>
+
+  <section id="watch">
+    <h2>Watchlist</h2>
+    <div class="seg" role="tablist" id="range-seg">
+      <button data-k="d1">1 Tag</button><button data-k="w1">1 Woche</button><button data-k="m1" class="on">1 Monat</button><button data-k="ytd">Seit Jan.</button><button data-k="y1">1 Jahr</button>
+    </div>
+    <div id="groups"></div>
+  </section>
+
+  <section id="themen">
+    <h2>Themen im Blick</h2>
+    <div class="grid themes" id="themes"></div>
+  </section>
+
+  <footer>
+    <p>Keine Anlageberatung. Kurse von Yahoo Finance, oft mit Verzögerung. News von Google News. Die Wochenberichte schreibt Claude, und sie können Fehler enthalten.</p>
+  </footer>
+</main>
+
+<dialog id="dlg"><div id="dlg-body"></div><form method="dialog"><button class="close">Schliessen</button></form></dialog>
+<script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,253 @@
+#!/usr/bin/env python3
+"""Holt Kurse (Yahoo Finance) und News (Google News RSS) und schreibt docs/data.json.
+
+Nur Standardbibliothek, damit es lokal und in GitHub Actions ohne Installation läuft.
+"""
+import json
+import re
+import sys
+import time
+import urllib.parse
+import urllib.request
+import xml.etree.ElementTree as ET
+from datetime import datetime, timezone
+from email.utils import parsedate_to_datetime
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parent.parent
+CONFIG = ROOT / "config" / "watchlist.json"
+OUT = ROOT / "docs" / "data.json"
+UA = "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124 Safari/537.36"
+
+
+def get(url, tries=3):
+    last = None
+    for i in range(tries):
+        try:
+            req = urllib.request.Request(url, headers={"User-Agent": UA, "Accept-Language": "de-CH,de;q=0.9,en;q=0.8"})
+            with urllib.request.urlopen(req, timeout=25) as r:
+                return r.read()
+        except Exception as e:  # noqa: BLE001
+            last = e
+            wait = 8 * (i + 1) if "429" in str(e) else 1.5 * (i + 1)
+            time.sleep(wait)
+    raise last
+
+
+def pct(a, b):
+    if a is None or b in (None, 0):
+        return None
+    return round((a / b - 1) * 100, 2)
+
+
+def quote(ticker):
+    q = urllib.parse.quote(ticker)
+    data = None
+    for host in ("query1", "query2"):
+        try:
+            raw = get(f"https://{host}.finance.yahoo.com/v8/finance/chart/{q}?range=1y&interval=1d")
+            data = json.loads(raw)["chart"]["result"][0]
+            break
+        except Exception as e:  # noqa: BLE001
+            print(f"  ! {ticker} via {host}: {e}", file=sys.stderr)
+    if not data:
+        return None
+    meta = data["meta"]
+    ts = data.get("timestamp") or []
+    closes = (data.get("indicators", {}).get("quote") or [{}])[0].get("close") or []
+    series = [(t, c) for t, c in zip(ts, closes) if c is not None]
+    if len(series) < 2:
+        return None
+    price = meta.get("regularMarketPrice") or series[-1][1]
+    vals = [c for _, c in series]
+    # letzten Wert durch Live-Preis ersetzen, falls neuer
+    vals[-1] = price
+
+    def back(days):
+        cutoff = series[-1][0] - days * 86400
+        for t, c in reversed(series):
+            if t <= cutoff:
+                return c
+        return vals[0]
+
+    year_start = datetime(datetime.now(timezone.utc).year, 1, 1, tzinfo=timezone.utc).timestamp()
+    ytd_base = next((c for t, c in reversed(series) if t < year_start), vals[0])
+    hi = max(vals)
+    ma200 = sum(vals[-200:]) / len(vals[-200:])
+    # Sparkline: ca. 60 Punkte
+    step = max(1, len(vals) // 60)
+    spark = [round(v, 4) for v in vals[::step]]
+    if spark[-1] != round(vals[-1], 4):
+        spark.append(round(vals[-1], 4))
+    return {
+        "price": round(price, 4),
+        "currency": meta.get("currency"),
+        "longName": meta.get("longName") or meta.get("shortName"),
+        "d1": pct(vals[-1], vals[-2]),
+        "w1": pct(vals[-1], back(7)),
+        "m1": pct(vals[-1], back(30)),
+        "m3": pct(vals[-1], back(91)),
+        "ytd": pct(vals[-1], ytd_base),
+        "y1": pct(vals[-1], vals[0]),
+        "fromHigh": pct(vals[-1], hi),
+        "vsMa200": pct(vals[-1], ma200),
+        "spark": spark,
+        "asOf": datetime.fromtimestamp(meta.get("regularMarketTime") or series[-1][0], timezone.utc).isoformat(),
+    }
+
+
+def news(query, days=3, limit=6, lang="en"):
+    params = {"q": f"{query} when:{days}d"}
+    if lang == "de":
+        params.update(hl="de", gl="CH", ceid="CH:de")
+    else:
+        params.update(hl="en-US", gl="US", ceid="US:en")
+    url = "https://news.google.com/rss/search?" + urllib.parse.urlencode(params)
+    try:
+        root = ET.fromstring(get(url))
+    except Exception as e:  # noqa: BLE001
+        print(f"  ! News '{query}': {e}", file=sys.stderr)
+        return []
+    out, seen = [], set()
+    for it in root.iter("item"):
+        title = (it.findtext("title") or "").strip()
+        src = (it.findtext("source") or "").strip()
+        if src and title.endswith(" - " + src):
+            title = title[: -len(src) - 3]
+        key = re.sub(r"\W+", "", title.lower())[:60]
+        if not title or key in seen:
+            continue
+        seen.add(key)
+        try:
+            when = parsedate_to_datetime(it.findtext("pubDate")).astimezone(timezone.utc).isoformat()
+        except Exception:  # noqa: BLE001
+            when = None
+        out.append({"title": title, "link": it.findtext("link"), "source": src, "date": when})
+    out.sort(key=lambda n: n["date"] or "", reverse=True)
+    return out[:limit]
+
+
+def light(value, green, red, reverse=False):
+    """Ampel: green/red sind Schwellen. reverse=True heisst: tiefer Wert ist schlecht."""
+    if value is None:
+        return "grau"
+    if not reverse:
+        return "gruen" if value < green else ("rot" if value >= red else "gelb")
+    return "gruen" if value > green else ("rot" if value <= red else "gelb")
+
+
+def indicators(q):
+    vix, tnx, smh, ndx = q.get("^VIX"), q.get("^TNX"), q.get("SMH"), q.get("^NDX")
+    orcl, crwv = q.get("ORCL"), q.get("CRWV")
+    out = []
+    if vix:
+        v = vix["price"]
+        out.append({
+            "id": "vix", "name": "Angst-Barometer (VIX)", "value": f"{v:.1f}",
+            "light": light(v, 18, 28),
+            "explain": "Wie nervös die Börse ist. Unter 18 ruhig, über 28 Panik. Panik ist oft eine Kaufgelegenheit für Langfristige.",
+        })
+    if smh:
+        v = smh["vsMa200"]
+        st = "gruen" if v is not None and v < 15 else ("rot" if v is not None and v >= 35 else "gelb")
+        if v is not None and v < -10:
+            st = "gelb"
+        out.append({
+            "id": "hype", "name": "KI-Hype-Thermometer", "value": f"{v:+.0f} %" if v is not None else "–",
+            "light": st,
+            "explain": "Abstand der Chip-Aktien (SMH) zu ihrem 200-Tage-Schnitt. Über +35 % ist der Markt überhitzt, unter −10 % kühlt der Hype ab.",
+        })
+    if ndx:
+        v = ndx["fromHigh"]
+        out.append({
+            "id": "dd", "name": "Tech-Rückgang vom Hoch", "value": f"{v:.1f} %" if v is not None else "–",
+            "light": light(v, -5, -15, reverse=True),
+            "explain": "Wie weit der Nasdaq-100 unter seinem 1-Jahres-Hoch liegt. Ab −15 % spricht man von einer echten Korrektur.",
+        })
+    if tnx:
+        v = tnx["price"]
+        out.append({
+            "id": "zins", "name": "US-Zins 10 Jahre", "value": f"{v:.2f} %",
+            "light": light(v, 4.0, 4.75),
+            "explain": "Je höher, desto teurer werden Kredite, vor allem für Rechenzentren auf Pump. Hohe Zinsen haben 2000 die Blase mit platzen lassen.",
+        })
+    credit = [x["fromHigh"] for x in (orcl, crwv) if x and x.get("fromHigh") is not None]
+    if credit:
+        v = sum(credit) / len(credit)
+        out.append({
+            "id": "kredit", "name": "KI-Kredit-Stress", "value": f"{v:.0f} %",
+            "light": light(v, -20, -45, reverse=True),
+            "explain": "Durchschnittlicher Rückgang vom Hoch bei Oracle und CoreWeave, die stark auf Schulden bauen. Fallen sie stark, ist das das «Global-Crossing-Signal».",
+        })
+    return out
+
+
+def main():
+    cfg = json.loads(CONFIG.read_text(encoding="utf-8"))
+    old = {}
+    if OUT.exists():
+        try:
+            prev = json.loads(OUT.read_text(encoding="utf-8"))
+            old = {i["t"]: i for g in prev.get("groups", []) for i in g["items"]}
+            old.update({k: {"q": v} for k, v in prev.get("extra", {}).items()})
+        except Exception:  # noqa: BLE001
+            pass
+    tickers = [i["t"] for g in cfg["groups"] for i in g["items"]] + cfg.get("indicators_extra", [])
+    quotes = {}
+    for t in dict.fromkeys(tickers):
+        print(f"Kurs {t}")
+        r = quote(t)
+        if not r and (old.get(t) or {}).get("q"):
+            r = {**old[t]["q"], "stale": True}
+            print(f"  -> alte Werte für {t}")
+        if r:
+            quotes[t] = r
+        time.sleep(0.6)
+
+    groups = []
+    for g in cfg["groups"]:
+        items = []
+        for i in g["items"]:
+            q = quotes.get(i["t"])
+            n = []
+            if g["id"] not in ("markt",):
+                print(f"News {i['name']}")
+                n = news(f"\"{i['name']}\"", days=4, limit=4) or (old.get(i["t"]) or {}).get("news", [])
+                time.sleep(0.3)
+            items.append({**i, "q": q, "news": n})
+        groups.append({k: g[k] for k in ("id", "name", "desc")} | {"items": items})
+
+    themes = []
+    for th in cfg["themes"]:
+        print(f"Thema {th['name']}")
+        lang = "de" if th["id"] == "ch" else "en"
+        themes.append({"id": th["id"], "name": th["name"], "news": news(th["q"], days=5, limit=6, lang=lang)})
+        time.sleep(0.3)
+
+    alerts = []
+    for g in groups:
+        for i in g["items"]:
+            q = i["q"]
+            if not q or q["d1"] is None:
+                continue
+            lim = 8 if i["t"] == "BTC-USD" else 5
+            if abs(q["d1"]) >= lim:
+                alerts.append({"t": i["t"], "name": i["name"], "d1": q["d1"]})
+            elif q["w1"] is not None and abs(q["w1"]) >= 12:
+                alerts.append({"t": i["t"], "name": i["name"], "w1": q["w1"]})
+
+    data = {
+        "generated": datetime.now(timezone.utc).isoformat(timespec="seconds"),
+        "indicators": indicators(quotes),
+        "alerts": alerts,
+        "groups": groups,
+        "themes": themes,
+        "extra": {t: quotes[t] for t in cfg.get("indicators_extra", []) if t in quotes},
+    }
+    OUT.write_text(json.dumps(data, ensure_ascii=False, indent=1), encoding="utf-8")
+    missing = [t for t in dict.fromkeys(tickers) if t not in quotes]
+    print(f"OK: {len(quotes)} Kurse, {sum(len(t['news']) for t in themes)} Themen-News. Fehlend: {missing}")
+
+
+if __name__ == "__main__":
+    main()

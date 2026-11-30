@@ -1,0 +1,87 @@
+{
+  "groups": [
+    {
+      "id": "kern",
+      "name": "Kern (60 %)",
+      "desc": "Breit gestreut. Das Fundament, das über Jahre einfach mitwächst.",
+      "items": [
+        { "t": "VWRL.SW", "name": "Vanguard FTSE All-World", "note": "Rund 3'700 Firmen weltweit, in CHF an der SIX handelbar" },
+        { "t": "SPICHA.SW", "name": "UBS Core SPI", "note": "Schweizer Gesamtmarkt als Beimischung" }
+      ]
+    },
+    {
+      "id": "ki-etf",
+      "name": "KI-Wette (40 %)",
+      "desc": "Branchen-ETFs: ganze Branche statt Einzelwette.",
+      "items": [
+        { "t": "XAIX.SW", "name": "Xtrackers AI & Big Data", "note": "KI-Software und -Hardware, in CHF an der SIX" },
+        { "t": "SEMI.SW", "name": "iShares Global Semiconductors", "note": "Chipfirmen weltweit, an der SIX (USD)" }
+      ]
+    },
+    {
+      "id": "bauer",
+      "name": "KI-Bauer (die «Ciscos» von heute)",
+      "desc": "Verkaufen Schaufeln und Ausrüstung. Profitieren vom Bau-Boom, leiden zuerst, wenn er stoppt.",
+      "items": [
+        { "t": "NVDA", "name": "Nvidia", "note": "KI-Chips, Marktführer" },
+        { "t": "TSM", "name": "TSMC", "note": "Fertigt fast alle modernen Chips" },
+        { "t": "ASML", "name": "ASML", "note": "Einziger Hersteller der modernsten Chip-Belichtungsmaschinen" },
+        { "t": "AVGO", "name": "Broadcom", "note": "Eigene KI-Chips für Google & Co., Netzwerk" },
+        { "t": "AMD", "name": "AMD", "note": "Nvidia-Konkurrent" }
+      ]
+    },
+    {
+      "id": "hyperscaler",
+      "name": "Rechenzentrums-Bauer (die «Glasfaser-Verleger»)",
+      "desc": "Investieren hunderte Milliarden in Rechenzentren. Hier entscheidet sich, ob die Rechnung aufgeht.",
+      "items": [
+        { "t": "MSFT", "name": "Microsoft", "note": "Azure, beteiligt an OpenAI" },
+        { "t": "GOOGL", "name": "Alphabet", "note": "Google Cloud, Gemini, beteiligt an Anthropic" },
+        { "t": "AMZN", "name": "Amazon", "note": "AWS, beteiligt an Anthropic" },
+        { "t": "META", "name": "Meta", "note": "Riesige Investitionen ohne Cloud-Verkauf" }
+      ]
+    },
+    {
+      "id": "kredit",
+      "name": "KI auf Kredit (Frühwarnsystem)",
+      "desc": "Bauen mit viel Schulden. Fallen diese stark, ist das ein Warnzeichen wie 2000 bei Global Crossing.",
+      "items": [
+        { "t": "ORCL", "name": "Oracle", "note": "Hohe Schulden für Rechenzentren (OpenAI-Deal)" },
+        { "t": "CRWV", "name": "CoreWeave", "note": "Vermietet GPUs, stark kreditfinanziert" }
+      ]
+    },
+    {
+      "id": "danach",
+      "name": "Strom & Netz (bleibt nützlich, auch wenn es kippt)",
+      "desc": "Wie die Glasfaser 2000: Infrastruktur, die auch nach einem Crash gebraucht wird.",
+      "items": [
+        { "t": "ABBN.SW", "name": "ABB", "note": "Elektrifizierung, Stromnetz, Schweizer Firma" },
+        { "t": "ENR.DE", "name": "Siemens Energy", "note": "Turbinen und Netztechnik" },
+        { "t": "VRT", "name": "Vertiv", "note": "Kühlung und Strom für Rechenzentren" }
+      ]
+    },
+    {
+      "id": "markt",
+      "name": "Markt allgemein",
+      "desc": "Zum Einordnen.",
+      "items": [
+        { "t": "^SSMI", "name": "SMI", "note": "Schweizer Leitindex" },
+        { "t": "^GSPC", "name": "S&P 500", "note": "500 grösste US-Firmen" },
+        { "t": "^NDX", "name": "Nasdaq-100", "note": "US-Tech" },
+        { "t": "BTC-USD", "name": "Bitcoin", "note": "Risikoappetit (und dein Krypto)" },
+        { "t": "USDCHF=X", "name": "USD/CHF", "note": "Dollar in Franken: wichtig für US-Aktien" }
+      ]
+    }
+  ],
+  "indicators_extra": ["^VIX", "^TNX", "SMH"],
+  "themes": [
+    { "id": "blase", "name": "KI-Blase?", "q": "\"AI bubble\" OR \"KI-Blase\"" },
+    { "id": "capex", "name": "Investitionen der Tech-Riesen", "q": "hyperscaler capex data center spending" },
+    { "id": "schulden", "name": "Rechenzentren auf Kredit", "q": "data center debt financing AI bonds" },
+    { "id": "gpu", "name": "GPU-Mietpreise & Überkapazität", "q": "GPU rental prices OR \"GPU glut\" OR \"compute overcapacity\"" },
+    { "id": "kreis", "name": "Kreisgeschäfte", "q": "Nvidia invests customer \"circular\" AI deals" },
+    { "id": "strom", "name": "Strom für KI", "q": "AI data center power grid electricity demand" },
+    { "id": "anwender", "name": "Wer verdient mit KI?", "q": "AI adoption revenue enterprise software profit" },
+    { "id": "ch", "name": "Schweizer Börse", "q": "SMI Börse Zürich" }
+  ]
+}
