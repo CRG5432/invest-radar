@@ -9,6 +9,7 @@ Um 2000 verlegten Telekomfirmen auf Kredit weltweit Glasfaser. Cisco verkaufte d
 - Wer profitiert, wenn das Gebaute später billig wird?
 - Welche Infrastruktur bleibt auch nach einem Crash nützlich (Strom, Netz, Kühlung)?
 - Gibt es Kreisgeschäfte, etwa Nvidia investiert in Kunden, die dann Nvidia-Chips kaufen?
+- Defensive Bereiche als Gegengewicht: Gesundheit (Pharma, Medtech, Abnehmspritzen) und Alltagskonsum. Wie entwickeln sie sich, wenn KI schwächelt?
 - Andere Richtungen ausserhalb von KI: Zinsen, Energie, Rohstoffe, Regulierung, Schweiz und CHF, Geopolitik (Taiwan, Exportkontrollen).
 
 ## Sparsam arbeiten (wichtig)

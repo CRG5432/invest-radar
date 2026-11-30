@@ -22,7 +22,7 @@ let THEME = 0;
 const RANGE_LBL = { d1: "1 Tag", w1: "1 Woche", m1: "1 Monat", ytd: "seit Januar", y1: "1 Jahr" };
 const RANGE_SCALE = { d1: 4, w1: 8, m1: 15, ytd: 35, y1: 50 };
 const LIGHT_TXT = { gruen: "ruhig", gelb: "aufpassen", rot: "angespannt", grau: "unbekannt" };
-const SHORT = { "Vanguard FTSE All-World": "All-World", "UBS Core SPI": "SPI", "Xtrackers AI & Big Data": "KI-ETF", "iShares Global Semiconductors": "Chip-ETF", "Siemens Energy": "Siemens En.", "USD/CHF": "USD/CHF" };
+const SHORT = { "Vanguard FTSE All-World": "All-World", "UBS Core SPI": "SPI", "Xtrackers AI & Big Data": "KI-ETF", "iShares Global Semiconductors": "Chip-ETF", "Siemens Energy": "Siemens En.", "Xtrackers World Health Care": "Health-ETF", "Xtrackers World Consumer Staples": "Konsum-ETF", "Johnson & Johnson": "J&J", "Procter & Gamble": "P&G", "Zurich Insurance": "Zurich", "USD/CHF": "USD/CHF" };
 // Positionen der Ampel-Skala (0 = ruhig, 1 = angespannt), damit der Punkt auf dem Balken sitzt
 const SCALE = {
   vix: (v) => (v - 10) / 30,
