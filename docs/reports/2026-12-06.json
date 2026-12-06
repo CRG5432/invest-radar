@@ -1,0 +1,65 @@
+{
+  "date": "2026-12-06",
+  "title": "OpenAI-Umsatzsorgen lösen KI-Ausverkauf aus, Defensive halten",
+  "summary": "Ein Bericht über stockende OpenAI-Umsätze schickte am 4. Dezember Chip-Aktien und die Kredit-Bauer Oracle und CoreWeave deutlich nach unten. Gesundheit, Alltagskonsum und der SMI hielten sich dagegen nahe ihren Höchstständen. Die Erkenntnis: Der Druck sitzt weiter bei denen, die auf die Zahlungsfähigkeit eines einzelnen Grosskunden wetten.",
+  "stimmung": "gelb",
+  "stimmung_text": "Ausverkauf bei KI-Werten, breite Märkte und Defensive stabil",
+  "themen": [
+    {
+      "titel": "OpenAI-Umsatz stockt, KI-Aktien fallen",
+      "text": "Laut einem Bericht, der sich auf das Wall Street Journal beruft, lag OpenAIs Umsatztempo im November knapp 20 % unter dem internen Ziel fürs vierte Quartal. Am 4. Dezember fielen daraufhin laut Datensystem Nvidia um 7,8 %, Oracle um 9,4 % und CoreWeave um 12,2 %. Oracle und CoreWeave vermieten Rechenleistung an OpenAI und sind besonders abhängig. Es ist schon der dritte solche Bericht dieses Jahres; eine offizielle Stellungnahme von OpenAI habe ich nicht gefunden.",
+      "bauer": ["OpenAI (Kunde)", "Oracle und CoreWeave (bauen Kapazität, teils auf Kredit)"],
+      "profiteure": ["Hyperscaler mit viel eigenem Geld, falls Rechenleistung billiger wird", "Spätere Nutzer günstiger Kapazität"],
+      "quellen": [
+        { "titel": "Winbuzzer: AI Stocks Fall as OpenAI Trails 2026 Revenue Target", "url": "https://winbuzzer.com/2026/12/04/ai-stocks-fall-as-openai-reportedly-trails-revenue-target-xcxwbn/" },
+        { "titel": "Stocktwits: NVDA, CRWV, ORCL, AMD, AVGO plunge after OpenAI report", "url": "https://stocktwits.com/news-articles/markets/equity/nvda-crwv-orcl-amd-avgo-stocks-plunge-after-report-says-open-ai-trails-internal-sales-target/cN54V1bR9rW" }
+      ]
+    },
+    {
+      "titel": "GPU-Mieten: gemischtes Bild",
+      "text": "Berichte nennen einen Rückgang der Mehrjahres-Mietpreise für Nvidia-Chips um 20 bis 40 %, ein Marktindex fiel Ende November rund 9 % vom Hoch. Andere Messreihen zeigen für B200-Chips eine Erholung bis Ende November. Die Quellen sind zweitrangig und widersprüchlich, die 30–40 %-Zahl ist nicht bestätigt. Ein klares Überangebot lässt sich daraus noch nicht ableiten, es ist aber ein Punkt zum Beobachten.",
+      "bauer": ["Neocloud-Firmen wie CoreWeave", "Kreditgeber hinter den Chip-Käufen"],
+      "profiteure": ["Firmen, die Rechenleistung mieten statt bauen"],
+      "quellen": [
+        { "titel": "FourWeekMBA: GPU Rents: Down 30-40% or Up 28%?", "url": "https://fourweekmba.com/ai-gpu-rents-down-30-40-or-up-28-two-records-checked/" },
+        { "titel": "Crypto Briefing: Blackwell Ultra GPU rental prices", "url": "https://cryptobriefing.com/blackwell-ultra-gpu-rental-prices-record-high/" }
+      ]
+    },
+    {
+      "titel": "Zinsen: Erhöhung im Dezember erwartet",
+      "text": "Die 10-jährige US-Rendite lag laut CNBC am 2. Dezember über 5 %. Für die Sitzung der US-Notenbank nächste Woche wird laut Newsquawk eine Erhöhung um 0,25 Prozentpunkte allgemein erwartet. Ein schwacher Arbeitsmarktbericht am 4. Dezember senkte die Wetten auf weitere Erhöhungen 2027 etwas; die Deutung ist aber uneinheitlich. Hohe Zinsen verteuern Kredite für Rechenzentren.",
+      "bauer": ["Kreditnehmer unter den KI-Bauern"],
+      "profiteure": ["Firmen mit eigenem Geld", "Sparer mit kurzen Laufzeiten"],
+      "quellen": [
+        { "titel": "MarketWatch: Bond traders betting on more Fed rate hikes beyond December", "url": "https://www.morningstar.com/news/marketwatch/2026113055/bond-traders-are-betting-on-more-fed-rate-hikes-beyond-december" },
+        { "titel": "Newsquawk: Treasury wrap", "url": "https://www.newsquawk.com/headlines/treasury-wrap-t-note-futures-h7-settles-12-ticks-higher-at-105-28" }
+      ]
+    }
+  ],
+  "warnzeichen": [
+    { "name": "Überkapazität (GPU-Mietpreise)", "status": "gelb", "text": "Mehrjahres-Mieten sollen um 20–40 % gefallen sein, andere Indizes erholten sich. Unbestätigt und widersprüchlich." },
+    { "name": "Schulden für Rechenzentren", "status": "rot", "text": "Oracle liegt rund 61 %, CoreWeave rund 65 % unter dem Hoch; am 4. Dezember fielen beide erneut stark. Der Kredit-Stress-Indikator steht im roten Bereich." },
+    { "name": "Investitionen vs. KI-Umsätze", "status": "rot", "text": "OpenAIs Umsatztempo soll rund 20 % unter dem Ziel liegen, während die Bauausgaben weiterlaufen. Die Lücke wächst eher." },
+    { "name": "Kreisgeschäfte", "status": "gelb", "text": "Keine neuen Fakten diese Woche. Die Abhängigkeit von OpenAI als Grosskunde der Chip-Lieferkette bleibt der heikle Punkt." },
+    { "name": "Zinsen & Geldpolitik", "status": "rot", "text": "10-Jahres-Rendite um 5 %, eine Zinserhöhung im Dezember gilt als erwartet." }
+  ],
+  "ideen": [
+    {
+      "titel": "Defensive als Gegengewicht",
+      "text": "Gesundheit (Roche, Novartis, Lonza) und Alltagskonsum liegen nahe ihren Höchstständen, während Chip-Werte fallen. Sie könnten in einer KI-Schwäche stabilisieren. Gegenargument: Sie sind bereits stark gestiegen (rund 25 % seit Jahresbeginn), und bei steigenden Zinsen können auch sie unter Druck geraten.",
+      "horizont": "1–3 Jahre",
+      "risiko": "tief"
+    },
+    {
+      "titel": "Wer Rechenleistung nach einem Preisrutsch nutzt",
+      "text": "Fallen die Mieten weiter, profitieren Firmen, die KI einkaufen statt bauen, ähnlich wie Google und Netflix bei billiger Glasfaser. Das lässt sich breit über den Welt-ETF abbilden. Gegenargument: Noch ist unklar, ob die Preise wirklich nachhaltig fallen oder nur kurz schwanken.",
+      "horizont": "2–5 Jahre",
+      "risiko": "mittel"
+    }
+  ],
+  "andere_richtungen": [
+    { "titel": "Dollar und Franken", "text": "USD/CHF stieg im letzten Monat um rund 4 %. Das stützt US-Anlagen in CHF kurzfristig, doch Währungsschwankungen können Erträge in beide Richtungen verändern." },
+    { "titel": "Stromnetze und Regulierung", "text": "Der Netzbetreiber PJM und britische Politiker prüfen den Strombedarf von Rechenzentren. Regulierung könnte den Ausbau bremsen oder verteuern." }
+  ],
+  "fuer_dich": "Weitermachen wie bisher: 60 % Welt-ETF, 40 % KI-Wette. Der Chip-ETF liegt rund 36 % unter dem Hoch, das ist bei langfristigem Sparen eher ein günstigerer Einstieg als ein Alarm. Eine Anpassung lohnt sich nur, wenn dich ein grösserer Anteil schwankender Werte nervös macht."
+}
