@@ -127,6 +127,75 @@ def quote(ticker):
     }
 
 
+def fundamentals(ticker):
+    """Kennzahlen aus Yahoo quoteSummary. Gibt None zurück, wenn nichts kommt."""
+    if YAHOO_FAILS >= 4:
+        return None
+    q = urllib.parse.quote(ticker)
+    extra = f"&crumb={urllib.parse.quote(CRUMB)}" if CRUMB else ""
+    url = f"https://query2.finance.yahoo.com/v10/finance/quoteSummary/{q}?modules=summaryDetail,defaultKeyStatistics,financialData,quoteType{extra}"
+    try:
+        res = json.loads(get(url, tries=2))["quoteSummary"]["result"][0]
+    except Exception as e:  # noqa: BLE001
+        print(f"  ! Kennzahlen {ticker}: {e}", file=sys.stderr)
+        return None
+    flat = {}
+    for mod in res.values():
+        for k, v in (mod or {}).items():
+            if isinstance(v, dict) and "raw" in v:
+                flat[k] = v["raw"]
+    r = lambda v, d=1: None if v is None else round(v, d)  # noqa: E731
+    pc = lambda v: None if v is None else round(v * 100, 1)  # noqa: E731
+    etf = (res.get("quoteType") or {}).get("quoteType") in ("ETF", "MUTUALFUND")
+    f = {
+        "etf": etf,
+        "kgv": r(flat.get("trailingPE")),
+        "fkgv": r(flat.get("forwardPE")),
+        "peg": r(flat.get("pegRatio"), 2),
+        "umsatz": pc(flat.get("revenueGrowth")),
+        "gewinnW": pc(flat.get("earningsGrowth")),
+        "marge": pc(flat.get("profitMargins")),
+        "schulden": r(flat.get("debtToEquity"), 0),
+        "fcf": flat.get("freeCashflow"),
+        "asOf": datetime.now(timezone.utc).isoformat(timespec="seconds"),
+    }
+    if not etf:
+        f.update(rate(f))
+    return f
+
+
+def rate(f):
+    """Vier Ampeln und Gesamturteil. Bewusst einfache Faustregeln."""
+    c = {}
+    u = f["umsatz"]
+    c["wachstum"] = ("grau", "keine Daten") if u is None else (
+        ("gruen" if u >= 10 else "gelb" if u >= 0 else "rot"), f"Umsatz {u:+.0f} % zum Vorjahr")
+    m = f["marge"]
+    c["gewinn"] = ("grau", "keine Daten") if m is None else (
+        ("gruen" if m >= 15 else "gelb" if m >= 5 else "rot"), f"Verlust ({m:.0f} % Marge)" if m < 0 else f"{m:.0f} Rp. Gewinn pro Franken")
+    peg, k = f["peg"], f["fkgv"] or f["kgv"]
+    if peg is not None and peg > 0:
+        c["bewertung"] = ("gruen" if peg <= 1.5 else "gelb" if peg <= 3 else "rot",
+                          f"PEG {peg:.1f}" + (f" · KGV {k:.0f}" if k else ""))
+    elif k is not None and k > 0:
+        c["bewertung"] = ("gruen" if k <= 20 else "gelb" if k <= 35 else "rot", f"KGV {k:.0f}")
+    else:
+        c["bewertung"] = ("rot" if m is not None and m < 0 else "grau", "kein Gewinn, kein KGV" if m is not None and m < 0 else "keine Daten")
+    d, fcf = f["schulden"], f["fcf"]
+    if fcf is not None and fcf < 0:
+        c["finanzen"] = ("rot", "gibt mehr aus, als reinkommt")
+    elif d is None:
+        c["finanzen"] = ("grau" if fcf is None else "gruen", "Cashflow positiv" if fcf else "keine Daten")
+    else:
+        c["finanzen"] = ("gruen" if d <= 100 else "gelb" if d <= 200 else "rot",
+                         f"Schulden {d:.0f} % des Eigenkapitals")
+    pts = {"gruen": 2, "gelb": 1, "rot": 0}
+    known = [v[0] for v in c.values() if v[0] != "grau"]
+    score = round(sum(pts[x] for x in known) / (2 * len(known)) * 100) if len(known) >= 3 else None
+    urteil = None if score is None else "gut" if score >= 75 and "rot" not in known else "schwach" if score < 45 else "gemischt"
+    return {"checks": {k: {"l": v[0], "txt": v[1]} for k, v in c.items()}, "score": score, "urteil": urteil}
+
+
 def news(query, days=3, limit=6, lang="en"):
     params = {"q": f"{query} when:{days}d"}
     if lang == "de":
@@ -236,6 +305,18 @@ def main():
             quotes[t] = r
         time.sleep(0.6)
 
+    # Kennzahlen ändern sich nur mit den Quartalszahlen: einmal pro Tag reicht
+    funds = {}
+    for t in dict.fromkeys(i["t"] for g in cfg["groups"] if g["id"] != "markt" for i in g["items"]):
+        prev = (old.get(t) or {}).get("f")
+        fresh = prev and prev.get("asOf") and (datetime.now(timezone.utc) - datetime.fromisoformat(prev["asOf"])).total_seconds() < 20 * 3600
+        if fresh:
+            funds[t] = prev
+            continue
+        print(f"Kennzahlen {t}")
+        funds[t] = fundamentals(t) or prev
+        time.sleep(0.6)
+
     groups = []
     for g in cfg["groups"]:
         items = []
@@ -246,7 +327,7 @@ def main():
                 print(f"News {i['name']}")
                 n = news(f"\"{i['name']}\"", days=4, limit=4) or (old.get(i["t"]) or {}).get("news", [])
                 time.sleep(0.3)
-            items.append({**i, "q": q, "news": n})
+            items.append({**i, "q": q, "f": funds.get(i["t"]), "news": n})
         groups.append({k: g[k] for k in ("id", "name", "desc")} | {"items": items})
 
     themes = []
@@ -283,6 +364,7 @@ def main():
         "thermometer": {i["name"]: f'{i["value"]} ({i["light"]})' for i in data["indicators"]},
         "auffaellig": alerts,
         "kurse": {g["name"]: {i["name"]: {k: (i["q"] or {}).get(k) for k in ("d1", "w1", "m1", "ytd", "fromHigh")} for i in g["items"]} for g in groups},
+        "firmencheck": {i["name"]: f'{i["f"]["urteil"]} ({i["f"]["score"]})' for g in groups for i in g["items"] if (i.get("f") or {}).get("urteil")},
         "schlagzeilen": {t["name"]: [f'{n["title"]} ({n["source"]})' for n in t["news"][:4]] for t in themes},
     }
     (ROOT / "docs" / "brief.json").write_text(json.dumps(brief, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")

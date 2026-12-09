@@ -23,6 +23,7 @@
       <a href="#uebersicht">Übersicht</a>
       <a href="#bericht">Bericht</a>
       <a href="#watch">Watchlist</a>
+      <a href="#check">Firmen-Check</a>
       <a href="#news">News</a>
       <a href="#plan">Sparplan</a>
     </nav>
@@ -66,6 +67,22 @@
   <section id="watch">
     <div class="sec-hd"><h2>Watchlist</h2><span class="hint" id="range-lbl"></span></div>
     <div id="groups"></div>
+  </section>
+
+  <section id="check">
+    <div class="sec-hd"><h2>Firmen-Check</h2><span class="hint">Antippen für Details · einmal täglich aktualisiert</span></div>
+    <details class="card howto">
+      <summary>So liest du das</summary>
+      <div class="howto-grid">
+        <div><b>Wachstum</b><span>Wächst der Umsatz? Ab +10 % zum Vorjahr grün, Rückgang rot.</span></div>
+        <div><b>Gewinn</b><span>Wie viel bleibt vom Umsatz als Gewinn? Ab 15 Rp. pro Franken grün, Verlust rot.</span></div>
+        <div><b>Bewertung</b><span>Der Preis zählt nicht, das Verhältnis schon. KGV = Preis ÷ Gewinn pro Aktie. PEG = KGV ÷ Wachstum. PEG bis 1.5 grün, über 3 rot.</span></div>
+        <div><b>Finanzen</b><span>Schulden im Verhältnis zum Eigenkapital, und ob mehr Geld reinkommt als rausgeht.</span></div>
+      </div>
+      <p class="muted">Die Zahlen schauen zurück. Cisco hatte im Jahr 2000 auch beste Werte, kurz bevor die Aktie um 85 % fiel. Defensive Firmen (Nestlé, P&amp;G) wachsen langsam und schneiden beim PEG darum schlecht ab, sie sind aber fürs Gleichgewicht da. Banken und Versicherungen passen schlecht in dieses Raster.</p>
+    </details>
+    <div id="etf-kgv" class="etf-kgv"></div>
+    <div id="checks" class="wtable"></div>
   </section>
 
   <section id="news">
@@ -116,6 +133,7 @@
   <a href="#uebersicht"><svg viewBox="0 0 24 24"><path d="M4 13a8 8 0 0 1 16 0M12 13l4-4"/></svg>Lage</a>
   <a href="#bericht"><svg viewBox="0 0 24 24"><path d="M6 3h9l4 4v14H6zM9 12h7M9 16h7"/></svg>Bericht</a>
   <a href="#watch"><svg viewBox="0 0 24 24"><path d="M3 17l5-5 4 3 8-8"/></svg>Kurse</a>
+  <a href="#check"><svg viewBox="0 0 24 24"><path d="M9 12l2 2 4-4M12 3l7 3v6c0 4-3 7-7 9-4-2-7-5-7-9V6z"/></svg>Check</a>
   <a href="#news"><svg viewBox="0 0 24 24"><path d="M4 5h16v14H4zM8 9h8M8 13h5"/></svg>News</a>
   <a href="#plan"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="8"/><path d="M12 4v8h8"/></svg>Plan</a>
 </nav>

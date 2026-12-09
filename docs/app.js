@@ -151,6 +151,31 @@ function renderGroups() {
     </div>`).join("");
 }
 
+/* ---------- Firmen-Check ---------- */
+const CHECK_LBL = { wachstum: "Wachstum", gewinn: "Gewinn", bewertung: "Bewertung", finanzen: "Finanzen" };
+const URTEIL = { gut: "Gut in Form", gemischt: "Gemischt", schwach: "Schwach" };
+const URTEIL_L = { gut: "gruen", gemischt: "gelb", schwach: "rot" };
+function checkCells(f) {
+  return Object.keys(CHECK_LBL).map((k) => {
+    const c = f.checks?.[k] || { l: "grau", txt: "keine Daten" };
+    return `<div class="ck"><span class="lamp l-${esc(c.l)}"></span><span><small>${CHECK_LBL[k]}</small>${esc(c.txt)}</span></div>`;
+  }).join("");
+}
+function renderChecks() {
+  const all = [];
+  for (const g of DATA.groups) for (const i of g.items) if (i.f) all.push(i);
+  const etfs = all.filter((i) => i.f.etf && i.f.kgv != null);
+  $("#etf-kgv").innerHTML = etfs.length ? `<span class="hint">KGV der ETFs</span>` + etfs.map((i) =>
+    `<button class="chip" data-t="${esc(i.t)}">${esc(SHORT[i.name] || i.name)} <b>${i.f.kgv != null ? nf(i.f.kgv, 0) : "–"}</b></button>`).join("") : "";
+  const firms = all.filter((i) => !i.f.etf && i.f.score != null).sort((a, b) => b.f.score - a.f.score);
+  $("#checks").innerHTML = firms.length ? firms.map((i) => `
+    <div class="crow" data-t="${esc(i.t)}" tabindex="0">
+      <div class="nm"><b>${esc(i.name)}</b><small>${esc(i.t)}</small></div>
+      <span class="verdict v-${esc(i.f.urteil)}"><span class="lamp l-${URTEIL_L[i.f.urteil]}"></span>${URTEIL[i.f.urteil]}<small>${i.f.score}</small></span>
+      <div class="cks">${checkCells(i.f)}</div>
+    </div>`).join("") : `<p class="muted" style="padding:16px;margin:0">Noch keine Kennzahlen. Sie kommen mit der nächsten Aktualisierung.</p>`;
+}
+
 function newsList(items) {
   if (!items || !items.length) return `<p class="muted">Keine aktuellen Meldungen.</p>`;
   return `<ul class="news">${items.map((n) => `<li><a href="${esc(safeUrl(n.link))}" target="_blank" rel="noopener">${esc(n.title)}</a><span class="meta">${esc(n.source)} · ${ago(n.date)}</span></li>`).join("")}</ul>`;
@@ -180,8 +205,21 @@ function openItem(t) {
     <div class="bigspark">${spark(q.spark, 600, 140, 4)}</div>
     <div class="hint">12 Monate · Stand ${fmtDate(q.asOf)}</div>
     <div class="stats">${st("1 Woche", q.w1)}${st("1 Monat", q.m1)}${st("3 Monate", q.m3)}${st("seit Jan.", q.ytd)}${st("1 Jahr", q.y1)}${st("vom Hoch", q.fromHigh)}${st("vs. 200-T.", q.vsMa200)}<div><small>Währung</small><b>${esc(q.currency || "–")}</b></div></div>
+    ${fundBlock(i.f)}
     <h3 style="margin:16px 0 8px">News</h3>${newsList(i.news)}`;
   $("#dlg").showModal();
+}
+
+function fundBlock(f) {
+  if (!f) return "";
+  const kv = (l, v) => `<div><small>${l}</small><b>${v}</b></div>`;
+  const n = (v, d = 1) => v == null ? "–" : nf(v, d);
+  const p = (v) => v == null ? "–" : pctTxt(v);
+  if (f.etf) return `<h3 style="margin:16px 0 8px">Kennzahlen</h3><div class="stats">${kv("KGV (Schnitt)", n(f.kgv, 0))}</div>
+    <p class="hint">Durchschnittliches KGV aller Firmen im ETF. Bei ETFs zählen Kosten, Inhalt und Streuung mehr.</p>`;
+  return `<h3 style="margin:16px 0 8px">Firmen-Check ${f.urteil ? `<span class="verdict v-${esc(f.urteil)}"><span class="lamp l-${URTEIL_L[f.urteil]}"></span>${URTEIL[f.urteil]}<small>${f.score}</small></span>` : ""}</h3>
+    <div class="cks cks-dlg">${checkCells(f)}</div>
+    <div class="stats">${kv("KGV", n(f.kgv, 0))}${kv("KGV erwartet", n(f.fkgv, 0))}${kv("PEG", n(f.peg, 2))}${kv("Umsatz-Wachstum", p(f.umsatz))}${kv("Gewinn-Wachstum", p(f.gewinnW))}${kv("Gewinnmarge", f.marge == null ? "–" : nf(f.marge, 0) + " %")}${kv("Schulden/Eigenk.", f.schulden == null ? "–" : nf(f.schulden, 0) + " %")}${kv("Stand", fmtDate(f.asOf, { day: "numeric", month: "short" }))}</div>`;
 }
 
 /* ---------- Sparplan ---------- */
@@ -296,7 +334,7 @@ async function init() {
     return;
   }
   $("#stand").textContent = "Stand " + fmtDate(DATA.generated);
-  renderTape(); renderOverview(); renderAlerts(); renderHeat(); renderGroups(); renderThemes();
+  renderTape(); renderOverview(); renderAlerts(); renderHeat(); renderGroups(); renderChecks(); renderThemes();
   $("#range-seg").addEventListener("click", (e) => { const k = e.target.closest("button")?.dataset.k; if (k) setRange(k); });
   $("#theme-chips").addEventListener("click", (e) => { const i = e.target.closest("[data-i]")?.dataset.i; if (i != null) { THEME = +i; renderThemes(); } });
   document.addEventListener("click", (e) => { const t = e.target.closest("[data-t]")?.dataset.t; if (t) openItem(t); });
