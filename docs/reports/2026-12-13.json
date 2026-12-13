@@ -1,0 +1,65 @@
+{
+  "date": "2026-12-13",
+  "title": "Nvidia will Chips nur noch vermieten, Fed erhöht die Zinsen, Broadcom glänzt",
+  "summary": "Die Fed hat die Zinsen um 0,25 Prozentpunkte erhöht und weitere Schritte signalisiert. Gleichzeitig wächst der Schuldenberg für KI-Rechenzentren, und Nvidia will neue Chips nur noch vermieten. Broadcom lieferte starke Zahlen, doch der Kreditmarkt bleibt das Frühwarnsystem Nummer eins.",
+  "stimmung": "gelb",
+  "stimmung_text": "Starke Firmenzahlen, aber steigende Zinsen und wachsende Schulden",
+  "themen": [
+    {
+      "titel": "Nvidia will Vera-Rubin-Chips nur vermieten",
+      "text": "Laut der schriftlichen Aussage von Konzernchef Jensen Huang vor einem US-Ausschuss will Nvidia komplette Systeme an regionale Cloud-Anbieter nur verleasen und selbst Eigentümer bleiben. Das bringt wiederkehrende Einnahmen, aber Nvidia bleibt auf Hardware sitzen, die mit der Zeit an Wert verliert. Eine Ratingagentur hat bereits Anleihen über rund 29,6 Mrd. USD bewertet, die auf einem Vera-Rubin-Leasing beruhen. Das ist ein Hinweis, dass der Chiphersteller mehr Finanzierungsrisiko trägt als früher.",
+      "bauer": ["Nvidia (als Vermieter)", "Regionale Cloud-Anbieter", "Anleihe-Investoren"],
+      "profiteure": ["Spätere Nutzer günstiger, gebrauchter Rechenleistung", "Stromnetz- und Kühlungsausrüster"],
+      "quellen": [
+        { "titel": "TradingView: Nvidia Plans Lease-Only Supply Model for Vera Rubin", "url": "https://www.tradingview.com/news/binance_news:8bc0a25fc094b:0-nvidia-plans-lease-only-supply-model-for-next-generation-vera-rubin-systems/" },
+        { "titel": "Tom's Hardware: Nvidia to lease advanced AI chips to regional cloud providers", "url": "https://www.tomshardware.com/tech-industry/big-tech/nvidia-to-tackle-chip-smuggling-by-leasing-advanced-ai-chips-to-regional-cloud-providers-rather-than-selling-them-end-to-end-compliance-business-model-means-nvidia-will-retain-ownership-of-chips-for-entire-useful-lifespan-starting-with-vera-rubin" }
+      ]
+    },
+    {
+      "titel": "1,9 Billionen USD neue Schulden für KI bis 2029",
+      "text": "Die Ratingagentur KBRA rechnet laut Bloomberg damit, dass sich die Welt in den nächsten drei Jahren rund 1,9 Billionen USD leiht, um den KI-Boom zu bezahlen. Das sind etwa 633 Mrd. USD pro Jahr. Das passt zum Glasfaser-Muster: Wer auf Kredit baut, ist bei Überkapazität am verwundbarsten. Unser KI-Kredit-Stress-Indikator steht entsprechend auf Rot.",
+      "bauer": ["Hyperscaler", "Oracle", "CoreWeave", "Anleihe- und Kreditgeber"],
+      "profiteure": ["Später: Firmen, die auf billiger Rechenleistung aufbauen", "Strom- und Netzbetreiber"],
+      "quellen": [
+        { "titel": "Bloomberg: AI Boom to Fuel $1.9 Trillion in Debt Through 2029, KBRA Says", "url": "https://www.bloomberg.com/news/articles/2026-12-08/ai-boom-to-fuel-1-9-trillion-in-debt-through-2029-kbra-says" },
+        { "titel": "FourWeekMBA: KBRA Sees $1.9 Trillion of AI Debt by 2029", "url": "https://fourweekmba.com/ai-kbra-sees-1-9-trillion-of-ai-debt-by-2029-633b-a-year/" }
+      ]
+    },
+    {
+      "titel": "Broadcom überzeugt, Texas zeigt Spekulation beim Strom",
+      "text": "Broadcom steigerte den Umsatz mit KI-Chips auf 22,3 Mrd. USD (+245 % zum Vorjahr) und hob das KI-Umsatzziel für 2027 von 115 auf 125 Mrd. USD an. Die Aktie stieg am Folgetag um etwa 6,5 %. In Texas haben Rechenzentrums-Projekte 177 Gigawatt Strom angefragt, 61 % davon ohne bekannten Endkunden. Die Netzbetreiberin ERCOT sagt selbst, dass die Zahl eine Obergrenze ist. Echte Nachfrage und spekulative Pläne liegen also weit auseinander.",
+      "bauer": ["Broadcom (Chips)", "Rechenzentrums-Entwickler in Texas"],
+      "profiteure": ["Stromnetz-Ausrüster (ABB, Siemens Energy)", "Betreiber von Kraftwerken"],
+      "quellen": [
+        { "titel": "Zacks: Broadcom Q4 Earnings Beat on AI Chip and Software Strength", "url": "https://www.zacks.com/stock/news/3043972/broadcom-q4-earnings-beat-on-ai-chip-and-software-strength" },
+        { "titel": "Data Phoenix: ERCOT tallies 177.4 GW in data center grid requests", "url": "https://dataphoenix.info/news/ercot-data-center-grid-requests-177-gw" }
+      ]
+    }
+  ],
+  "warnzeichen": [
+    { "name": "Überkapazität (GPU-Mietpreise)", "status": "gelb", "text": "GPU-Mietpreise gelten als neuer Gradmesser. Dass Nvidia selbst auf Vermietung umstellt, verschiebt das Restwertrisiko zu Nvidia." },
+    { "name": "Schulden für Rechenzentren", "status": "rot", "text": "KBRA erwartet 1,9 Billionen USD KI-Schulden bis 2029. CoreWeave liegt 70 % unter dem Hoch, Oracle rund 61 %." },
+    { "name": "Investitionen vs. KI-Umsätze", "status": "gelb", "text": "Broadcom zeigt echtes Umsatzwachstum bei KI-Chips. Die geplanten Ausgaben der grossen Tech-Firmen von rund 725 Mrd. USD für 2026 sind aber weiterhin riesig." },
+    { "name": "Kreisgeschäfte", "status": "gelb", "text": "Nvidia als Vermieter und Mitfinanzierer verstärkt die Verflechtung mit seinen Kunden. Neu ist, dass Anleihen direkt auf Nvidia-Leasing beruhen." },
+    { "name": "Zinsen & Geldpolitik", "status": "rot", "text": "Die Fed hat am 9. Dezember um 0,25 Prozentpunkte erhöht, laut Berichten sind zwei weitere Schritte 2027 signalisiert. Die 10-jährige US-Rendite schloss am Freitag bei 4,88 %." }
+  ],
+  "ideen": [
+    {
+      "titel": "Strom und Netz als Gewinner nach dem Boom",
+      "text": "Selbst wenn viele Rechenzentren nie gebaut werden, braucht es Netze, Transformatoren und Kraftwerke. Wie bei der Glasfaser bleibt die Infrastruktur nützlich, auch wenn die Betreiber scheitern. Gegenargument: Die Aktien (Vertiv, Siemens Energy) sind selbst stark gefallen und hängen am gleichen Boom-Sentiment.",
+      "horizont": "2–5 Jahre",
+      "risiko": "mittel"
+    },
+    {
+      "titel": "Billige Rechenleistung als Chance für Anwender",
+      "text": "Bei Überkapazität sinken die Preise für Rechenleistung. Firmen, die KI nutzen statt bauen, könnten davon profitieren, so wie Netflix und Google von der Glasfaser. Gegenargument: Welche Anwender gewinnen, ist heute kaum vorhersehbar, und viele werden scheitern.",
+      "horizont": "3–5 Jahre",
+      "risiko": "hoch"
+    }
+  ],
+  "andere_richtungen": [
+    { "titel": "Zinsen steigen wieder", "text": "Die Fed erhöht, die 10-jährige US-Rendite liegt bei 4,88 %. Das belastet teure Wachstumsaktien und kreditfinanzierte Projekte. Der starke USD (USD/CHF +3,6 % in einem Monat) erhöht für Schweizer Anleger zusätzlich das Währungsrisiko bei US-Anlagen." },
+    { "titel": "Defensive halten sich", "text": "Gesundheit und Alltagskonsum liegen nahe ihren Höchstständen (Healthcare-ETF -1,8 %, Konsum-ETF -1,4 % vom Hoch), während der Tech-Sektor 15,7 % unter seinem Hoch steht." }
+  ],
+  "fuer_dich": "Die KI-Wette ist mit -13 % bis -38 % vom Hoch (je nach ETF) deutlich gerutscht, der Welt-ETF liegt nur 5,5 % unter dem Hoch. Das ist kein Grund für Panik oder Umbau. Weitermachen mit 60/40, den Sparplan nicht unterbrechen und regelmässig nachkaufen."
+}
