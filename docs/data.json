@@ -1,10 +1,10 @@
 {
- "generated": "2026-12-18T12:34:54+00:00",
+ "generated": "2026-12-18T17:18:04+00:00",
  "indicators": [
   {
    "id": "vix",
    "name": "Angst-Barometer (VIX)",
-   "value": "20.7",
+   "value": "18.0",
    "light": "gelb",
    "explain": "Wie nervös die Börse ist. Unter 18 ruhig, über 28 Panik. Panik ist oft eine Kaufgelegenheit für Langfristige."
   },
@@ -18,70 +18,40 @@
   {
    "id": "dd",
    "name": "Tech-Rückgang vom Hoch",
-   "value": "-12.2 %",
+   "value": "-11.1 %",
    "light": "gelb",
    "explain": "Wie weit der Nasdaq-100 unter seinem 1-Jahres-Hoch liegt. Ab −15 % spricht man von einer echten Korrektur."
   },
   {
    "id": "zins",
    "name": "US-Zins 10 Jahre",
-   "value": "4.97 %",
+   "value": "4.98 %",
    "light": "rot",
    "explain": "Je höher, desto teurer werden Kredite, vor allem für Rechenzentren auf Pump. Hohe Zinsen haben 2000 die Blase mit platzen lassen."
   },
   {
    "id": "kredit",
    "name": "KI-Kredit-Stress",
-   "value": "-57 %",
+   "value": "-56 %",
    "light": "rot",
    "explain": "Durchschnittlicher Rückgang vom Hoch bei Oracle und CoreWeave, die stark auf Schulden bauen. Fallen sie stark, ist das das «Global-Crossing-Signal»."
   }
  ],
  "alerts": [
   {
-   "t": "NVDA",
-   "name": "Nvidia",
-   "d1": 11.75
-  },
-  {
-   "t": "TSM",
-   "name": "TSMC",
-   "d1": 7.1
-  },
-  {
-   "t": "ASML",
-   "name": "ASML",
-   "d1": 5.02
-  },
-  {
-   "t": "AVGO",
-   "name": "Broadcom",
-   "d1": 7.87
-  },
-  {
    "t": "AMD",
    "name": "AMD",
-   "d1": 11.6
-  },
-  {
-   "t": "GOOGL",
-   "name": "Alphabet",
-   "d1": 5.23
+   "w1": 22.15
   },
   {
    "t": "ORCL",
    "name": "Oracle",
-   "d1": 6.75
+   "w1": 24.32
   },
   {
    "t": "CRWV",
    "name": "CoreWeave",
-   "d1": 9.44
-  },
-  {
-   "t": "VRT",
-   "name": "Vertiv",
-   "d1": 5.08
+   "w1": 32.91
   }
  ],
  "groups": [
@@ -95,17 +65,17 @@
      "name": "Vanguard FTSE All-World",
      "note": "Rund 3'700 Firmen weltweit, in CHF an der SIX handelbar",
      "q": {
-      "price": 149.28,
+      "price": 151.24,
       "currency": "CHF",
       "longName": "Vanguard FTSE All-World UCITS ETF",
-      "d1": 0.2,
-      "w1": 0.69,
-      "m1": 1.06,
-      "m3": -2.12,
-      "ytd": 12.95,
-      "y1": 14.39,
-      "fromHigh": -4.86,
-      "vsMa200": 2.29,
+      "d1": 1.52,
+      "w1": 2.01,
+      "m1": 2.38,
+      "m3": -0.84,
+      "ytd": 14.44,
+      "y1": 15.89,
+      "fromHigh": -3.61,
+      "vsMa200": 3.63,
       "spark": [
        130.5,
        131.52,
@@ -170,9 +140,9 @@
        148.68,
        148.26,
        148.98,
-       149.28
+       151.24
       ],
-      "asOf": "2026-12-18T12:15:21+00:00"
+      "asOf": "2026-12-18T16:36:13+00:00"
      },
      "f": {
       "etf": true,
@@ -187,6 +157,12 @@
       "asOf": "2026-12-18T12:34:09+00:00"
      },
      "news": [
+      {
+       "title": "Vanguard's All-World ETF Holds Steady as Chip Optimism Outweighs Rate Fears",
+       "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPVk94d0tZV2JiOUYyN0hwdkJ3WHp4WHVHQVVQOEItWktIVFhqSEdyYm04dXFlWkhVYnUzbDV6UU5NWEhYaU5yQlJDcXoxb2RKYWhWZUhheFRPNlJlUDlRWEdLdXIzQXVLemVGUDRpOGdQNkp4NWJDTDhOLUVTeW5WZkdDQ1lDX3VvWkt3VjNmeXhWUklOVWFFVTFmOUtYalF1X1ZvY2FUSjFIN1dRZFFaeU9PRndDSTFBeWtQOXpualNRS1cxcjNKWmFNUXF1OFI5RXZGcFo5aVpHTXpUNVZOVQ?oc=5",
+       "source": "AD HOC NEWS",
+       "date": "2026-12-18T14:53:20+00:00"
+      },
       {
        "title": "Vanguard's All-World ETF Slips 0.4% as Micron's Cautious Outlook Checks Chip Stocks",
        "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOSUgxNkFSWXBCbDBfYmJYbnRCcG1nb2g2QnIzRU9jazZNbUZZNm45dkQ1ZU4wWUtORDk3bmY4YUtIZjFZbDd3OFdrdVMtbkRMWkQ4dTdmTk1MalViaTVrdUJpZTM2Qm9TTzRGZ281a3E0dW82ejhmRmlPQXNESGk3UmE3QjhrckNLTDhUWHZ3enJ1WXB4ZG4xdGVsSGp3bVZJekN4ckpES1cxT0NKSHB1MThFd0pOa0VDZ0dUaHNtZFRMR0FXR3lUb2RkTGNGTXZSNnNvd0t2V0JOTVA4MGlMc1MxVnkzbjQwcVlGZjktMmVuNVF0?oc=5",
@@ -204,12 +180,6 @@
        "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxQUUJwYl80cmRydWtUSUFOdW9jVmR5S1pKMWZvX0k2SHRkX19QTlR6MTM1bGRlQk5BbFlQRXpxRXhZOFJDTXpVc2dES19YZVY0VWxtdTlSSkdUYlRKa2tickNMazVqV1V5NzlFTWdURGpVd3g2VnJrNGVpbEcxS3o2djhaZVZZZTViSHR2OTJFREVaaDJZSmY3Wk9vUHI5TGpfOGFOblo4d19YZkVlUWFvdU55LWlyUXc5Um90ekZMdXUwU0UtNTI0YlhMRjNQLWd5VXlyMk80WDMxTElvM05UbWstUXE4ZHhaNW5KVHVYQkVQa2RsUm9FX2hiM29jUQ?oc=5",
        "source": "AD HOC NEWS",
        "date": "2026-12-17T14:43:23+00:00"
-      },
-      {
-       "title": "Micron's $8.5 Billion Apple Deal Powers Chip-Led Rebound in Vanguard's All-World ETF",
-       "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPdl9DX0taLTZqaHVVanZyXzN2aXB1eW9WaDhiZVFHenZOdkotQXJKZXczU3c2cFItajNTbXNManZHZ1VCVnV3c1d0NFl2Z0dfM3lVVjB6M0xXY0JDLXZfTzZvTUlaRmpTdTVXZHFVVzdvc1RIVUNXM29jb0pXSTFiUHNld09nUkd5SmNHS2JrVzhfNlVBWkZEeDl6U3MxYTlsdTdpT25qcXJiZjlJeWxYZGItVFBLWk9BU3NSbjJ6ZEszQngxX2M3amJHdVdYMkdRTFVYWkdteWZSb2tNeFJBaXdicmlHUmxxY3I4?oc=5",
-       "source": "AD HOC NEWS",
-       "date": "2026-12-17T13:12:59+00:00"
       }
      ]
     },
@@ -218,17 +188,17 @@
      "name": "UBS Core SPI",
      "note": "Schweizer Gesamtmarkt als Beimischung",
      "q": {
-      "price": 93.65,
+      "price": 94.05,
       "currency": "CHF",
       "longName": "UBS Core SPI ETF CHF dis",
-      "d1": 0.52,
-      "w1": -0.52,
-      "m1": -0.82,
-      "m3": 6.42,
-      "ytd": 11.03,
-      "y1": 12.22,
-      "fromHigh": -2.53,
-      "vsMa200": 4.7,
+      "d1": 0.94,
+      "w1": -0.1,
+      "m1": -0.39,
+      "m3": 6.87,
+      "ytd": 11.5,
+      "y1": 12.7,
+      "fromHigh": -2.11,
+      "vsMa200": 5.14,
       "spark": [
        83.45,
        84.12,
@@ -293,9 +263,9 @@
        95.85,
        94.38,
        92.8,
-       93.65
+       94.05
       ],
-      "asOf": "2026-12-18T12:05:03+00:00"
+      "asOf": "2026-12-18T16:36:13+00:00"
      },
      "f": {
       "etf": true,
@@ -330,17 +300,17 @@
      "name": "Xtrackers AI & Big Data",
      "note": "KI-Software und -Hardware, in CHF an der SIX",
      "q": {
-      "price": 190.96,
+      "price": 194.74,
       "currency": "CHF",
       "longName": "Xtrackers Artificial Intelligence & Big Data UCITS ETF 1C",
-      "d1": 0.51,
-      "w1": 3.62,
-      "m1": 7.31,
-      "m3": -5.0,
-      "ytd": 31.73,
-      "y1": 35.43,
-      "fromHigh": -9.84,
-      "vsMa200": 5.47,
+      "d1": 2.49,
+      "w1": 5.68,
+      "m1": 9.43,
+      "m3": -3.11,
+      "ytd": 34.34,
+      "y1": 38.11,
+      "fromHigh": -8.05,
+      "vsMa200": 7.55,
       "spark": [
        141.0,
        144.0,
@@ -405,9 +375,9 @@
        183.0,
        184.28,
        190.0,
-       190.96
+       194.74
       ],
-      "asOf": "2026-12-18T12:11:18+00:00"
+      "asOf": "2026-12-18T16:18:13+00:00"
      },
      "f": {
       "etf": true,
@@ -435,17 +405,17 @@
      "name": "iShares Global Semiconductors",
      "note": "Chipfirmen weltweit, an der SIX (USD)",
      "q": {
-      "price": 16.104,
+      "price": 16.204,
       "currency": "USD",
       "longName": "iShares MSCI Global Semiconductors UCITS ETF USD Acc",
-      "d1": -0.52,
-      "w1": 7.5,
-      "m1": 2.34,
-      "m3": -19.48,
-      "ytd": 43.15,
-      "y1": 51.18,
-      "fromHigh": -33.86,
-      "vsMa200": -12.47,
+      "d1": 0.1,
+      "w1": 8.17,
+      "m1": 2.97,
+      "m3": -18.98,
+      "ytd": 44.04,
+      "y1": 52.12,
+      "fromHigh": -33.45,
+      "vsMa200": -11.93,
       "spark": [
        10.652,
        11.144,
@@ -510,9 +480,9 @@
        14.862,
        14.98,
        16.188,
-       16.104
+       16.204
       ],
-      "asOf": "2026-12-18T12:00:08+00:00"
+      "asOf": "2026-12-18T16:36:13+00:00"
      },
      "f": {
       "etf": true,
@@ -540,17 +510,17 @@
      "name": "Nvidia",
      "note": "KI-Chips, Marktführer",
      "q": {
-      "price": 137.77,
+      "price": 138.95,
       "currency": "USD",
       "longName": "NVIDIA Corporation",
-      "d1": 11.75,
-      "w1": 9.72,
-      "m1": -11.38,
-      "m3": -37.19,
-      "ytd": -26.13,
-      "y1": -20.89,
-      "fromHigh": -42.41,
-      "vsMa200": -30.82,
+      "d1": 0.86,
+      "w1": 8.95,
+      "m1": -7.96,
+      "m3": -37.49,
+      "ytd": -25.5,
+      "y1": -20.21,
+      "fromHigh": -41.92,
+      "vsMa200": -30.15,
       "spark": [
        174.14,
        188.61,
@@ -615,9 +585,9 @@
        150.57,
        132.82,
        119.22,
-       137.77
+       138.95
       ],
-      "asOf": "2026-12-17T21:00:00+00:00"
+      "asOf": "2026-12-18T17:17:06+00:00"
      },
      "f": {
       "etf": false,
@@ -653,28 +623,28 @@
      },
      "news": [
       {
-       "title": "Watch Nvidia Chip Scandal Reveals Deepening Rifts in Trump’s Cabinet",
-       "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOX2pwLWpjMl9hVm85R3hoQldQM19kWDhqLTA5b1h2UzM2SGVrUFJmOV9MMHpnNzMzSEREajdVd0dYZ1diQUJuRzFYV3lQcmt5d2pxb245dHRYUHhuZ3ZDbVBlZXM5VXdsdjJGNVVzbGpIb2ZtWUoxUGRQaWlfcHVZQQ?oc=5",
-       "source": "Bloomberg",
-       "date": "2026-12-18T12:15:54+00:00"
+       "title": "Who are the key figures implicated in the Nvidia scandal?",
+       "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPTXdtVlZJTG1GdHNyQXcyN2UzcW9qb2QzZFV0X3kxb2dleTI1TmU3bUFSa0g3QXdETUZ3OUp0ZVVJbWp1Z3RndjhSTGwtTUdiNUw1VkdKMzNNdUxWelM2aFFleEZPbTlRbEl5WmNUaTFia2VLOTM2VC10VWExM29pSw?oc=5",
+       "source": "CNN",
+       "date": "2026-12-18T17:00:20+00:00"
       },
       {
-       "title": "Prediction: This Is What Has to Happen For Nvidia Stock to Go Parabolic in 2027",
-       "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNdFZFbjRhLVBwaXJON282VXJPeG5vRlY0OWlqQTY1T0k3c0JCVEYyVlh2Q3lYNTZOT0t2OUY4VjYzb3FsbXZPMWQ2RWg5NEVDZGdzYUNta041b2tTaUJjWXhIVm1hajAyQUVXMEI5RXZHRC13ZEtaYndwUTUzbjdseHBIZkwyeXZ5R21ZaGJOcklwZkx1YTg3WUI5TUpQb2dISmx2MTBCUkNxbXVoVFNlZV8yZ2hBb1JJajVaWGNR?oc=5",
-       "source": "The Motley Fool",
-       "date": "2026-12-18T12:10:02+00:00"
+       "title": "Foxconn Aids Probe Into Stolen Nvidia Chips in Taiwan",
+       "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxORVY4MHFBU2s3cE53N1RZUHE0LUlsRHhMaU5FQXpyeV9tZjN2UldBOXJJbzZia0lUTE0zYm9KamJ0aFpZTFFUeVRlbU1zMkk4N0RadHRfTTZMSGprM2l3VnAyZmJpNTNXeFhkdjBKVmpTWkx2SXZLMF8tYkRqU0hhT1VEUmZzZmk5bTg0R3p1U1UtSnZsTGJNSl9pcnZVd1JsVXZwaFFObUoxeER2QnpGUUd6VFQ2TEw4VEl5VnRB?oc=5",
+       "source": "Manufacturing.net",
+       "date": "2026-12-18T16:57:21+00:00"
       },
       {
-       "title": "COMMENTARY: BoE surprise, Nvidia roller coaster, and the cyber tax: The financial week in five charts",
-       "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQSHdxaF9xdDh4elJTMFJjNlFHSGh5ZnBvaDFmWkItQ0lmY0xwU1NuUHRsR2I1RmJGVzZLaEsyQU5CZ3N5NmlxYlpGbEY1SHlwNG1fajFHMVBYX3ZRb2xDNTU4YW5vOGtSVDdCUEJUTHJma0VzYTB3bHZtNFVPQnctWVZ2b25pT05RUTNZT1NlaF9IUE5NUUpfVUVLRGtaOHRXN2FUWjduNjVfLWN4WUZ5WEJFbGQzVGJlbzVnMURHaG4zUk4wc1JBekVzODRiN2hmYjN3Q3RPTQ?oc=5",
-       "source": "Reuters",
-       "date": "2026-12-18T12:01:43+00:00"
+       "title": "Nvidia braces for a year of government investigations and courtroom drama",
+       "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOVjNlX05JQlZ0NUNzY1ZNSHJ5eUhZUlVlSkdtdnVEWGcwZEdpSldUMGdCRTlGUURNUm4zdmttTExGeHdmdkZNZEZRUEtWUGxwaUZjZnA1VjF0cjJtRGhuU3B6MUpOdng1M1Azd1NYbko4TnByY2ZMVWppQVU3Qi1NaVh2ZU9HdjRiLVpPVk9HMWk1Zk0wUUVORl9GVDF4R2NfNUpkUDVHdDljcWVWTVNmd0tSNkc?oc=5",
+       "source": "The Washington Post",
+       "date": "2026-12-18T16:55:59+00:00"
       },
       {
-       "title": "What’s next for Nvidia after Lutnick’s grilling in Congress",
-       "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9iYURudTNSMllkY1F6OHZrV0hJUEJSV0dBbXBrVVNzNmZmSWRuaWR3aE9JcVRrbVM5THlMMS1hcXFpM1pzLVZCSzRJM21sbXFOTjVGVjhaSXZxYlZQOGlydkdkdlZJZFZYWVZ4N1dobHBQR3lJV3ExSHBfZ9IBgAFBVV95cUxOcFRZR2ctU2RDVkVIbFdmTENaNU56NGRudkh6OHRZdnB6WWVIY1JNcWJEVlJYTkhhZ1NlU2V0cl9OZXlZZVpFUzdjNUc2dlo1UWpEU2tiY2VnZTBWbUlOX3o5bWxPMkUxX0RsSlJ4dWxtU0NpTHdqaWgxclpMdks3Wg?oc=5",
-       "source": "CNBC",
-       "date": "2026-12-18T12:00:01+00:00"
+       "title": "Nvidia’s Board Tells Congress It Had to Bring Jensen Huang Back",
+       "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQV25fVnVib3kwRXpDYmFKSXlsNVJ6UklxdE56aXpWdDFrU1dRWS1PRVZmQmlQaklpaUppWEU3Yk8xMVhQM0R6VGw0dGtXdTVxMjJYdFlxLTNYeWM1X3NCNGxhMUU3QWhkWEludUtjRU05S0FGc0ZJUkI2R3JOMkE1d2V5TlBGTzVPTlV1LTB2VnotX2swVXhj?oc=5",
+       "source": "The New York Times",
+       "date": "2026-12-18T16:52:28+00:00"
       }
      ]
     },
@@ -686,14 +656,14 @@
       "price": 357.07,
       "currency": "USD",
       "longName": "Taiwan Semiconductor Manufacturing Company Limited",
-      "d1": 7.1,
-      "w1": 10.12,
-      "m1": -0.73,
-      "m3": -17.01,
+      "d1": -0.0,
+      "w1": 7.89,
+      "m1": -1.53,
+      "m3": -17.85,
       "ytd": 17.5,
       "y1": 25.43,
       "fromHigh": -26.5,
-      "vsMa200": -11.14,
+      "vsMa200": -11.15,
       "spark": [
        284.68,
        298.8,
@@ -760,7 +730,7 @@
        317.41,
        357.07
       ],
-      "asOf": "2026-12-17T21:00:02+00:00"
+      "asOf": "2026-12-18T17:16:59+00:00"
      },
      "f": {
       "etf": false,
@@ -796,28 +766,28 @@
      },
      "news": [
       {
-       "title": "[Weekly IT Report] Samsung, TSMC Clash Over 2-Nanometer Fabs in Texas",
-       "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1SbUc0c2VpcnNlOTNrWjFXRkEzMmZtLUhuV0JMcHFXdkZBeTYzV2xqSEJDR1FnTFd0bVB0R0M1aDF6ZG5WdjZYb2F0ZUoyWnpaZm1KRHYyVUJVdGJGT29pRmFwTzdDQmVIcDloOEtjMDRMeFhj?oc=5",
-       "source": "Businesskorea",
-       "date": "2026-12-18T11:06:14+00:00"
+       "title": "TSMC, Micron, ASE expansion drives Taiwan fab engineering suppliers into US market",
+       "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOcE5QWU9NeW4tZEV5aGhUcGoyTms2TUYzMUhtanhqb1hTMUlVTVNNNWZmX0h0cHE4c2hQWmRvT25PUEV3X2tkNEF3MTFsVXBrem4xVHVOOUxhWXhJcGdReWxaVjZBVUVxT05kNU5Jd056eUdlTjNmLU5Yel9yV3c2d3ByX1FYcUhUNHc?oc=5",
+       "source": "digitimes",
+       "date": "2026-12-18T16:05:00+00:00"
       },
       {
-       "title": "Intel's 14A Production Progress 'Intact' for 2028 as Yields Improve, TSMC Has No 'Reason' to Act as Backu",
-       "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxOLU9Ga0QzcUJNM1p2LTViVUxVOXM3RjVSV1VUdGdFbllMbDA5OEI5NE1sQnBfSmY4Mmdpc0tFRVJKWktuLUJTMzZ2X1haVFFaN1pmU1h6bnZUcEkwRXlOUktuM283Qng5c1UzRzNtcUZzdDJrSFFRdEl1T0IwM3BlQ0MxM2VhdXZ0TGpHMDA2Wk9IcWMzb0JjYld2UUV2SHpmYjhsLUpQc2Z4dkplYVd5emExSmJBUWdsZlNNbl9vdkFBTXNMeWNyNzEzZktyVEF0OGhhTWk0Z3ViUG5fQmhOaTR2YXYycl9na2F2TjNhR2dVS3RZQmxuem9sQWQ4Q01Fb3JORHVsZkJXZFU?oc=5",
-       "source": "Benzinga",
-       "date": "2026-12-18T10:29:39+00:00"
+       "title": "TSMC’s November Revenue Surged Once Again. Is This a Signal to Buy Nvidia Stock?",
+       "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPcGlUWWxwQnNXckdELXhHNHZHWUFSaFVvZUIxYUp5bS1nZUNNYjBYSnNWT0s4MFFfSTJjTFRDb1ozN0tzMnZhdzZNRjlZS2R2OFNSSEY2VWgybWs2cGtFR1hvVHNneThfTFFCNlJTMGJLNmlFTHBLSFNNdU5RT2YxZUR1V0N1ODQwdzUtMlBZckNYRW1yMDZWbXpra3JVZUVjWUEyNmRkdTV2Zkk0d3VmbzVwcmFqeDNqckNBUzNn?oc=5",
+       "source": "The Motley Fool",
+       "date": "2026-12-18T15:00:02+00:00"
       },
       {
-       "title": "33 Famous Funds’ Sept. 30 TSMC Stakes Are Down $22.8B",
-       "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOQ2hyb19BVm8zZFVLb0RITWJncDNhRm9tSkhCOFVMUE1vQnJGSHY0dWFmOGNhbGtGT28tUi1GcUVRYXQ3V0IzZVF1X2QtdC1wdEs4OHFnNXY4RV9aRnByZ1NGTTM1SThidVJOQkZuMGx5Y2ZMV1VFZ1dYUFdpODV3MUlXSko?oc=5",
-       "source": "FourWeekMBA",
-       "date": "2026-12-18T10:17:41+00:00"
+       "title": "TSMC Stock Gains as Goldman Raises Price Target to $700",
+       "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOY3RwOXhhc01RQlpwVjdlblZXNHZ6RllDbXlhN3V6eHk1RjJhZWUzaWpKNUVteXByWXppSHZrcVNNR3dUWEtadGZlM2FsUDZzNVlOTmpkRG9NV3g1R0EtemNxWnNpbnRWUEwyVHFjU2lOcGI4ZEtpTTF0bXVTNGxmX3loenJiejJvVFlfTzdwNTVacG51WWpMeWRpQlRDYWxONUM0b3gzSDRXUFR0bzNta0pJejI?oc=5",
+       "source": "TradingView",
+       "date": "2026-12-18T13:49:09+00:00"
       },
       {
-       "title": "Trump applauds $265 billion TSMC investment in Arizona",
-       "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPeUdwYXFSY216bVBidmU4R2pXWWM0WnkzM3NidzRCOFFrMUNiZGF5YUxfSHpLYWFFNmozcXRaVEtrMkROYzI3N1hjVmZ1c1gyOEZocTlpdWd3bE9pMzBmemxGeUxWbUlMZWwzZnJUcE1iRUFXWUxXVUxFNk1oU0N1eFBPOGtRZFdWbGl0TXp6ZV9LLWRxXzNnMDVB?oc=5",
-       "source": "AZ Big Media",
-       "date": "2026-12-18T08:27:14+00:00"
+       "title": "Elon Musk Said He’d Buy ‘All of Their Chips.’ Now Samsung and TSMC Are Planning $156 Billion in Texas Investments",
+       "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPRm1MQkFraHdEekJhbm1oelJzbnVCYnd2THlkdHVhSkJCSEVwcHlxdmRqWFh4R1lwaTZldGZuWkZSMkNCdzY1MG5qdjhZT1NhYlRjQ0RHRWJRcFlaSVQyZVowOW51VE5fUzNmMzIwSTlncUg5N19lOEppXzNWNndodDJsZmVvbDhh?oc=5",
+       "source": "Yahoo Finance",
+       "date": "2026-12-18T13:30:11+00:00"
       }
      ]
     },
@@ -826,17 +796,17 @@
      "name": "ASML",
      "note": "Einziger Hersteller der modernsten Chip-Belichtungsmaschinen",
      "q": {
-      "price": 1396.2,
+      "price": 1419.255,
       "currency": "USD",
       "longName": "ASML Holding N.V.",
-      "d1": 5.02,
-      "w1": 11.96,
-      "m1": 0.95,
-      "m3": -14.33,
-      "ytd": 30.5,
-      "y1": 34.73,
-      "fromHigh": -29.82,
-      "vsMa200": -12.24,
+      "d1": 1.65,
+      "w1": 8.08,
+      "m1": 1.72,
+      "m3": -15.52,
+      "ytd": 32.66,
+      "y1": 36.95,
+      "fromHigh": -28.66,
+      "vsMa200": -10.8,
       "spark": [
        1036.3101,
        1065.52,
@@ -901,9 +871,9 @@
        1368.22,
        1309.24,
        1271.99,
-       1396.2
+       1419.255
       ],
-      "asOf": "2026-12-17T21:00:01+00:00"
+      "asOf": "2026-12-18T17:17:02+00:00"
      },
      "f": {
       "etf": false,
@@ -939,6 +909,18 @@
      },
      "news": [
       {
+       "title": "ASML Holding Tokenized Stock (Backpack Securities): Funding, Investors, Team and Key Events",
+       "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQMFV0bzhwSXkxd01NVmpoek5ka3NhUGJWemprcDhXSFAzY2lnLS1KcmF4blpBeGQzaVNsRFlSYVhqUmZwWnFGQjlSb3h5Rm1lcTVLQk5IbEcxRHJjdHRKS3ZPemNwbFA3R3hLSkxJZlRmNUZ6enU0cktJQ3FPaGZfb0hB?oc=5",
+       "source": "CryptoRank",
+       "date": "2026-12-18T15:32:26+00:00"
+      },
+      {
+       "title": "Wells Fargo’s $2,200 Target Says ASML’s Selloff Went Too Far",
+       "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPTlhWbWpvQkRpb0RWUF8zeU1Ga2NicERON1ZVQWdScDN5U0NvM1U0S1RkQzVOR2p1N1hKUW9UV3FtYVdoZVFJdjYxWGk0dUExS2g2UDJfR3lxbUE4b19Ba1JoZ0hvV2szNlJiWG9rNmVxTUtGX2d5N2p2bUFwTGFFWDR6dVB3UWhQbENJ?oc=5",
+       "source": "TIKR.com",
+       "date": "2026-12-18T15:06:02+00:00"
+      },
+      {
        "title": "ASML Holding vs. Dell Technologies: Which AI-Driven Company Is Seeing Stronger Revenue Trends?",
        "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOWWlnUlQ4YzVKMWIwdE1KdndrNHF5ampKa0N4dWZSM0RjcFNmOW40YmY3Q2VtQkw4ZkZCR2QtaGJMRnhHTzBQZEhJTV81ZGREWUJuMlRZUy1fdUxLTm5zeXRoUVJGOVRLa1lqLWxSMlYxVWtiMTRxb2hwNXBPYm80Sm1OSjVSbEdCRkRiZ1RnZVRPQ2l2TVRxdi1TeHN0MUhqSFdEdEp3aGY5TE9HMTAtcDlTWFlHcnJSc0JITw?oc=5",
        "source": "Nasdaq",
@@ -949,18 +931,6 @@
        "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOUkl0OVBKYzJvTTZ5a3hwNHBjQWhjMDZwVERxRlhFOVhfS0J4VkR4ZnR1a0RjQnhqaXI3bUZsUlprcHVfR3AtVDFLYllZVWdpaXlwY1JrNFRFMTBDRTZfMWR3U214dlFESnpqVzdUVEV6OEZBeDhOOU5LVDlmLW9JamlyYW11Zl9QN09hTGM4Q3RZMXBqcVFwaFQxdjhGY1E2QkRqS0FNMVVWXzBxR2RuWW91cw?oc=5",
        "source": "Bloomberg",
        "date": "2026-12-18T10:52:12+00:00"
-      },
-      {
-       "title": "Republic of Ireland: ASML - OECD tells Dutch multinational to engage with Unite",
-       "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPbk1RRGQ4ZXQ3QkF3QzVUS2c1SEFPUnp6UnBCdmJXT2d3T2F1bnJSTUFxdjlKZDhHUmk4Z0QtQmJJVTR6LTRlSmkxVWw4enBFNFpidTZwNndjTXBPODRNc0FMdDlaMTNESEh1c2dQMFp5TGwzYndrYThObExFSzhxdG9KMF9lZWlnNjFPaEgwUUZsZ0ZnbFJ0WlZtOVJRTUJpRzQyWnNIeXJIci0zeERhUTVaekx3NE54bVFTd2tueXV0MlE1RVZKTmhqdUxrcFIwamxz?oc=5",
-       "source": "Unite the Union",
-       "date": "2026-12-18T10:38:01+00:00"
-      },
-      {
-       "title": "AI boom fuels stronger Dutch economic growth, central bank says",
-       "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQN1o2M3U4SlI5VTI2MENHcV9ZYkZybWhNRlRRRjJtRTZwT01Ec09NVG9Na1lIU01uRlZFSVl2ak4wckdRend2aXlvY3ZSWnRQWU1YU05tYXB4M0pta0FvTEFxNHgyeWo3bHMxTW5SS1MzUmt0OE1OQkRFUW04VDIyUzRncHdxVVV3Q3ByTU1oRHROa0t2eVdMRU9nY3REenBfdFIyOTNobEp1VlhiNlc1ZnU1X1R0dw?oc=5",
-       "source": "Reuters",
-       "date": "2026-12-18T10:35:36+00:00"
       }
      ]
     },
@@ -969,17 +939,17 @@
      "name": "Broadcom",
      "note": "Eigene KI-Chips für Google & Co., Netzwerk",
      "q": {
-      "price": 389.05,
+      "price": 392.53,
       "currency": "USD",
       "longName": "Broadcom Inc.",
-      "d1": 7.87,
-      "w1": 20.58,
-      "m1": 13.89,
-      "m3": 12.02,
-      "ytd": 12.41,
-      "y1": 17.94,
-      "fromHigh": -19.21,
-      "vsMa200": 5.73,
+      "d1": 0.89,
+      "w1": 11.9,
+      "m1": 10.87,
+      "m3": 9.76,
+      "ytd": 13.42,
+      "y1": 18.99,
+      "fromHigh": -18.49,
+      "vsMa200": 6.59,
       "spark": [
        329.88,
        350.22,
@@ -1044,9 +1014,9 @@
        344.08,
        316.37,
        349.95,
-       389.05
+       392.53
       ],
-      "asOf": "2026-12-17T21:00:01+00:00"
+      "asOf": "2026-12-18T17:17:09+00:00"
      },
      "f": {
       "etf": false,
@@ -1082,28 +1052,28 @@
      },
      "news": [
       {
-       "title": "Why Is Broadcom Stock Trading Lower Friday?",
-       "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPczUxblR5cWR4cmFTYzM2M3dUNGg3QXFYZ3pXTU9GUzVod1J4dEVKTktyaDY1X2ZNcWx3ZUlzODZIVFNQLXZPOG9VV2s4QXU2UVhKVW5Za29lbEt6YkJFTWk4S0doZUpVdWpFdkJnNHB5OGNzMDMtRDE2QWRWRlU2R1VNbFgtWTN5U3RfVkR2SXd1RFpfaEw2TzJkUQ?oc=5",
-       "source": "Benzinga",
-       "date": "2026-12-18T12:23:07+00:00"
+       "title": "Elon Musk Says “Not True” on SpaceX AI Chip Deal With Broadcom. Wall Street Has Good Reason to Think Otherwise.",
+       "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOLU0xNVpOTmoxNmFMX3pXcUNsS3QzdEN3TXVFM09kdnZaemZqekNTUEhaamRqSVhYVkFLYmx3NFBuY3ZGY1F0ME5teWJtbDYtVV9seFY3QUlZQ0ZNTlN5OTUwNGx0ak9JV1NtZ0hqRXhZT0YyYWc2ZUlHOV9SVWhCT0dfWEhJU1lFdFhyUEtOWjBnWkJRM05ma0kzdHRVUG9zV0FXbjFrM29YSncwQTdDcVBobGgwT3dob0xnaTRXTFgzNG14QWJkQmtiYkltS3hZdUFsT1k2X2F6ejNSTXZ1Z25qbWtaUQ?oc=5",
+       "source": "24/7 Wall St.",
+       "date": "2026-12-18T16:37:00+00:00"
       },
       {
-       "title": "Broadcom Paid $30.9B for Its Own Stock; It’s Worth $123B Now",
-       "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNTzBReHVBRUtZWm1hbGFUZ0Nzem1MNHBMV0dzX1JYVFZtWE4yeGFsekhhUGhqUmwzVktlQTBPakxuTlNZTGxmdThWSlBzQzFPVEFTbWQzZzU5dW1FbFVGdjBJUElCNXhNZENvZjF2OVdZZUR3OFUxZDF5WmR2d19SQmlkQ1VqNkJBQXRRUw?oc=5",
-       "source": "FourWeekMBA",
-       "date": "2026-12-18T12:05:59+00:00"
+       "title": "These 3 Stocks Have Some of Wall Street’s Most Bullish Targets",
+       "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOQ29wcnlHNjN4b090NzluSHljRFdoSHVOZi1Ydk5TNEdnczJKOHhxSWRESFZsbTd5OS1PbDZSbUN0X3dIU2J2eGhNd2NxSXRsR0hfU3lRSXZiWlYwSjNWcDZHWlJDdzZYLU9yTXhlOGhyWnFLcEFuSUpadF9UTi1iaVFFc1E4UGpnNi0tX0VYWjZpUTBIRGdmUFR6cUZlNGZTOWR0dndLOXk?oc=5",
+       "source": "24/7 Wall St.",
+       "date": "2026-12-18T15:47:00+00:00"
       },
       {
-       "title": "ETFs Bought $1.53B of Broadcom (AVGO) on Wednesday",
-       "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOMFJxY2N5Z0E5M0VEYUZMbU8yc3BZRnhZUjVyMW1oS1FRQ0thQ1JQaXRFVlpHeXFZLWRHeF9iU0lOLVZNdVZyVnV1bzg2RDlXUjJFb1BIVWNiZDd2Y0F5X0swVWk4QlM4S2gyMHdZWGFJQmIxN2twakFCbG51UDdYajRKdFFTUDFJcm40cm53?oc=5",
-       "source": "GuruFocus",
-       "date": "2026-12-18T12:00:00+00:00"
+       "title": "What Explains The Move In Broadcom Stock?",
+       "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQbFRYWnRTbFdZX3lrakNGRHBBemd5d050eFlPUThtajM4VTJVeEVidFVFVFE4ZkJLdkstSUgyQmMzTm4tdkZydjNPeFVlUTFVbUstNk5ySnM0ZS1CcXFha3JGWGU0YUxvcDRVbDZ4MGZGelNfWklaRUowdlEwaUQwQUdXeS1lbGNZaGpydl9lTTVwbHVScjM0QjFhQnBUOVhhSzk4?oc=5",
+       "source": "Trefis",
+       "date": "2026-12-18T15:19:11+00:00"
       },
       {
-       "title": "Nvidia vs. Broadcom vs. Micron: Which Is the Best Chip Stock to Buy for 2027?",
-       "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQZW44eFVGZ3lKakZUNzFWSDhOYUx5a3VaTkpxQ2ctRDNIT0J1SlJ3RFBNNmtxOGpjcklQVWNvYlk4dlh0YnhzOFJnWG95Rndwb05ZQ2JVVng2QVlNaFc3ZmFoQVg1TlZJZGJvTjdxT2FTTV9WeDVuTW91YnRVUVRrY0hkUjgzNmhXeC1QT0RfdURQY2RTMl9qTHZ1WXJsaEJVZFRWWjhGQWJ0RnNYVHFJbVlxMVRZLXc?oc=5",
-       "source": "The Motley Fool",
-       "date": "2026-12-18T11:20:02+00:00"
+       "title": "Broadcom: Why Wall Street Is Still Too Cautious (Rating Upgrade)",
+       "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPNC1BU0luLTZLMnlpc2JOd252Y1JlR1VQUUFNM254YzV2R1JtSGJESkdSellGUU9vdjFOaGltQzlJZFcxeW1SUUlHalFkWUNiYWg4TVQybmFxQXQ5SlRSTnJuQV9MZDJ5MDR6UGM2MkJnOTNhdUtnSG5vVFNmQk0zYWpOcG90aWs?oc=5",
+       "source": "Seeking Alpha",
+       "date": "2026-12-18T15:09:54+00:00"
       }
      ]
     },
@@ -1112,17 +1082,17 @@
      "name": "AMD",
      "note": "Nvidia-Konkurrent",
      "q": {
-      "price": 507.18,
+      "price": 513.36,
       "currency": "USD",
       "longName": "Advanced Micro Devices, Inc.",
-      "d1": 11.6,
-      "w1": 24.48,
-      "m1": 0.75,
-      "m3": -6.95,
-      "ytd": 136.82,
-      "y1": 152.25,
-      "fromHigh": -21.9,
-      "vsMa200": 12.51,
+      "d1": 1.22,
+      "w1": 22.15,
+      "m1": -3.17,
+      "m3": -8.3,
+      "ytd": 139.71,
+      "y1": 155.33,
+      "fromHigh": -20.95,
+      "vsMa200": 13.49,
       "spark": [
        201.06,
        215.04,
@@ -1187,9 +1157,9 @@
        490.43,
        437.85,
        415.79,
-       507.18
+       513.36
       ],
-      "asOf": "2026-12-17T21:00:01+00:00"
+      "asOf": "2026-12-18T17:17:09+00:00"
      },
      "f": {
       "etf": false,
@@ -1225,28 +1195,28 @@
      },
      "news": [
       {
-       "title": "Advanced Micro Devices (AMD) Could Be 16% Below Fair Value After China Export Hopes",
-       "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPQW1MZ0NKbnROUnozRVF6N1NjMGtMdEhQYjlLMkhCZlBrc25sV2NLRFJMVHEtal9UNWVwSXQ2NTZEM3h2aFA1N2Z5azJfSnhXQXV0dDBvWWxHZTNvVVlzNjZrTlVLYTZzNTRUX1hMdVdtYmNwRlR3TFhyM3R5RUhacWt5cW5QNzZSbUJHWkdURmFhd2prdU1KbzRWQndDWkM4WkFYMEhQQzJOdlMwQVZ5WmtlRkk1b1NLS3cybEl4NmtJenJmTWViSUhxY2tLNGFpcnhsV3g3Wm9mY0ZCNzFr?oc=5",
-       "source": "Simply Wall St",
-       "date": "2026-12-18T12:15:00+00:00"
+       "title": "AMD Could Be Headed for a Different Kind of Rally. Here’s What Investors Should Watch",
+       "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNVTVfMk1QZUJobmE0MnRMd2h4MzR1VExaOEtzMWtMREhDNGJxbFpWWTVkZ2JfcTdXdzJCRDlnS0xHeENYSGpZOVlnZ1JPQlJCZjBDbDVsa3I3ZVo4ZmNQQmZhOHd2aHc2QzBkRUxPTnUyX25hbFUySC1zbnd1UU5FR0VhWGpQQm1Odm9COE1PVW4xMHlFSnI2SG1EQlRwVFpncFdVeGlGOVh1djRKcUVCWE5KZ2lLY2t3eTZFSVN3REdFQ1F6SHc?oc=5",
+       "source": "24/7 Wall St.",
+       "date": "2026-12-18T16:47:00+00:00"
       },
       {
-       "title": "AMD won’t unveil RDNA 5 at CES – Leaker claims",
-       "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxObmJnYWwyMVprTTM4QUZZa04tZDBvbnplejUxRXphTUdieGhfYVdHVjk1Tzg5U1ktYk43NzhacEJ2X2pFR0ZrazNqNHVrc0RSSTVNN296THNVWnF3V3Y2N2RIRUg1Q09kX3UzaERralU0dkltSTgzcHM0b2ExX2xZb1NrQWpsSnJCMmdwaTBocw?oc=5",
-       "source": "OC3D",
-       "date": "2026-12-18T12:14:18+00:00"
+       "title": "Why are Intel and AMD stocks falling on Friday?",
+       "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOZGlKNkpKNUxpd2pPbXRKekxBZDVrSC1pYW1MRGxWQ09EUmRoNzhXQmtiN255a3pWbWY4M05hQ0lWNllhME1yVGk2cTFGX1dBMDVlYml1WXJGZktNT184RmlJcHBjaVpUMHN2Z3Jfam9CTzlBazRkdVZrMHltY2xseWhQMzUyOFRNcTZHSUxn?oc=5",
+       "source": "Invezz",
+       "date": "2026-12-18T16:45:55+00:00"
       },
       {
-       "title": "ETFs Are Buying AMD (AMD) on Dec. 16",
-       "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1FZkFiaXIzNUJaUFl1bzJvOW1Qb29CN05IVElGS2NtYjEweHBONFF6SUYwVUJyNlhhaWxvN29DVUwzRWxBXy1fZHlKWDNWUDZVVG5sZkdqdjdEdmpyTjlSZmNrVVdvME9IUkdWclI5c0JCQXNsS0VnMnVPMXA?oc=5",
-       "source": "GuruFocus",
-       "date": "2026-12-18T11:33:38+00:00"
+       "title": "AMD’s 22-core ‘Medusa Point’ APU surfaces with Radeon 960M graphics — Zen 6 engineering sample beats last-gen Ryzen AI 400 by 30% in published multi-core Geekbench result",
+       "link": "https://news.google.com/rss/articles/CBMiwgJBVV95cUxOVTBHN2NGSkFZTHpMWHpLaFFNYXhQNFhsRnY5ZllTMk12VFpEQmFPUHVqNk1xY0ZDVnJueUd4MU03eGs2SFJfY2JJMzFtUFhGbmRoX1A3MHpfQzNSTnpYTEZCclJPVHdlZU9VLW9ndXpEQzdvdXBYTEctYWtqcW9GNXlnUWN6cFB3ZEc1YW1FczR3aTZpSHg0LUYwNTNkNnZoVHdlSzdkMVYzLXUxQ3Q4OWp3MkpqSjBzRTVvUFhUc0U5SlhZbWNXOUp3U3ZhSWo5MVJUVnVOR2VZV0ljbDAyMm51UXVia3ZVYW9wN0lPVksxeWptYnNPQTNEd1R6dXhRcE8yZEd0RzdfT2pkQzJsdExTcE1jYS1nc2lCeTVyVE5OdlhPSTFsWWNIbkxkcmtPZlV1MlMtLXd1Z3d1R2RuZl9B?oc=5",
+       "source": "Tom's Hardware",
+       "date": "2026-12-18T16:45:00+00:00"
       },
       {
-       "title": "GTA VI PC Port Splits: NVIDIA and AMD Branches",
-       "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPanRaNjY5MmFGYXhtaVFrTng2dzFNcFdySjBHTGlEZEIxOWdpenRIeHVkWFl3VUZ0Vndhck5XSDF1aF9VcmpJbnF6ZTc3ZEJ5MjZJVXQ0ckxwN0hjYl9NRVV1OFQ3U3MxazBKYXBjaDFNUFAzdHFqR1BkeXA1bVhfNkFndENtZDVwVlplMllHdFpwdm9nR0FB?oc=5",
-       "source": "shattered.io",
-       "date": "2026-12-18T11:27:58+00:00"
+       "title": "Pathway Reports Faster Matrix Multiplication on Existing NVIDIA and AMD GPUs",
+       "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5MWjF3SU1Hd3k4NUpIalBjVWlWUUVvSlFLdHNWZ05wMVgyanNFNU0zZlZUdEZnU2dpS3kxTDJLNC05MTJ3RmppZ1c3R0V0UVNHTm1JcFBYUXBxU0ZsQURvbWNSQklLZjZoS043bkNMNDVqX2lIcUxtSkpreFNuWGc?oc=5",
+       "source": "Unite.AI",
+       "date": "2026-12-18T16:24:07+00:00"
       }
      ]
     }
@@ -1262,17 +1232,17 @@
      "name": "Microsoft",
      "note": "Azure, beteiligt an OpenAI",
      "q": {
-      "price": 439.2,
+      "price": 449.35,
       "currency": "USD",
       "longName": "Microsoft Corporation",
-      "d1": 4.0,
-      "w1": -0.54,
-      "m1": -13.24,
-      "m3": -11.76,
-      "ytd": -9.18,
-      "y1": -9.25,
-      "fromHigh": -20.98,
-      "vsMa200": -2.22,
+      "d1": 2.31,
+      "w1": 2.15,
+      "m1": -11.6,
+      "m3": -9.0,
+      "ytd": -7.09,
+      "y1": -7.16,
+      "fromHigh": -19.15,
+      "vsMa200": -0.01,
       "spark": [
        483.98,
        488.02,
@@ -1337,9 +1307,9 @@
        467.11,
        457.89,
        422.28,
-       439.2
+       449.35
       ],
-      "asOf": "2026-12-17T21:00:01+00:00"
+      "asOf": "2026-12-18T17:17:10+00:00"
      },
      "f": {
       "etf": false,
@@ -1375,28 +1345,28 @@
      },
      "news": [
       {
-       "title": "Microsoft Expands Entra PIM With Just-in-Time Access for Azure VMs and AI Agents",
-       "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1sYnYyZmJqX1JPVG5mam13bHFKN2dLMUpLVDJLSV9NYkFLd1JoMlMyT3BFOFBGM3RfSWphWV9hRml3R25mMTBLQzhUOGx3YW9ITjdISUZ3YlNneXBfYnpzYlRYZGtmdEh6QkE?oc=5",
-       "source": "Petri IT Knowledgebase",
-       "date": "2026-12-18T12:28:42+00:00"
+       "title": "Microsoft faces a boycott campaign over Israel that reached Xbox",
+       "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1FZ2xMZzBxS1c4NWNnSGNkWlZzY1MtUTR3M1hYX3RKcmNnSUJiVnc0UV9ONFhfTGJyeFNtTUdYMWlBU3ByNDNGbmU4WVNMNGFWbUY1WGZWOHctdkhNZ3FaeGY5OU1KUk9fMVUxTkdRbUhwZw?oc=5",
+       "source": "qz.com",
+       "date": "2026-12-18T17:14:05+00:00"
       },
       {
-       "title": "Microsoft knew about Windows 11's Task Manager CPU bug for 39 days, but still shipped it to everyone",
-       "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQS0RPV0JoZ211aDQwMEh6RmttUUJlVVlwYnd2V08tUGlVYnF1N1ZTaERLeFo1eDFab2VTendzenhqZHAzUG1rWU9HX1czU2oxY3dGY3FYcVZWM2d3R0ZFOEFkdmVVdTZCalJYSGRzbjgtR1ljRWg3Yk1rOTFtMXZpNzBMbC1HRjN2Ukt2R0VSQ3pRaXNGYzVvb0F4RV9rQTFNSmlHMFBqNVdBdlRaMmR5ZkJTOGRDWEtDbE56M2JTLWdIX3BEYTlSMW5fTlM1REV2REtaWERkdw?oc=5",
-       "source": "Windows Latest",
-       "date": "2026-12-18T12:13:03+00:00"
+       "title": "Microsoft to transition to post-quantum cryptography by end of 2027",
+       "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQa1dUWmlqUmNVb2FrbEc2Uk5XNi12N2pPcV8tOWNPdEt3OTY0Z0pKdlh2MVhhdWh2QnRvSFJpbUdnYXVyRWluTEtUeGo4ekE3eXBORmR2VENOZV9Yb2tDbDl5NXprS0h6QkI5N1RmNndyNWJEb3EyRlpfNVJ0R0hKckhGUGFBc1lfeWVvNnNpeTR2MWQzaEtLZW94TQ?oc=5",
+       "source": "Crypto Briefing",
+       "date": "2026-12-18T17:08:57+00:00"
       },
       {
-       "title": "Best Buy 24 Days of Deals – Day 18: Microsoft flash sale with Windows laptops and PCs from just $380",
-       "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQQ2szcDh4RHE4VThoS01qclc0MThTQkY4V1d5QWF3d0dDNFZWRHFlS2NkT0tFb1dFbFA5VTdXdHNGY3JMMlVub19MdlRncHRTY19wQ0J1azl1ZXpxWDdJMF9Pcmp0TGJaOG9Na1RLY2gzbVczVEh5WDZ5aXJyRWlocWQ0eW1BeUduSGFkSVhvbGhBaDNXbGk1ajFKdw?oc=5",
-       "source": "9to5Toys",
-       "date": "2026-12-18T12:12:00+00:00"
+       "title": "Microsoft speeds up post-quantum encryption overhaul after NSA warning on AI threats",
+       "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOcFBRLVIyUTU5LVM5blZGWDUxNWpyUHFSQ3p0bmlMV2FWSFM2aDE4ZUlncjczRDM3dHN5TVhhREtDdnhlWm1vQ3ljcDdpVy1YNkdoWlIwTklReEV4RWx5U1hpclZQOGVTVVZhMTQ4RUoybHhTc2puTEhsZGc0TXdUNjdqYlY0djVnN08zTlJ3enhVV1dZdEt1UW9nendnbGtSSjRtbXZHSkpCR0V3M3gwT2dFOG9pWGlzakp5Yg?oc=5",
+       "source": "Reuters",
+       "date": "2026-12-18T17:06:07+00:00"
       },
       {
-       "title": "Microsoft Says Some Windows 11 Users May Have To Reinstall The Operating System Just To Get Security Updates Working Again",
-       "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxONkhBTzdyOVRaRjltME9DUDJzNmRZY2JfNU9yRjVHQ0dLYkFCNzdCck8yNnZJSG43S1R4TFlUY0VtbDU0dzR3aDl5MFFXVDlzSnA1cndXV29XaEVLM2wzV0Z2YXJWRUxzOWxLRURaN3BaRFNaTm1GTWJ0MERjNk42ak43bEk5eTVKblItQUV5M1VXYklrLWJ1NGVvdGpJWEs5b1JXeGNVNm9idTVCbE1kWUNIR2pqWnFrSm9CWGk5cHRjaDZmVDlYX2VlU0hQNU9WRTFIdGJQczA0Z1E30gHiAUFVX3lxTE8wNUFUQUNRa05NeVJTeWplRDZIaTR3R0NjODIzVFFuVXRYdnduOXlpaXljUlNndFFuRFZ6VFpOUElXUmxnM3drNjJFclZwdWJmQm0xVkYtRVNWYXdXekg3c3RTMVdibVJqVHV6NTFnQnhVU2VnbW9VcDR6cVJfVm1rcUV5UHE5NXVDem5JT1VfVS1PaXRWU1pna1ZmZURMVU8tM2NhZEI5LTBJYXBHcFNWdUxUZEgzU2taMWppdGwwdGJucUtRaHhmZHZKUWpvbTVRMkVyR05WbjNuM3F6REV4WHc?oc=5",
-       "source": "Wccftech",
-       "date": "2026-12-18T12:04:41+00:00"
+       "title": "Microsoft joins Post-Quantum Cryptography Alliance to standardize algorithm swaps",
+       "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOZFcxRWFQWTRNOE52QWVLd0hEMllLWmxHUWh5RmVVYXdDakR6VzdkNXFFNnY1cHBESmxUb05NcTF0bmNWaDJaQ0FxVDR0LXMzUzlnb0RNd1FiR2tHUVVhLU9HYm1EWE4yMUJ1TnQ2Vnp1ODVLRlFkRlJMWFMxNndPQXR2M2w?oc=5",
+       "source": "Crypto Briefing",
+       "date": "2026-12-18T17:05:27+00:00"
       }
      ]
     },
@@ -1405,17 +1375,17 @@
      "name": "Alphabet",
      "note": "Google Cloud, Gemini, beteiligt an Anthropic",
      "q": {
-      "price": 279.92,
+      "price": 281.87,
       "currency": "USD",
       "longName": "Alphabet Inc.",
-      "d1": 5.23,
-      "w1": 2.92,
-      "m1": -0.1,
-      "m3": -19.41,
-      "ytd": -10.57,
-      "y1": -7.45,
-      "fromHigh": -30.48,
-      "vsMa200": -16.26,
+      "d1": 0.7,
+      "w1": 4.84,
+      "m1": -0.2,
+      "m3": -19.36,
+      "ytd": -9.95,
+      "y1": -6.81,
+      "fromHigh": -29.99,
+      "vsMa200": -15.65,
       "spark": [
        302.46,
        314.09,
@@ -1480,9 +1450,9 @@
        291.71,
        282.54,
        262.57,
-       279.92
+       281.87
       ],
-      "asOf": "2026-12-17T21:00:01+00:00"
+      "asOf": "2026-12-18T17:17:10+00:00"
      },
      "f": {
       "etf": false,
@@ -1518,28 +1488,28 @@
      },
      "news": [
       {
-       "title": "ETFs Bought $1.25B of Alphabet (GOOGL) on Wednesday",
-       "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNdjRndUZXdlN3X2tVQkQ4bVFKdmtzSmRCaTFrR0IzbzcxZGpMNUNUQWRXeXhqa0loc08tZl9sbGtvaG1VeTF0WV9kcWlOM0FEYlQwbWVBaVRGbFhSQ1B4SVduVlhsdHk5QUZHOVMzRGg3M1NXRllDTEdFRHVrQUlZT2piY0FqV1FGc1RxWEgxTQ?oc=5",
-       "source": "GuruFocus",
-       "date": "2026-12-18T11:21:51+00:00"
+       "title": "Grace Meng reports Alphabet purchases, L3Harris stock sale By Investing.com",
+       "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPLTlrRmtjR0Q5M1lOanpSNm9XRlp3Z2VBeU5VSE5WRDkybWNBeVMyMkZnZTlDclJNY3NIZnZES1hpUVE3RlZicGhsdkYtTjd0aWdyT1ZFcllnOGdaMV8yWHYtbFU3NGVVVkNxV3NuV3lrOVFNblJVYUxkNktReUtsZVB4cDkxRkJEcy1ZbDREN05IMU9IY1VNV3RGSElZbUtEZUg2SnNFTU9ubmxjeW04Y2NXUG1TX1hsdXc?oc=5",
+       "source": "Investing.com Nigeria",
+       "date": "2026-12-18T17:12:22+00:00"
       },
       {
-       "title": "Grace Meng reports Alphabet buys and L3Harris sale By Investing.com",
-       "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOREtYQnZnQ29YVWxJTlBkQ2Vtd1d4Z3VPaUdOSTBTYnEyRUF1TzYyejBheDF2LV82RXVKd1B3S3E5Mm1OYjBHbk9jVnR6X2sxaTVvRjJaUEhZNTBTcDJveEhuV0lFVGtRLTllT2xiNmllU1Y1dm5BLU5zdEVYeVFsNDR1cjNLM3p3THNIcHJPOTluUml4bWJhOGJzTE5tTjVBVU5RcEwtOUUweklvVnM2dA?oc=5",
-       "source": "Investing.com South Africa",
-       "date": "2026-12-18T11:16:48+00:00"
+       "title": "Berkshire Paid About $33.6B for Alphabet; It’s $29.7B Now",
+       "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNeXFjQ2ZTVndYc2hVNHlyNWQ3S1pxa2ZSX29pZ3E3Mk5zOXRCZXVONTRST3pqcE14LTVUbmFGTVNNdGdad3ZxS2pvS1dkWTN1SWRuanRoYXZBYW5nYWJNVlFkaGVyTGFpMlI3aThyN25qNW5XbmRQS045UV9tYUFBMDRzU2JPVDhi?oc=5",
+       "source": "FourWeekMBA",
+       "date": "2026-12-18T16:35:09+00:00"
       },
       {
-       "title": "Alphabet Struggles as Rebound Meets Mixed Fundamentals",
-       "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQc0FZUEJSMl9HeXk2OUdvYk0yRTV1dDZwZFR2T05GOVE4V0RYdkhzN0JBdFM1Y3JRZXRmMUVoSTRpeEtjVGg0MU9HVGc4b0NkSHpuQjQ2dXRkRkMzMlpLYy1Mb2dJWm9Tc2ZCV2FBdDlaMEU1VEl5amJHTnZCeFJkZThhN3dSNkNvdGlQTUZQMGpDdXY1dHdVdW91UQ?oc=5",
-       "source": "TradingPedia",
-       "date": "2026-12-18T10:36:46+00:00"
+       "title": "Alphabet Stock: What Is Behind Thursday’s Move?",
+       "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQQzBLQVJyYmFQc3FaX2FscW5YbzBMaTNTSWwxMHh3MXIxZWE5cVgybWEwWDBERS1QNVpqczhtUHA2UjNVbGZUQTR3RXNpc1JmVE1vTEk3QmIzSHY3OGVaampDV05XaFd2azhrOHlLeUR3SHVGd2RmZGFMalltWkdDcksyVFRzTDRNRWNweWlhMWlibVhDbk1TQlVKZ2ppY2FxbVJxbXJhRFhFaTg?oc=5",
+       "source": "Trefis",
+       "date": "2026-12-18T16:10:58+00:00"
       },
       {
-       "title": "Why Alphabet (NASDAQ:GOOGL) Climbed on the S&P 500 as Fears Over AI Spending Eased",
-       "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOY2ctWl8wWTdZdXJueFoxaWNRMDFkdWE2VVZ5THJmSnNZejJCT3ExTU1iWWUxXzZEN0JzRThqZDl4bFBfa2YxaWU5ZEVibHJlc29GOTlMbWt5VFNMSE5YbFZrRlREM1BraUhkeWZNYWdUZkZEWnlqQVRfbGFYbnRDa3phNUIybFdmb29YMHFLczRURms2QWNTWXg1Z29veTYzOWkzNTBKTWJWOENJZ2RBeHV0UVc?oc=5",
-       "source": "kalkine.com",
-       "date": "2026-12-18T10:25:00+00:00"
+       "title": "How Alphabet Stacks Up Against Meta Platforms, Reddit And The Rest Of The Interactive Media And Services Sector",
+       "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOd1hlNUNUYUttaGUtRjBCSnYxMmVjdVJ6MjlGVnhCLWIwdmFPU21COF81c2ZXQ2pmRW9Ed0NBd0JkT0JxbFBWTW1NN1BVUFpua2dDTlp0RnpyTzM4RktDblBfeXFId0xrOGgyTTB3eGFHYnp4c09WaHdhT3FzdTlyVGZWV0tlMExfWU5uTmdOdWtkdEszYnpDSUpqemJCRjZESWc1NkhNN3VyLXE3eU5UejZtbzBUbnAzcE0xRUhMV3hUZWtIU21uWDJDRDlTMnlFT0sxZE5tX2tlSmhSbERzNHBRejRRS1JxUHpv?oc=5",
+       "source": "Benzinga",
+       "date": "2026-12-18T15:30:26+00:00"
       }
      ]
     },
@@ -1548,17 +1518,17 @@
      "name": "Amazon",
      "note": "AWS, beteiligt an Anthropic",
      "q": {
-      "price": 259.43,
+      "price": 266.01,
       "currency": "USD",
       "longName": "Amazon.com, Inc.",
-      "d1": 3.65,
-      "w1": 3.82,
-      "m1": 0.6,
-      "m3": 3.28,
-      "ytd": 12.39,
-      "y1": 14.41,
-      "fromHigh": -8.66,
-      "vsMa200": 3.99,
+      "d1": 2.54,
+      "w1": 5.4,
+      "m1": -0.65,
+      "m3": 4.85,
+      "ytd": 15.25,
+      "y1": 17.31,
+      "fromHigh": -6.34,
+      "vsMa200": 6.53,
       "spark": [
        226.76,
        232.38,
@@ -1623,9 +1593,9 @@
        258.78,
        257.55,
        250.87,
-       259.43
+       266.01
       ],
-      "asOf": "2026-12-17T21:00:01+00:00"
+      "asOf": "2026-12-18T17:17:12+00:00"
      },
      "f": {
       "etf": false,
@@ -1661,28 +1631,28 @@
      },
      "news": [
       {
-       "title": "Jim Cramer Says Amazon Stock Is \"Due for a Breakout\"",
-       "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOWjB5LW9yQ2hrZ0tGemFTSFU2NWxOc1R1QV9qek5QcDNWdWxYRHkzY3AtVjl2c3oxQXBUeFRacm5UWUJsdERoMVRUckc1eDhZRkxnY0I3Q0oxTE5LcjVMcmhRek03ZVpZNUhkTlJ2eGN3MmNheWNUY0tVb09aaVUyOXdUMFRldjBob2NoRjF2cGFlQVRVandDYjJR?oc=5",
-       "source": "24/7 Wall St.",
-       "date": "2026-12-18T12:17:00+00:00"
+       "title": "Exclusive: Amazon taps Zipline for its first drone delivery partnership",
+       "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOTmxKQXpjMEQ2bU1iWEF5YWd6eXN1YVZLVnQtUC1SMEdtdVVlLWtmWFpVNTlGV3RUSkoyWWJQU0FWRktsa2pKaFc3bldGUUN2Wk9OYUFxSlNKN013aG9HcnFsZWlxc2RnS0JPWDFqYmY0cTcyRmNrVVd3eTRKNDFNVDJiOXlkT1l1eTY2RUFneHd2Sno2?oc=5",
+       "source": "Axios",
+       "date": "2026-12-18T17:00:56+00:00"
       },
       {
-       "title": "States look to fine Walmart, Amazon for low-wage workers on Medicaid",
-       "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNTE5Ga21tRXVTaXZHQnhoWGxmZm9nd3RzdXJFSE1LM2EyVnFlX2t4X3Y0S18tNlMyLTJESWhxbXBNcWFmN0Z0cWNfN2Y0aXRjeU5ua1BwVnlhYzI3VnBxWS13RXhUU1ZIbUI4b2xqX1pVWGtlSUl0NmkxeGJWc25WWEN3dGE1OU9WcE00aHZLY01JOUtRa19kVEFB?oc=5",
-       "source": "Kiowa County Press",
-       "date": "2026-12-18T12:00:00+00:00"
+       "title": "NYC is first city in the country to regulate Amazon’s delivery practices",
+       "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQYTVYUW9TWmlYNXFDWUg1aFVtWDJndWJCWHNKaTZyRF83TlZETXJBWGVRSjgwUXk4WlJEQlVmSHNNR19oODd3UlpKR1I1S0NUY2Ntb1d6Ti0yYkNLVmpXbnpJNkRqYnpBS1Y4ZG4xVFgteEd3MDF2RmtGZUcwNHFjeHpPY2twSDE3UmVB?oc=5",
+       "source": "6sqft",
+       "date": "2026-12-18T16:51:03+00:00"
       },
       {
-       "title": "I Track Amazon Sales for a Living — These Are the Only Super Saturday Deals for Up to 77% Off Worth Shopping",
-       "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBFbHhJOV9uNC1WY1k0MDBMR0I3WWU1X01FeUpGdTFpM2p3dkJjQ3RucktsVktERUdMWTQ3UXQwemVyTDR4NFRxbk9YZE9INnJPYnZ1TW1kY0xQLWtuVDdkb0VCRW5hbDdJN2tyOUxDR0NzZm1zVTFYaWJnRQ?oc=5",
-       "source": "People.com",
-       "date": "2026-12-18T12:00:00+00:00"
+       "title": "Kate Hudson to Lead Amazon Crime Thriller Series ‘Calamities’ From David Weil, Glen Powell",
+       "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQTHE2OVFHdGEwNFJDTTE3OXhPVVgtVVlSMDNrd3RUbUx1WXFDRjNJR2tpRU1aYkJtNjRLaE1EbWxVeXlBWkxZUjdkMmFfOFZiQVc5cUlvWEFweUl6N3ljVEhsd1RMV3NGeUhnWTNzSGV2VzFtZFR3TktxUFlTbGs5NFNGRkhNZ0tRY3dVTm5kT0gtX0VOczdVbWhIVU95cy0tRXl0N2dxWQ?oc=5",
+       "source": "Variety",
+       "date": "2026-12-18T16:44:00+00:00"
       },
       {
-       "title": "Amazon warns NYC shoppers of up to $5 more an order, but the City Council says a company-funded study points to 15 cents",
-       "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOdDQwWlhIVHFzdDc5RWZYQU45dVpEVHhUck81MUhVc0VuSUpqR2JYcEhhcm9iZkVkSGhRSGpDUURXSXdtYjFrUnF0bkZaV2ZneVFxZVZqSXZieWROSWM5dmZSb0NjZk1UTkFIS1hDSm1JZjJYSlRKaFJ1Si0xNm5McE1pWk13U2VwbGFjVHJOcw?oc=5",
-       "source": "MoneyWise.com",
-       "date": "2026-12-18T11:30:20+00:00"
+       "title": "Last chance to score the Amazon Ember 55″ 4K TV for under $400",
+       "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPWkFUNGRyNG5rWFdXeDFBTms5MHF2bDc3elBmamxKSEFSUFp1SGFpMkJzUHMtY2NSN2YyRUZsX3NSUGpvLXJWdlFXb2swVDlESnJBU1hhZ3hQNlh2VVBCNmpxa3l1anVXeXQ2U1NfWFMzY2kxOHYxUTFkUDZCN2YzUmZKZGwxNDNWZ1VEajJiemtxSE02Z3c?oc=5",
+       "source": "PC Guide",
+       "date": "2026-12-18T16:30:28+00:00"
       }
      ]
     },
@@ -1691,17 +1661,17 @@
      "name": "Meta",
      "note": "Riesige Investitionen ohne Cloud-Verkauf",
      "q": {
-      "price": 703.8,
+      "price": 714.72,
       "currency": "USD",
       "longName": "Meta Platforms, Inc.",
-      "d1": 3.82,
-      "w1": 8.39,
-      "m1": 13.72,
-      "m3": 3.15,
-      "ytd": 6.62,
-      "y1": 5.92,
-      "fromHigh": -9.49,
-      "vsMa200": 12.11,
+      "d1": 1.55,
+      "w1": 3.98,
+      "m1": 15.95,
+      "m3": 7.36,
+      "ytd": 8.28,
+      "y1": 7.57,
+      "fromHigh": -8.09,
+      "vsMa200": 13.8,
       "spark": [
        664.45,
        667.55,
@@ -1766,9 +1736,9 @@
        627.51,
        651.17,
        657.72,
-       703.8
+       714.72
       ],
-      "asOf": "2026-12-17T21:00:01+00:00"
+      "asOf": "2026-12-18T17:17:12+00:00"
      },
      "f": {
       "etf": false,
@@ -1804,28 +1774,28 @@
      },
      "news": [
       {
-       "title": "Meta loses legal challenge against Ofcom's Online Safety Act fines",
-       "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOT2FsenJLaTZGS2VDbUlZeWpMYzQxUl93SjU1U2xrNW4zV3JmYnFweERpQjM2R1JaNEc0aVVDNzRYQjg4THFuVXM1QlVMTDJ2NXhPWnJuWkR4YlZwNTBRYmZNTEpJb1RsaUhxN1dQekFvT2VMRlhZTk9hd2ZwXzZ6Z3pKaFA4SnFGbXlNNTJKWVFPbm16enc?oc=5",
-       "source": "Yahoo",
-       "date": "2026-12-18T12:26:10+00:00"
+       "title": "Advertising on Meta is becoming more expensive: spending per campaign has grown by 47%, and the cost to reach a thousand people has risen by nearly a third",
+       "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxQUTQ1T1AtdUx2VWFBSWlZQndrNW81bzNpX2NKXzc5aGZfM3FaUTdKVnV0N2lZaHhPMkh4blhhSm5ueTZYTV91VW5fa0ItaFpneUVmY0hRM2lmY2FfZHE2Q1E3M1EtT3o2Ull4Z3FnUDZHQmRVY0xhZXJjeTFXZGFPUVZTM2lLYXBtWGZDQ3FpcXZrclp2eGM1c052WUpHd3VNTzFkNUJwMFotYVE5d083RWJJaGYyN0xFZTU5OUV3aDdNMW42RFEzNlR1UVFEQ0dwZldkTXZqQlJmS0o0QWhvZDRTUkZRV055X3lNTFUtWlZWaWtqOHdfRXpCM3hESXVlMXA1ZlVCMGk?oc=5",
+       "source": "Revista Merca2.0",
+       "date": "2026-12-18T17:15:02+00:00"
       },
       {
-       "title": "Meta's legal challenge against Ofcom fails",
-       "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOc3pBOGs5dEdxZG4yd0toYWJGNFZTTEtNTXNEaGhfbkhGblR3SHJoY0FiUm5FUTNYZkpTek5XWjQ2YUx5UHBuVzBzMmlTbTJLeUMzUEEyUnEwOWNzTE4wOHU0ZGREWkR3T3lsQUViLXpEZHQ5VGROeVpNSGZhTFlSYXJTMA?oc=5",
-       "source": "Sky News",
-       "date": "2026-12-18T12:08:40+00:00"
+       "title": "Meta Targets Big Business With 2027 Muse for Enterprise Launch",
+       "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOS0w0U3Q1X25lTXdsaGpNR3VYV3NiV2RCelQ3TzRKY1hhdXJ5MEp1dWQwZXRSYmk0RW5MNVBNengtQ0FfekloeTNjT1dCU1JQbDdZcnM2QlVGTHNxNTlEcVBhVm1TLU1yMUZyaUtETGN6S3VLQ0xwZFdQR0xhRl84eTB0YkxQRDhQWWVTOTBNQnkyc2xyTVNtclRFN2dhRmxpSEtINmRaRWgySHRPRDl0Q0t6ZFV6VHcydDE0WQ?oc=5",
+       "source": "PYMNTS.com",
+       "date": "2026-12-18T17:09:45+00:00"
       },
       {
-       "title": "Meta Platforms Launches AI Limits for Employees to Curb Costs",
-       "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQcjNBTGhRcUcxdXJ3OU4ydmNiRGU5YjVxNzgwQTM3d2FCOXJFMVItemVOSzZIUC1MdURrWm1wZGhpbWVQYWQ4SjFnMk56eFN6WldRczQ4YU9NcnBScmhxcG1qZDUzb3BtUmNJa0duVTBnejBWa3Vxd1oyMzJiMmxuZjdRLVlHVFo5UG5meVFyMDhQRVRjYnVuUFd5OXZicXhtMzhsNk92aS02NWEtazhST3JKZzU?oc=5",
-       "source": "marketscreener.com",
-       "date": "2026-12-18T11:59:18+00:00"
+       "title": "Meta Stocks Rise as RBC Names It a Best Idea for 2027",
+       "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNV1cwdkxjZVNuQm1MSGZSYlRHMVZidFdRLVlRX2hRc1hNQkZHaVh0bmFmM3ltblpEd1d0TWxreFFRWDJ5bENJWDZoYldONUZ2SXRnNXE2UmZtRi10b1hRZHMzejd2akxzdE1MWHJxRVFNSXdYcGNTTWNaYmNKcm5WcDdEWGRmdXpkX0dzTXNwMmRiTXBLZGdN?oc=5",
+       "source": "GuruFocus",
+       "date": "2026-12-18T17:03:45+00:00"
       },
       {
-       "title": "Meta to roll out Muse agents to enterprise customers",
-       "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxObWs5SmVBa19vSGx3bURBLTRRZVF5OFkzOXMwdW5tb2x6dWU5eHdla3A2d2tYdnVydC1kWnlRMkRUVi1jRmluVmhFUEJieEc1WWtGOXBqNUZVbjB0MU8zRXFFTVJOMnRfUVdpalQzaFhBOE9zTWExbGZhVVhEeVpYeGVJY0lrbkxTV2dTN3FfbkRDTzFRaVFCQWRyUGZNN2hjSDFPUno0ejBZd2l0dUtSdFRtWEJFV0RrU2RTOWNCQl8waWRMUE9DWkJYMjhmQQ?oc=5",
-       "source": "Semafor",
-       "date": "2026-12-18T11:49:00+00:00"
+       "title": "Meta data center fuels $75K-plus Louisiana teacher bonuses",
+       "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQQWZONUxnNkEyY2hIaFUxQnBjQkl3RnduOWFMWW50Y1pVd21oYUJSdzR1SENQMnpQNmR2WmY0bnRXdERDOGUwTkxVbmpzT29kZGtrN0pQOVY4R3p5MEEycGd6cVdXRkh0QXFNNno2M0NzYUcyajN6Q0lUMGJleUNpTHJyRzBWSllETDc0XzRTVDRCYzJGaEQ5NjlB?oc=5",
+       "source": "New Orleans CityBusiness",
+       "date": "2026-12-18T16:48:45+00:00"
       }
      ]
     }
@@ -1841,17 +1811,17 @@
      "name": "Oracle",
      "note": "Hohe Schulden für Rechenzentren (OpenAI-Deal)",
      "q": {
-      "price": 120.01,
+      "price": 120.81,
       "currency": "USD",
       "longName": "Oracle Corporation",
-      "d1": 6.75,
-      "w1": 24.03,
-      "m1": 4.36,
-      "m3": -20.31,
-      "ytd": -38.43,
-      "y1": -33.34,
-      "fromHigh": -51.64,
-      "vsMa200": -19.41,
+      "d1": 0.67,
+      "w1": 24.32,
+      "m1": 6.08,
+      "m3": -18.16,
+      "ytd": -38.02,
+      "y1": -32.89,
+      "fromHigh": -51.32,
+      "vsMa200": -18.78,
       "spark": [
        180.03,
        197.49,
@@ -1916,9 +1886,9 @@
        107.69,
        99.35,
        108.32,
-       120.01
+       120.81
       ],
-      "asOf": "2026-12-17T21:04:08+00:00"
+      "asOf": "2026-12-18T17:17:12+00:00"
      },
      "f": {
       "etf": false,
@@ -1954,28 +1924,28 @@
      },
      "news": [
       {
-       "title": "DCF Signal: The Price of Scale | December 14–18, 2026",
-       "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPNWRaYkxIWGRCeVl3WnctUWx4ZjdqZzRPMEVpRy1MbW5lNTl6aW5ScTNndkJFV1FvLXVHRzlvVk1zMzk4SkRReHkzRmZ4UEFuUF82ZG5JX3lFTEI1bHc4bEl6aUQ4VW9XV2t0UXRKQnR4REJia2lPSE9ZNmlKdTBFdlBFMkFyUHN4dG1GS2JXcGxldzdCZF9ZMkQ4ZTlXYXhwc1E0Q1VmRGtDMTdUM3VNME53?oc=5",
-       "source": "Data Center Frontier",
-       "date": "2026-12-18T12:31:07+00:00"
+       "title": "Oracle in focus as UBS gives more in-depth insight into Project Jupiter (ORCL)",
+       "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNcXJ3dTA4XzVJSG9RTzhDaUZMWHQ4bjJGTkRVdGNsbXRzQjhkbUVLYXJJT0dCSVVnU1A0ZzBoOUZqMTVVZkZhTkVZbWp0Zk9GcThGU3BiR3hKUHF2V0NQaTJWUEFEVmVKWV80QmMtSUlBRUhkMGlTaFRBakFvOHVQLURIellhb3ZqSjU0anNLcEMyclJxOEJLZGdfMmxJLVY5WTRlZQ?oc=5",
+       "source": "Seeking Alpha",
+       "date": "2026-12-18T16:40:49+00:00"
       },
       {
-       "title": "Key facts: Chainlink adds NYSE data; Ondo adds 16-market oracle; Curve adds verifier",
-       "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxObFR1dVpPQmwyOHBfaERtQjRNYXlwRWtZTTF2eHFzX3ItTFNWbWdjek03bTFQUWpMWEV3Z0VlRUtxWldWMC1YR2dRUzVvTTVPU29aYWo0YWtrMlF3U19zSk1pYnZYekIwVm5wc0NLbS1JV0xhYXFqT1dWOEZnU2IxeTVNUWxCMGZOSm1id1NuUlJfcW5ISVVLenpxMUdnV0ltQWFHY1JFb0JBUzd5TmRmRWlISnFvV0tSUFoyY0c3R3RzWGtQT1lzR1dRY0d6NjU1blVDSmlLOGJXTjQ?oc=5",
-       "source": "TradingView",
-       "date": "2026-12-18T12:00:00+00:00"
+       "title": "Address Transformations Cut Control Count In Quantum Oracle Sketching",
+       "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQVmwwbmtEQjV0SGhiZVFtTlpiWFR0STVvTGZRMWo4NnJxMVNLR3lvMkJLbHUxZ1FHeVNCaFA4c3E4eVdiV19FM3Nadk1nT0NDUVl5bUVGVlRoR3BSM01ic0VONXRwN0ZUZFdBSEFsVEFpWXpjZDB6Y2xBb2xZUXZiZFJjUTNkbzlUSlpUQ25rajY?oc=5",
+       "source": "Quantum Zeitgeist",
+       "date": "2026-12-18T15:56:02+00:00"
       },
       {
-       "title": "Oracle Faces Key Technical Ceiling After Earnings Surge",
-       "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNazNna3dTcldzMDZReF95bGctV0k3TEU4MGoxWlFpamFfQkNnRnJUcUFWaGZVdUVDUHotR0tRVHM5YTFqVEtUbFpYNWItZkFyZzVSWXFELUpBSVJmMHpIRUdsQndPUzNhbHRmU2phMXhhV0dIMmVpckJ1VnhBNGpjWm43NllONEtHUDdVYmxCS3NIM0xURmtrREN1b3k?oc=5",
-       "source": "TradingPedia",
-       "date": "2026-12-18T11:47:49+00:00"
+       "title": "Why Oracle Stock Surged Over 20% This Week",
+       "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFA2Z19SZ1J0WWR5MmZFT1hLd2VXT0JOMm5MbURXSUhQckFpUldHeE52WThoUHFTUWo5ZTdZQVJlX0lGMWw1eVFrdG1sZl9ERlpqOWVHZG1OWTM0VFpiREFBQURtUzZ2VWVQaXZWZzFvYzkzbDcycVhR?oc=5",
+       "source": "Nasdaq",
+       "date": "2026-12-18T15:50:00+00:00"
       },
       {
-       "title": "Modernizing mission-critical government workloads with Oracle Exadata Cloud Service",
-       "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQYy05VGJPOEVaWGU2bkhEZ0ZGWkU4b2tRSFprdnN0dHBDR3ZTX1ZBQkx6TzFRUUxRaVdwei1qX0VvcUM1SzZoLU5RdlJOSnJqemlWVWEtbTRzSnRHTG5FOWFCV3JicTFqbzNhOUVqR3FmOVlXWkFnWWNQZlhzXzZ0YmpMWHZubU8tN0hZSlNZNUNlU0U0?oc=5",
-       "source": "Oracle Blogs",
-       "date": "2026-12-18T11:46:03+00:00"
+       "title": "Stock Market Stages Powerful Rebound; Oracle, Micron, Tesla In Focus: Weekly Review",
+       "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9WRzhHUWs5QV9oZUxjQUc5RHVXQmQ3RDVhVTZsbTNLR0c2VlJVN2NQb3c0eFlwdzdxaXBXY25OcG0tXzVHM0JfOHBNWmdPOTJQWmZpVWRWZjEtbU9vZFhaZHRQc1RKWjVQRUxtdVV4R0p2Y0g1eHRxWE1yQXc?oc=5",
+       "source": "Investor's Business Daily",
+       "date": "2026-12-18T15:49:00+00:00"
       }
      ]
     },
@@ -1984,17 +1954,17 @@
      "name": "CoreWeave",
      "note": "Vermietet GPUs, stark kreditfinanziert",
      "q": {
-      "price": 51.61,
+      "price": 54.16,
       "currency": "USD",
       "longName": "CoreWeave, Inc.",
-      "d1": 9.44,
-      "w1": 17.48,
-      "m1": 3.45,
-      "m3": -35.39,
-      "ytd": -27.93,
-      "y1": -23.74,
-      "fromHigh": -62.6,
-      "vsMa200": -38.54,
+      "d1": 4.94,
+      "w1": 32.91,
+      "m1": 13.23,
+      "m3": -33.43,
+      "ytd": -24.37,
+      "y1": -19.98,
+      "fromHigh": -60.75,
+      "vsMa200": -35.42,
       "spark": [
        67.68,
        78.87,
@@ -2059,9 +2029,9 @@
        54.62,
        46.94,
        41.24,
-       51.61
+       54.16
       ],
-      "asOf": "2026-12-17T21:00:01+00:00"
+      "asOf": "2026-12-18T17:17:15+00:00"
      },
      "f": {
       "etf": false,
@@ -2097,28 +2067,28 @@
      },
      "news": [
       {
-       "title": "Racing in the AI Cloud with CoreWeave",
-       "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBEbWY0QWtXamdDTlROTVdCbWhuQzBQcHM3Nk9LWHMtNTc2ZVdIMTExUHhncVJ1ck5RdWZZWmtrajRXNU1ZSFk3ZDRKaC1VSlNDbU1sbUc3VkFFeTRYOWY4YjRXQ2FEdHphUTJLOUR5WUdMSmdlUWxkdHVMRQ?oc=5",
-       "source": "Aston Martin Aramco Formula One Team",
-       "date": "2026-12-18T11:04:42+00:00"
+       "title": "ARK Paid About $375M for CoreWeave; It’s Worth $217M Now",
+       "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPWWpRTmVxd09qWGl3SnZUZktlLWF0LW53WFZhalFGQURrUy1KNWhTc05QWmdPVHo3ektvOGY0WlRzUzhnSElxOE1uSUVhWFh5XzNuMWZIMUZpdy0zblB6M0NKcTliSTkxeDA1TWZZci1HTzJHeE1MOGpiS1RCRGxncVFzdXJKb0E?oc=5",
+       "source": "FourWeekMBA",
+       "date": "2026-12-18T16:53:35+00:00"
       },
       {
-       "title": "CoreWeave faces financial risks from $47B debt: NYT",
-       "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNRXVUcmVHa1FxR3hDRzB6clVLcTN6dTh0VG9ialllYlFpeW5JSWFQazJQUUpMMzQwTS0wSE03TEVBRG5Id21xWTNjYzludk4yR3ZOVm1UXzVnclpIQ1lGbGJhRzBCNThleGZzejU2RmtxWmZQUUw2Z3R0SjBrRlVDQm9BYw?oc=5",
-       "source": "Crypto Briefing",
-       "date": "2026-12-18T10:13:40+00:00"
+       "title": "CoreWeave Stock Is Down More Than 50% Since Joining the Nasdaq-100. Index Funds Must Sell It by December 21, But Demand Could Be 10x Supply.",
+       "link": "https://news.google.com/rss/articles/CBMijAJBVV95cUxNX05paFNwSHBUZVVnRlRaNXVaS2Q5NEhKaDNZalRHRnFZVzdEblFpNWlEazVFMXFQalFvNEZmN0RUa3BvREwwaHVPbnVlTk9JYW5SNVhINVUta1RnY1hObTZPZWNDT2pXWjJJWkNGY1RNYi1rcndSSHpZRHhmU1d0b251RUpBeWpEOHhURU8zNXJTeFhQc3djOThCQjdmWHdOZXNxRnY5czZoZ0t6Z0pxM2RFbllIMGRMNURxZVhPYXhERHJDQ0YzTVU2OE9tUFh3TGRTOUkyTGlPbUJ2T2pnQ2dXTFZYcGdkMkNSZEpORWFhSHVBVFpnMEFIZnlhd0JDYVFyUXhra0xZYWox?oc=5",
+       "source": "Barchart.com",
+       "date": "2026-12-18T16:16:11+00:00"
       },
       {
-       "title": "This Little-Known Company Is Propping Up the A.I. Boom. What if It Collapses?",
-       "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5iTFBTVUVtYy1XYm4tSHg2ODE2bVg2X3NkMEg2cUhBbTB2WFNUUUljOXBVdy04QVY3TXZXSHFuQ0V2Tkt1dm1QcWdJcVU3RnQ3ZjRMMTFldk5LRXdzcTRKLWk1TVg5S1dxNDVub1J3ckF1SjFx?oc=5",
-       "source": "The New York Times",
-       "date": "2026-12-18T10:00:33+00:00"
+       "title": "Galaxy Digital Stock Soars 16% After Texas Confirms 1.63 GW of Power",
+       "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPWS1jVmlsNG1hVG1aTG1OXzBQRTNuNUJNd29FUXNNb3ctQ2dncHkxNW5zQWJXb1poN25QM2ZNYXFXM1ZOVW91cUJMdERmejVxMmw1WVVQa1pranlmTXpDaFV2M3NwbFRxaGVCMjZXLXQ4UHlhdmVVUVl0ajJUZUVveVRhcU8wdk93T1JRTlB6OHA4RDZ2VnBHbHo2UHoxVjJ3b3ktSHZZa2o5RnpEQlNfNA?oc=5",
+       "source": "24/7 Wall St.",
+       "date": "2026-12-18T16:12:00+00:00"
       },
       {
-       "title": "Neocloud Stocks Struggle With AI Doubts But Analysts Don’t Care",
-       "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPQTdpVE02Z0huNE5EaGxHd0hzZl8ybUN0UUFuWlRPUndtMEt1OGhOYWpPM1dBZEpHVFFnc3FBMzIxc2hDamxYM21FVU51ZlhUaEM2d2JGc0k0Z1ZYVUN3RE5PTHN5YnBNc1pTNS1neDZLR1ZLSFBXQnA4YXE0Mm9MS3lPTTczR2xhdmg1NUZ5bXF1WE15bkh0SlFJNmRGRDJjOUJYVHd5b1VvWlhjQzV6TXVNRUw?oc=5",
-       "source": "Bloomberg",
-       "date": "2026-12-18T09:00:04+00:00"
+       "title": "Top 5 Power-Linked AI Stocks in Focus: Which Holds Up Best Among Galaxy Digital (NASDAQ:GLXY), Cipher Digital (NASDAQ:CIFR), CoreWeave (NASDAQ:CRWV), Bloom Energy (NYSE:BE) and IREN (NASDAQ:IREN)?",
+       "link": "https://news.google.com/rss/articles/CBMizAJBVV95cUxNUjJEZGZIZlBwb1gzQ2Y2V0VrT0hVTFRpa1k2S2dvWGNwYjhfTk5rRlFmenpCWlhrQlFjb2EzNHZxYnFZdUhneDBUQ1dTOFBZYWd6VFZUOUo2VmhKOUo5OWhJUVRpWXhIVjk5alJsSGVUZVRBXzhrOXdjbzA2SzB6WnhkbTV6dmVXejJ1RnNZYl9FcEtWVkNHOThjVzVsRXJlOHlLdmZQR012bTF0RU1NSVJtVkhTX19wSWYyNFRHcjUybUNqNEFGSk1kTlMtRl9Kd2NqSEVpMmY0TU1KclB6T21jeXktSmdENVp5QjA3M2VEUGt5STY0RHlTZmlBNXluM2VRbEFaUm44blBta18yNkhWbi1pZC12OGRpMzR1UFIyN1BUY2NDNTAzcVBSRDZhR0dsYzMwZFhBSlhJc05jQ2N6MDVIQU1sLWpzcw?oc=5",
+       "source": "Kalkine",
+       "date": "2026-12-18T16:10:00+00:00"
       }
      ]
     }
@@ -2134,17 +2104,17 @@
      "name": "ABB",
      "note": "Elektrifizierung, Stromnetz, Schweizer Firma",
      "q": {
-      "price": 69.3,
+      "price": 69.2,
       "currency": "CHF",
       "longName": "ABB Ltd",
-      "d1": 1.14,
-      "w1": 1.55,
-      "m1": 1.94,
-      "m3": -13.4,
-      "ytd": 17.02,
-      "y1": 19.24,
-      "fromHigh": -21.75,
-      "vsMa200": -9.48,
+      "d1": 0.99,
+      "w1": 1.41,
+      "m1": 1.79,
+      "m3": -13.52,
+      "ytd": 16.85,
+      "y1": 19.06,
+      "fromHigh": -21.86,
+      "vsMa200": -9.61,
       "spark": [
        58.12,
        59.0,
@@ -2209,9 +2179,9 @@
        70.52,
        69.36,
        66.56,
-       69.3
+       69.2
       ],
-      "asOf": "2026-12-18T12:18:47+00:00"
+      "asOf": "2026-12-18T16:30:22+00:00"
      },
      "f": {
       "etf": false,
@@ -2247,28 +2217,28 @@
      },
      "news": [
       {
+       "title": "Borås Energi och Miljö: Smart City Control Room Consolidation",
+       "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNcU9sdVVCbXhEQmZTVVRZX0VNbnVPSC1LRWo5T2cwU1lhMVN2RDlkLUJlWUFzNU96TWVFSXczTnljMWlNQTNKSmdhbVRRX3VEWHB6Q2hPTWFUNEhfb3hzMWZfY2hoSnF5Smp3dUdCdUNrcjRRZ1VmbVRRWFIwRFZlWFJackJiZlYtSUVOd215SG1zUzNLcEJ3dFdfNzdGS0dyZ09Dc2NvV3FaUVB1eHBWTzU1MVJaYmFRcXlPSzV3bEdUZFUxeEtUNk44YVJ1RzZnRThTUjBKOE1JejlnN0V1NUJWaklsMUk?oc=5",
+       "source": "ABB",
+       "date": "2026-12-18T15:43:31+00:00"
+      },
+      {
+       "title": "ABB wins Azipod and automation order for Atlas Adventurer",
+       "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQeEtpTDhHMUx0TE5iNDE2eXl0cnRzS1FLbWdIWXZLdVNpQVhpZ3E2RE5MOXFSSm82SUg5YndDNHgtWDVLRWJ6Q1pld1NFQ0xhWmVldXZ3ZWlFTE4zX1NOam5tbG9ZRnZiMUc5SFpuSkNfamhoVi1feThwWVMyR29VaVpQaDExeDJIa1RGVXZlbWthckR5M2tWczE0NEo5cm5GOFBPXzQwQmd5U0hVMmc?oc=5",
+       "source": "Seatrade Cruise News",
+       "date": "2026-12-18T14:35:14+00:00"
+      },
+      {
+       "title": "Beyond regular dividends: Nestle, ABB, TCS among 5 firms that announced special payouts in 2026 - Who paid the highest?",
+       "link": "https://news.google.com/rss/articles/CBMikAJBVV95cUxOeXBMRXk2bTV2N19GU0k0RTk1Y3JCM2xIdXhQVU52dVJUbS01VHlWYnN1N0FfaVFEOXQ5cUcwanJ1V2VzYWJRampRZlZvQ0xiYmppOHdkaUlyeGhQSEZjMnJPak45UkFYMGx1c3k5ZHRxZDJXZmtXNm1oYTNnV0lNNW9qZE9Jd0NxTjJhRVpLY0tocExud3JmZTd5eDJOQnNKRUVJUkJSTGNycUZ3dzBGSEFrQzg4aUFSZG5WWDY5Z3U2UTBpX19Qek5LcEtzSDhxQVZjSl9ROEJ0MVUxOVlqMnBIOGNKdXJQU3dLVlRlREN1LXBzVXV0TEhLR0U0WHV1ZFYwdk1XRDNjRm5PVllsYtIBlgJBVV95cUxQSWVoOWNDcnlfRFhSZm04blhBYkI2ZnNoX2V4TUlCU1NUd1FGSGtPSkVWcW11bE53MkRPQXhnYUJmSDV5TE5aSXJqYXVKSmNndlpaSDd5M2tDX0NTc19ZZUpvalZQYVBRRnZ5N1dfeUw5dDl3SDVIOHQ1Q2wwNERIczIyN21vVDl5MDZiS1NBZlRjNzhhVDI0bzIwNW1zYlhJYm9aclo0WXYzVWxIOE1IWFNLdkZ2TDh1Z3dYcDZ0aGxsMTVzLWFNcU01MTRpdVVHM0dEX3hHSGNlNW5VSVRmcUpwUHc1dFB1a2VuSXVYbVJWN2R4V0p3bVNTZzdwXzNsUFdsSW5WdDZVa2NUeHB5REItbTk1Zw?oc=5",
+       "source": "Livemint",
+       "date": "2026-12-18T14:16:27+00:00"
+      },
+      {
        "title": "Data centre surge: CG Power, ABB India, and key power infra stocks in spotlight",
        "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOOWVkQ01pb3hvX0NZNEk1bFl5TnpRNmJvWmJRSWVOMEI5UWpjM3FGenV2RGlWaEJaSUhONFNtV29leVVEeEdQdlFkbnM0QXpxdE9CZmdkMDN2dU9hTzE5TU1BMTdIVEg4ck5RWWFEeXVNNTlYZEF4Q1FXMXAzRENSZWNfX280V0hyV3pDWG81aHk3azVMXzB3UnBJWVhZeGgxLTBUbEp3?oc=5",
        "source": "FlipItMoney",
        "date": "2026-12-18T10:49:13+00:00"
-      },
-      {
-       "title": "ABB to supply integrated power, propulsion and automation solution to Mystic Cruises newbuild — SMI DIGITAL",
-       "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQVkdCeTBmTHlmdkttYmpiaFM3RGh3RDBMYmdsWEZZQVlqd0hrV2RXbWtxbDNZV0p2cmstaUlWMXFDdVBBVTRsaGpPRXFSMEpyRW5TTTdHTFN5d2VTU2k5NHRvX25PZUowLVlHY0sxbnpNenMzTW1vemhzb3lJcTFZdlpZSzFXaXp0dHJIUUVCSDZMRHIzS0JEc1lJN0xkUTFLQVZJWTJmTW1MRHMxcG5MMGZFOFUyWjBCWWp3TlZid25zbTdDWnBIZXZB?oc=5",
-       "source": "https://www.shipmanagementinternational.com/",
-       "date": "2026-12-18T09:50:52+00:00"
-      },
-      {
-       "title": "Is ABB (SWX:ABBN) Fully Valued As It Invests $200 Million In European Expansion?",
-       "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQN3RZYWt0OHFmODJwMUZDeTRMMEs1UFp2U2QwdXhUVjZid2o4VHVQdDNNSlZzODlkWFNoN0JaYmJ0bnlmYXl3aGJuSGYwdEpONDVfU0JoajVwVkpLU3dSN0xrcTUtQkVKRVRjbkVpMlpGY1dlQVJQUE1jam9QbVhQVnFzd05pRTdvdlNya3FGZVBVaVJxcWxNd1RiTnk4aldTMU1ZZUw3WlZJWFA3S2ktT3VacGI5U2ExMnpHdTJkQWpFMEZaWW9LcFZYTdIB0AFBVV95cUxQUFN0LVBUNG5yX3BfWHl6SXhnaG9LX2YyeGdFa3JzUUpIYXZ4ZEdabTI5SnVWNHdkUWFCcmhiMzRNTjFmYWo4Si11U3M0TU10R2JjbVlOSmxMMndzTUFyYnFqc3FFTFhGZmtpNnlGNmlTc21aS2RSSDIwdXBWMnFZaGczSVkwMVFZZ3Z0cEVKWDhtVXpvMnZjNzBBT0NHU0t6NGpWRVlXcDNlSFJaejk4RFdsRkFTLVpXLWF0ajV0cW1yUV9FY3ctVG1YTGVGV29N?oc=5",
-       "source": "Simply Wall St",
-       "date": "2026-12-18T09:11:36+00:00"
-      },
-      {
-       "title": "ABB Power Trader Analysis | StockIQ",
-       "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNRmtyRWZYSUNMel9GdWpLS18xNTU0aExFelNPc1NlVldBemt3aXJwbUtPSUhZM1Z2ZW5tMnVVeU1iTGtNczFoYnVBSXpEX1Y4RE9yV1htQTRvQVBtRndnLW5fdnIzUzBQMUZNcmZESVhGakNpN1pCY2pLNXgyYTFBbEFiaUd6TUJSU1pSNFBNRzFmc3RIYjRr?oc=5",
-       "source": "The Economic Times",
-       "date": "2026-12-18T08:41:09+00:00"
       }
      ]
     },
@@ -2277,17 +2247,17 @@
      "name": "Siemens Energy",
      "note": "Turbinen und Netztechnik",
      "q": {
-      "price": 131.56,
+      "price": 131.04,
       "currency": "EUR",
       "longName": "Siemens Energy AG",
-      "d1": 0.58,
-      "w1": 6.94,
-      "m1": 3.87,
-      "m3": -6.16,
-      "ytd": 9.27,
-      "y1": 10.0,
-      "fromHigh": -29.88,
-      "vsMa200": -11.81,
+      "d1": 0.18,
+      "w1": 6.52,
+      "m1": 3.46,
+      "m3": -6.53,
+      "ytd": 8.84,
+      "y1": 9.57,
+      "fromHigh": -30.16,
+      "vsMa200": -12.16,
       "spark": [
        119.6,
        120.6,
@@ -2353,9 +2323,9 @@
        126.6,
        123.02,
        130.8,
-       131.56
+       131.04
       ],
-      "asOf": "2026-12-18T12:18:45+00:00"
+      "asOf": "2026-12-18T16:36:25+00:00"
      },
      "f": {
       "etf": false,
@@ -2391,28 +2361,28 @@
      },
      "news": [
       {
-       "title": "Egypt Megaproject Gets 12-Year Deal",
-       "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1ISVV2TEFMTVNidWNleVZZdnhuQUhVOXBPRHJfMWFMTFQxUlB1MVp2bm5zVUxZNDhBSDF5cFdjQlZZaXhVdHA3MEsyZ0l5Mk1BSHcwRTRSUE5qWWpCV3hEY0tZWVdLOWVqcU95QkZvZENFa2M4ODMtY05KSDA?oc=5",
-       "source": "Utilities Middle East",
-       "date": "2026-12-18T11:00:00+00:00"
+       "title": "Siemens Energy India's Transformer Expansion Aims to Lift Revenue by 86%",
+       "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOLXJwSUgyLXNLN3c2U1g2Vzk0dXIwc0ZwaVlsUmZsdktldjYzVmgzWXZOX05IZG1jaW82WVktcHg0WDdzN2k1YnFDYVVtYm0wd2Y3c2x2VWxCZzZOTGlCVkNqczFJdkdySU5DcVVzQWthMlVRTzd0T2ozUjJVMUNXNDZ3dVN3dTNTQjNMbEJ4MmFqZUJfMXlxaHNXQTA5Zw?oc=5",
+       "source": "FlipItMoney",
+       "date": "2026-12-18T16:11:32+00:00"
       },
       {
-       "title": "Omterra Wins EUR2.7 Billion Power Plant Service Deal in Egypt",
-       "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPNVp1SlRpV0tDeE5NQjljVzZIdU9STnBrMDZSSTNpWkoxRlpKcnBxODRCQ3BnU2xKYkd2amRYdlp6aHA4SjNyX1BtUWZlbUJxaU1iMEY0dmNwaFZLMlpWYlFvS1VFRG9jYXV3YTc4R0JKU3l6ZHFoMVBUdjczYVNZNXFhOUhOdkw3eXFFMmt6M0lMTzg3bUZGVEZJZ3dwS1NZMHdQdU5sM0tCQzNjT2phUUpqdkc?oc=5",
-       "source": "marketscreener.com",
-       "date": "2026-12-18T10:47:22+00:00"
-      },
-      {
-       "title": "Siemens Energy Buyback Nears 13.6 Million Shares as Two Brokers Cut Price Targets",
-       "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQRmxRQkVGWjZlZmlMell6dlJWZVI1dDZDdGpMYndReWRFMHVvNERSb25FVzhwZDVFZnREajdrLTdQY1ZjNDNZX3liSXV3NU1NUUd5Q1dnOTBaRFBlZFdrVl8wOHJuSWROV2VGWG42YmVXSlh5bVNnNmEzRkpmUVd5dFdRS0tIMEw0amY3bExqN3Q3NjNwQVhqUkl2QVFVWnNkZ0hnaTY0TENWb1NhWXhKMDhRbC1XX2g2dUVQWm9ZNmd2ZUl2TG1pWGFTVGRfV3V2MDJtYlZDZVVNX1JXcVNQWkpIWkFGSlhp?oc=5",
+       "title": "Siemens Energy Slips as Expired Turbine Reservation Weighs on Sentiment",
+       "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQQTFaSmhFSEVlSTZSZW5aZm9TSE03RDRJQTE4UFA2d0hGU0Nsd3Rwd3hhTTRmU2ZTZ184enNlRnMyS3lsY0xKc0dGVlVxSVo0d1UzZmliY0NqRlZtaDdtUDQ3Z1J3eHg5UEVGMzFJaDZyUUI2elZyakJlVnJUaW9RMkdYVG9pcTJoWEJiek5mN2FlS3d5NGxfZ0oxYXlpX0V6NzRoWHE4NmxZY2NjdUpIQzI1a1o5Q3pOMHJlQTFxQmI5T3hKZXBFNjdyMnRYM2I1Z2VyOEFKWkpLTjA?oc=5",
        "source": "AD HOC NEWS",
-       "date": "2026-12-18T07:12:43+00:00"
+       "date": "2026-12-18T14:43:15+00:00"
       },
       {
-       "title": "Siemens Energy India Announces Resignation of Finance Head Nishith Shah",
-       "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPT0JRYmhFM1JPYWVQRkxNYjZSOGJsYzFtY0xwYXdlUVIyUHNFUWlCT1ROS09oYkNrbW5fcWkxajB3UkJLNFNXLVVzemx0bTlneG9SZEJ2cmU1TGFLdjcyYkRWSXpRaGUwVldXMW1FMTdmcDdteXZBNmNTSVRmNmRrNWFxbmRQcmJURkI2TkloenZwdFI2c3BfX1N0bDJFZw?oc=5",
-       "source": "Sahi",
-       "date": "2026-12-18T06:39:54+00:00"
+       "title": "How Siemens Energy India's Plan to Quadruple Transformer Capacity Can Boost Its Revenue by 86%",
+       "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOUHpndUo2T3ByUnR1bFN6d0RmZGNWU2xaRHdSN001VS1yV2dzVnFEWm5EdlhnR3YzT3lEbmQyMGZVa1diUkJucjFTNlRRb3QtbnRkeE9ubTVVc0lkaVVvS3pNS0ZXOUFlQ2V5WGxQRDFlNWVkdFFVMHhQckMyX1R0UVUtMnlEQzJwVEk2OXZMLUY3aHhmYm5KRngwY2RjbnYwRC1FSnpKbnNyZE45YWxpTW5Dbkt4SzVqT1YzNlpSQl9Oa2JmYThsdy15WWItN216Q1h2ZDZ3?oc=5",
+       "source": "Trade Brains",
+       "date": "2026-12-18T14:30:38+00:00"
+      },
+      {
+       "title": "Siemens Energy's Omterra Brand Secures €2.7 Billion Egypt Servicing Contract and Turkish Grid Pact",
+       "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxOZDZJRWpNT0NwdE1GRmVzMmxnMkFJOUNyMHV6Q01falpuVFVZWGFSTWpBSUh4LUhaVzFSQVJSRnlWcTdOU2RETmNHVW84RnBFQVR1ZmVUb1I1RUpQNjRJVWN6am5sWDZKUFlpdFR2d2FLdGM1R1RvT3JoUjhkejI2a25pZVZtMXdVQkV1WWhaUmktY2ZpUHk2WlFSNXdnZHI0TmhqQlFGMERwajAzdHVMZHRXNXpXY2hqZ3FZWkRrRDF6bmR6MVRDb3NJM2xBT2paTWZ5TkVNa3JDMWIwdXlhZF9BSmx2QzZkalhNWXRadnR3U1VBMHVhTXZEV1ZqQQ?oc=5",
+       "source": "AD HOC NEWS",
+       "date": "2026-12-18T12:33:36+00:00"
       }
      ]
     },
@@ -2421,17 +2391,17 @@
      "name": "Vertiv",
      "note": "Kühlung und Strom für Rechenzentren",
      "q": {
-      "price": 190.33,
+      "price": 190.75,
       "currency": "USD",
       "longName": "Vertiv Holdings Co",
-      "d1": 5.08,
-      "w1": 11.66,
-      "m1": -0.02,
-      "m3": -21.19,
-      "ytd": 17.48,
-      "y1": 23.28,
-      "fromHigh": -49.41,
-      "vsMa200": -28.57,
+      "d1": 0.22,
+      "w1": 10.71,
+      "m1": -1.92,
+      "m3": -23.51,
+      "ytd": 17.74,
+      "y1": 23.55,
+      "fromHigh": -49.3,
+      "vsMa200": -28.33,
       "spark": [
        154.39,
        166.87,
@@ -2496,9 +2466,9 @@
        205.54,
        185.03,
        168.22,
-       190.33
+       190.75
       ],
-      "asOf": "2026-12-17T21:00:02+00:00"
+      "asOf": "2026-12-18T17:17:15+00:00"
      },
      "f": {
       "etf": false,
@@ -2534,28 +2504,28 @@
      },
      "news": [
       {
-       "title": "IIT Madras, Vertiv to train 5,000 students in 3D printing and digital manufacturing in Kerala | Education",
-       "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPd3B2WU5PQWUxa1NCdmtkbUgydUpQdlJqQy1VV29sQVJVZVFCT3ZyQjRNeXdjaEtjdEZoTUIyaVJNUmY4NkJEWUJDY1g3MGhTallWTmdNMEZwY2dsMGxCRXp4dmFuVjZJMXdqbU9ZVndfaFRfWng4WVVoc0lrU2FvYm5OWXdweEdjVV9ZMXJZSExhdEVDNW56Rm92U1hOdTNoeFZqdjgwZ0FLdkxwblg5Zlk0ZkJvdm1YdlJFaGhHUUpVS0dwMXJxckxCSURZSnVrbUYtdTdkX3pUZDQwV3UyLUVTalBrdS05RXBtczNNWU_SAfYBQVVfeXFMTTU5ZTdnMEFmNE1oa1B3LXFPZnI2d01NbmY0akR0UWRXODhzUzhpN0dkYlk0TC1vMXpBSmxsYm9NaEdrWDVORWhORkdFLWtyMkM3djlMQ29Cbng4MTBtbjg5b0ZpV0VSbkRYa0RqbzNtZ0p2X1BkM1R1Z0ZYdlJ2X2hwU3Q3TnQxWFE4WUJHZjYwc3NGdU5VOVFjMTdCR1RUWU8yR2YzV01JckhHdndCUmtndFRyS3o3a3NFRVVKNjE3ejQxUTk5T09mTnZpeUh4WTVsOUZudUlTN0lSSzk4RG5YcERMM1NXenF4bXZ2ZGVHOU9qdmJR?oc=5",
-       "source": "Hindustan Times",
-       "date": "2026-12-18T10:22:56+00:00"
+       "title": "IIT Madras has teamed up with Vertiv to bring 3D printing and digital manufacturing training to around 5,000 high school students across 150 schools in Kerala’s Idukki district over the next three years. The initiative aims to create livelihood opportunities and eq",
+       "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5YTmZnS3pVRHhVT0ZtQnpHMVRPakFXUkxGYjdoc2RBZk1oZU93U0RuRW9DUDhBLTJidm9ETFpONURoT1Q3MmlsVWRDMkpMSWJ2UXc?oc=5",
+       "source": "Instagram",
+       "date": "2026-12-18T16:31:30+00:00"
       },
       {
-       "title": "Vertiv and IIT Madras expand rural digital manufacturing initiative",
-       "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE56VHRoYWlvWFprRlFkR0dibXRLZk9VYzZLUGRHd0V2WFBFNHhxYzhtcDRaR1J3bHFjbjhWZE1JX2U2cWZ0eDF4bS1MTVk3UEZNV0phWTViN1d5V09hNVhzUWlHQmhWVzZkQXd4TGxjaG1hOF9KdHpF?oc=5",
-       "source": "Manufacturing Today India",
-       "date": "2026-12-18T08:54:25+00:00"
+       "title": "Vertiv And IIT Madras Partner To Build A Rural Digital Manufacturing And Entrepreneurship Ecosystem In Kerala",
+       "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNLW9MMThVRlJQTTJDUDdpMDhITzJza1dXbUJFU0dDSElBaTM4N09FWm0za2hxYnBEeWdKOVZLUGNWd0ZhazROd252N3Jocm9Qdk1HRDJwSmVMeExVLUFCWGNGRC1ILUZtemRXYjAzUmo4MXZWNkFUTmxYVmRja0x1Um9EZlZ6ZmZSQU4yMlVnSHhuWmdpZVJUMVBOZWV5OEROUERpTVl3Z3VrUzRoLVBkdkZyVGdIZS12Z0ZuUjVjWGo3eGw5LUs0V2w2WlFmLUU0R1BGUnMzdUlZSEtSM2ZyVTgzU254a1FWN3ZaLXh0MW5TZnZKQ2tr0gH8AUFVX3lxTE9RMlY3cHJPdkJlQlV1TWdBbHZpWVUxRkhwUDlrRTN5dDV1Q3JyeWVoa09zQjNXNnotX2liZ3c1ZklhX0JEXzFUNEQ5ck1PVlhrRnBXYjY4bDhFT21BMVhFVzB2UnRrczh1TXRBSkFWOXAyVHpnRzM0TTZLWWlmck9IeGpqVGxkMDhKcm5LbU5CallMTW56b0FsUXJUcXhld3JKdC1SV1VyaXF5Z2I4cDFJSVZ6M0ptYUdOWTJVOFNPTkdDOXpyRjREOUhEcWVUclphZ0NURWh0OHY2bmRtTFhsMGhxX0VqMlQySlhOQUFrY2J4d0RFOS1BSW5DMg?oc=5",
+       "source": "ETV Bharat",
+       "date": "2026-12-18T15:44:47+00:00"
       },
       {
-       "title": "Vertiv and IIT Madras Partner to Build a Rural Digital Manufacturing and Entrepreneurship Ecosystem in Kerala",
-       "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOMk9kSk9NZ2prREVibEJDcEYxWkhOX2MycnBfOGhWMWhuY0tPaXRNUlZqbXF3WmdXdno1ZXRkdFlUMS1BNHZGcUcxT1NYSS1oX1Z5LVk3RTBvbDRzeGwydllOSS1wWWFSQWxNVkJoMUZYYm90MHpaUWgxWWluZk5UNlVyaVJ0SEUwRmpGR2MycEVuc1QwcEhqdThoRUI1VEc2ZGdpSTBjbVM3Um9SYVpRcWl4UE5IMHgyUGFPTTExemoxVEtiQnhRdjNZdk0?oc=5",
-       "source": "IT Voice Media",
-       "date": "2026-12-18T08:22:36+00:00"
+       "title": "Is Vertiv Stock Increasing Your Market Risk?",
+       "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOX2hjMm9LMTJoUFgyVVpJQlA5Vkh5dExXdHNoV3FZQi04VGUtd09lSzVjcWxjRnhCMDd6VUhlYjBxOUV1SVVxZ0E2RUFZY0hOcTlzM29jODJjZjhsR2JuWFlycldGcDlJUi1laXZMU1ZVOU5oTE9PRmtCMHI1YzVDa0ZTSXhIalVFR2NqUjhndDNZWlh1aFltUFJRQmdiVVdHTmNfUk1n?oc=5",
+       "source": "Trefis",
+       "date": "2026-12-18T14:50:10+00:00"
       },
       {
-       "title": "Vertiv and IIT Madras to train 5,000 students in digital manufacturing in Kerala",
-       "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPVWljaHA3WHltQUdSZGFhT0RRNGhFUmcyTy03LVFaNXVVTURaV0FUX28tWmE4QjFlczljN0RQZlFuQmRjVmRhbktWNFJreW4wTm5GeWRKV0xycVJHeXRrek52MnZVc0plNDdERWhFZUpuZXF0bjlIUWVZeVJKYnpvNXVPRERYU3NDTjhXanZHci05cU5KUEVkaWxsUTBVX0ZoT3ZyLTdnRlZWak00c3c0?oc=5",
-       "source": "varindia",
-       "date": "2026-12-18T08:14:07+00:00"
+       "title": "Infineon Shrugs Off Micron Jitters as Vertiv Supply Deal and 300mm Silicon Carbide Milestone Take Ce",
+       "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxPZWQyNlQwS0NwSWxSQW40WC1QR0RVd05SOFhURDdTQ2E3NHhITWhIRGdrcS1EWng1dE5KeVNxSGVZQVlheXR0ZU9vTGQwbjRiMjRCT09CcTlkR3dkTXhPU2hQU1E5TVdiS0xUOEFKeUFaVlp5SnY4V0JSWEs1QmlKaWh0MWFfYXQta2dLVDBqWXdZRTRvZDEzLWVBcHN1WE5ZZTRTcHlSVFdTVEEwQWhOa003WHNJa20zTXpOaDNBNjhqSVRWOFNUYUF4ZTNycDl2MWQ0UFVabHR3ODNOM3Z2eVcxUFMxTlVSR0hmSktsVjNfM091Y1NhWlNjQUltZw?oc=5",
+       "source": "AD HOC NEWS",
+       "date": "2026-12-18T14:43:15+00:00"
       }
      ]
     }
@@ -2669,17 +2639,17 @@
      "name": "Novartis",
      "note": "Pharma, Schweiz",
      "q": {
-      "price": 130.28,
+      "price": 130.04,
       "currency": "CHF",
       "longName": "Novartis AG",
-      "d1": 0.74,
-      "w1": -0.96,
-      "m1": -0.91,
-      "m3": 13.19,
-      "ytd": 18.87,
-      "y1": 20.92,
-      "fromHigh": -4.04,
-      "vsMa200": 5.88,
+      "d1": 0.56,
+      "w1": -1.14,
+      "m1": -1.1,
+      "m3": 12.98,
+      "ytd": 18.65,
+      "y1": 20.7,
+      "fromHigh": -4.21,
+      "vsMa200": 5.69,
       "spark": [
        107.74,
        109.9,
@@ -2744,9 +2714,9 @@
        133.3,
        132.42,
        129.74,
-       130.28
+       130.04
       ],
-      "asOf": "2026-12-18T12:18:35+00:00"
+      "asOf": "2026-12-18T16:30:22+00:00"
      },
      "f": {
       "etf": false,
@@ -2782,28 +2752,28 @@
      },
      "news": [
       {
+       "title": "Where AI meets trust: Perspectives from Novartis leaders shaping responsible AI in healthcare",
+       "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNY1Qwb3lIdzNrWi1qX3RxZzZoMkJGSVZQS1JKUldWenI0MGd5WExFamRVOVdMc09kZlZjNWJhNnNmZzhxTl9VOEliNTRiT2p1T1R6VDZaMFNOY2h2eGx2MnB4aGV6eXk4Y0lDTWRIYWQ0R2ZNLU1kb2xGLU9hQk9FR3pkdFJDVDR6Y0FYUFNpQzhQMi1nVDRUNWJsclVNNzNRTGtNVFVUUWpBTVU2SkdKeElXcHh4bEZ1blNYa083bXlTQVREWExz?oc=5",
+       "source": "Novartis",
+       "date": "2026-12-18T16:39:54+00:00"
+      },
+      {
+       "title": "Novartis' drug scores first approval for Sjögren’s disease",
+       "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQRnY0ZktQSkk4UW16dWR2UlVGMjlMOXhObmxDUDhacW0wb2dJWDZzMXMyUnJvRS15bWp4WUk2MmRaekZlcHJMby1FTzgwYnMwbzI0bGptM2U4b0wxM1dMbHNMZUdoazJOYW9sNW43dXJSc1RvRkdxWWU1YzU0dS1CcWJ0THNyeHlYdjdWamNtZXVzTlNiX3pSYzhybFdEUQ?oc=5",
+       "source": "Drug Discovery News",
+       "date": "2026-12-18T14:39:54+00:00"
+      },
+      {
        "title": "Novartis eyes Rhapsido’s paediatric expansion on late-stage CSU victory",
-       "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQMF9fUnZ5R3JNWS15Q28yYlFyLWpCZTFnREtNTnJHZmpfd0NuWHJpMjQ3V3VWOWFuNGJiRnRMWXpieXFCUkpqZERXekU3c3U3ZTdsXzJCQkdpdDd6ZndGMTVGdzVYQktrcDNkNHJ1bjhSR2JWenRMenc0QnRUamJ3QnFaM3BncmR0SFRxNzFhYUNrQnhVYkg1MFI0RjN2MnBURkxGMQ?oc=5",
-       "source": "Yahoo",
-       "date": "2026-12-18T11:34:02+00:00"
+       "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQSlB4cFlCckZSb2FzM2RNbFA2STNnbjZxVDNRQXJQM0RLOWxPbWQ4QXNGYmhXZ3dHUnpMUnNmYWZpY1dEOS0zMXBnVm5yYzk5Zk1KRTZqc0xUZ0lpMldTMFFiU0JWTUo3b2F6WkEwU05UYllIZm40R2xHcTlRZjhXVHJpRkdhYlh2aDhwbmszbTBnRW5TSkZB?oc=5",
+       "source": "Clinical Trials Arena",
+       "date": "2026-12-18T14:02:30+00:00"
       },
       {
        "title": "Novartis Stock and 2 European Blue Chips Worth Watching Now",
        "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNcHN6OVRSYk5tZzRRRkdTbVRlaDc0LWZkQTJDUnFYM1BrMnVMUDk0enF0TURWc2pUNjhQd3ByNHhuOVgxVlRlVGZCaFNPT3duSDRTRE1TSGhKY3Q3eks1ak9GSENXcmlBX01YMkh4OWlDOW95bGFsaFlJQW9DcE94TE44d21sazlzV3h3bUs0Q253djk1RzEtbzRBemE3MWxuV09WdWRNeFpoLWdjN3lGVW9LUVNNd0VTalVjV1puelpzRnFrb01DQjNJODhqZWk1RnY4Z09YYnU2WmJrWEHSAeMBQVVfeXFMTlo1enFYclNsVmtrT3ZyMHptanZnTFZwYVQ3bEp2QnduaVZJQW96cnR2aFVhNlpObzN6RWpnU091TFFYQmtOejVhR1pyT2Z6VUUwTEdBX0dkZ095S08yZXZnckVfU29ScFZkbzVIY01oWU9PaW9zY0hvZ081UHg2dF9DaW1XNFRUMXZicm0tdUQtaWdGNWktYldzYXFoWnYzdGxYNzZCMGZTZ3hieVZmVF9TS2pVSng3WDE3S3JqbE1ObVNid29HRDBPb2NIVC1abXZKU2JTZkZmQjBqUnNCSkVZTGM?oc=5",
        "source": "Simply Wall St",
        "date": "2026-12-18T11:13:56+00:00"
-      },
-      {
-       "title": "Novartis secures EC approval for Cosentyx in adolescent HS patients",
-       "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQR3YyQTZYLXZ6ZWFwXzYzaGJVSFFQNmpQQWlKMGphYjJCdjVPTktGaEJhV0xLc2ZPZmJ3a01VQ0U4b3AxaE9JV2JXY2RrQThfRHhoalh5bXNOYm9leExJajl2aFZVUTdjUDJOUVR6Y0VnNWxzLS0td0hfNV9Sck03dU1UaHhCa1c3NzdkTDRBU1lTTnAyc3UxVnp5eGM5VjR4Z1ZmRmZEbGJQWXlHT2pnUVphNW9BbDlS?oc=5",
-       "source": "scanx.trade",
-       "date": "2026-12-18T10:31:17+00:00"
-      },
-      {
-       "title": "Novartis wins EU approval for Cosentyx to treat adolescents with hidradenitis suppurativa",
-       "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNQkdmLWRJVFdfTzg3TGJPeWpzazlGSEdSVzRPdU1aUlhET29DdmJtckN0Y1RMcUoxN2ZMWGlwMFU3WlhwYTlGWGFTYUtrUlZQVkY1bjBKbFdVX3RGSEJPamRhb0tyTDdVYzQzZk5abFVldlA5WlUwbVMwaHE3WWUzX1dzaTlNdHZ0R0Q0ZndBVXU3dm9hWjNHeUVwMnpPUXhNYUdwaXVQckxpT3UwZk80QnFBSFVQa3ZaTmRyMm5rZVhLZDR4TzVvMDJlYVVxTlczMS0tOU9n0gHcAUFVX3lxTE1jbEhQZzNEZkp2bnAwUEhRWDA3UmxJVVlBaTdMbTFHRlZWSGJYejdEUDJIdHNwTWpCMDkyNHBTdlRGbWtzWE8wTVd6ZkFHUmRBRTFjeHJaekg3OGF4UUZwT2pFZWRjRG5JSTlDM1VMdnBDYUd1OERHUm1hdERzSDJGMUZpQkt2dEpNVHhoRnVVcXN5elRWZG1pSVg5ZVBWN09wdEE5ZENvOVJlM1VpX0VjV0QzaHgzcTVYcnp5WTVHMFZsOUFhQnhZOUJxZWxBSVpLVmV2SzFJbWs4RV8?oc=5",
-       "source": "Indian Pharma Post",
-       "date": "2026-12-18T07:27:12+00:00"
       }
      ]
     },
@@ -2812,17 +2782,17 @@
      "name": "Roche",
      "note": "Pharma und Diagnostik, Schweiz",
      "q": {
-      "price": 410.6,
+      "price": 410.8,
       "currency": "CHF",
       "longName": "Roche Holding AG",
-      "d1": 1.03,
-      "w1": 1.58,
-      "m1": 0.74,
-      "m3": 12.55,
-      "ytd": 22.49,
-      "y1": 24.42,
-      "fromHigh": -2.56,
-      "vsMa200": 14.24,
+      "d1": 1.08,
+      "w1": 1.63,
+      "m1": 0.79,
+      "m3": 12.61,
+      "ytd": 22.55,
+      "y1": 24.48,
+      "fromHigh": -2.52,
+      "vsMa200": 14.29,
       "spark": [
        330.0,
        339.4,
@@ -2887,9 +2857,9 @@
        421.4,
        407.4,
        401.0,
-       410.6
+       410.8
       ],
-      "asOf": "2026-12-18T12:09:51+00:00"
+      "asOf": "2026-12-18T16:30:22+00:00"
      },
      "f": {
       "etf": false,
@@ -2925,28 +2895,28 @@
      },
      "news": [
       {
-       "title": "Q&A with Teri Roche Drobnick",
-       "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPUVV1UnVYcVNkbm5adkdCWTFEa2xqWkxkQU1VZ0FsbWMxYXcxc0JGM1Q5MmJlc3ZYNGtBVkFWRkRKay0tTXJESVFhMTRFbHh5OGFOUkROY3FESTQ1SkFxRFhYdXpOc05JbnJDNXBRbm1lYVVxZXJvaWFaV3kxbXNOUXlR?oc=5",
-       "source": "Book Q&As with Deborah Kalb",
-       "date": "2026-12-18T10:01:00+00:00"
+       "title": "Alzheimer’s and the trillion-dollar question: can we age in better health?",
+       "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQNXItc0R0NHpsOGwyN1lNTnZnWm9oNzRfeXZqVGVPTURFV2ZkNnZDaXZnaTROb29YSDlwcXJfWlhKcHRRMXJ2ZVNZZFktYjVUbXJNT2cyWVNNU2ExYnJXeEZSTmJ6eElQY2pJSHpiQVVZdGVHekpjX2NUeDNsOVBBdzdmZGc0TG9ZSno2dHdjaVFIVVpOVHBDMmc1UVNsbnFOci1ubEhEX25feml2ZElxX3RqaVhON0Q1WUdBNnQ3M3p0WUMtV1F1TXZOQk81Q0RRcGdjWHAxOEZHQ3cxNmRkQWpoZ2xPaVNr?oc=5",
+       "source": "Deutsche Bank AG",
+       "date": "2026-12-18T13:58:10+00:00"
       },
       {
-       "title": "Le Puy - La Roche (2026/27, GW 17): lineups and stats - Ligue 1 McDonald's",
-       "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBMTXZxV0IzS21uNWVLX3VDeGJSQWlWdmNxT21BUkE2bHZWZ3N2eXZGM0Q4NFNiSElJZnI4bUc1RC1PM0R1ZVhoZlJ1Uk85TVkyazZWN1M0dWRmN21tSWgyN1VkeG9CWHdnQnNBRDEzX0M?oc=5",
+       "title": "Death Notice of Mary Roche (née Callaghan) (Tower, Cork)",
+       "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE96TW4wcC1DN1Y4NTJydXJ6WGV5X0pJMTRzSFBhdHF6Yy0zSmlUQ3gxM3pDbWl3RzZwZ3VTZXVOT1JrTE9WZDc1QUUycEhFUWx4YXQ4REF6dWR5bEhIdmwwaHE4d2tDNUxQQnBvRGlB?oc=5",
+       "source": "RIP.ie",
+       "date": "2026-12-18T13:32:25+00:00"
+      },
+      {
+       "title": "Aubagne AB - La Roche (2026/27, GW 25): lineups and stats - Ligue 1 McDonald's",
+       "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5sbUhWem9Hem5CUlF3Ym9EWmZqY1ZCNVkwYkdaUHY4bmVzMlVBYWhzTGlFV1I5UnU4a2ZaLXVRM3I4MWd6S21sOFpJYW96blZoNVQ0SkI4Z05IMzBxTEpOUVVOTFhHblY0UGVlWEJIaUlOZFpEQzRlalh4Yw?oc=5",
        "source": "ligue1.com",
-       "date": "2026-12-18T06:12:25+00:00"
+       "date": "2026-12-18T12:14:19+00:00"
       },
       {
-       "title": "La Roche-Posay AC75 B1 rolled out in Naples, mast stepped, but no sailing",
-       "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOV2tVTXBidndyRXl0NVgzcE9HMExGS0wtbTU5dFVGODVVZmdqczN5NjdOdURYVThpZ1BXOEN1MkRaaXVYV2dZVWNzaEdVUWZpLW5NRGN5Ui1IWXMwcVZPeGFaYklmSC1JcGhnN2xlNTd5TUNTQjZkLWxmTkloS3FnR1drVFNUSUVtTzhLUW5RQ2kzMlpiMHdyMF9adWVyLVRa?oc=5",
-       "source": "Live Sail Die",
-       "date": "2026-12-18T03:30:34+00:00"
-      },
-      {
-       "title": "Entente Roche Novillars vs AS Guyans Vennes live score, H2H and lineups",
-       "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNaDQzZGs1NXJjd0VROTNPZk1Demt0WjF1aU96eUVJNHJqdXgxc1BOcloxazYyb3R2dG5sWmNqMGlfV3A4WHBCQ1V0TVhWSEg0aEdzeF9nR2tnRXdQLVNldFNQQWhmSGdnUDJwRHhFMFpzUzFOSC1DTmdBblY2YmpOSGJmRzlZdkgxLTVHX3hrZ3Z3YzhpU1E?oc=5",
-       "source": "Sofascore",
-       "date": "2026-12-18T02:26:15+00:00"
+       "title": "RF@80 Week 32 Mary",
+       "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBqYVhtcTJmLUY1MmVnbUJmNlFuUDdUbWt2Q3pxeDN1dHUzR3NfWFQwRzF4RXhPVlJmdjBHQWxyb2IwWEpPcl9zMklBdEg?oc=5",
+       "source": "DGM Live",
+       "date": "2026-12-18T10:11:48+00:00"
       }
      ]
     },
@@ -2955,17 +2925,17 @@
      "name": "Lonza",
      "note": "Stellt Medikamente für andere Pharmafirmen her. Die «Schaufel» der Pharmabranche",
      "q": {
-      "price": 703.0,
+      "price": 705.0,
       "currency": "CHF",
       "longName": "Lonza Group AG",
-      "d1": 0.09,
-      "w1": 1.44,
-      "m1": 5.46,
-      "m3": 28.85,
-      "ytd": 30.72,
-      "y1": 32.59,
-      "fromHigh": -0.85,
-      "vsMa200": 24.81,
+      "d1": 0.37,
+      "w1": 1.73,
+      "m1": 5.76,
+      "m3": 29.22,
+      "ytd": 31.09,
+      "y1": 32.97,
+      "fromHigh": -0.56,
+      "vsMa200": 25.16,
       "spark": [
        530.2,
        535.8,
@@ -3030,9 +3000,9 @@
        692.2,
        694.0,
        702.8,
-       703.0
+       705.0
       ],
-      "asOf": "2026-12-18T12:18:51+00:00"
+      "asOf": "2026-12-18T16:30:22+00:00"
      },
      "f": {
       "etf": false,
@@ -3098,17 +3068,17 @@
      "name": "Eli Lilly",
      "note": "Abnehmspritzen (Zepbound/Mounjaro), ein eigener Megatrend",
      "q": {
-      "price": 1325.0,
+      "price": 1311.06,
       "currency": "USD",
       "longName": "Eli Lilly and Company",
-      "d1": -0.46,
-      "w1": -3.28,
-      "m1": -6.4,
-      "m3": 14.97,
-      "ytd": 23.29,
-      "y1": 25.37,
-      "fromHigh": -8.21,
-      "vsMa200": 15.24,
+      "d1": -1.05,
+      "w1": -4.64,
+      "m1": -5.18,
+      "m3": 13.72,
+      "ytd": 22.0,
+      "y1": 24.05,
+      "fromHigh": -9.17,
+      "vsMa200": 13.86,
       "spark": [
        1056.88,
        1076.98,
@@ -3173,9 +3143,9 @@
        1390.95,
        1407.6899,
        1347.48,
-       1325.0
+       1311.06
       ],
-      "asOf": "2026-12-17T21:02:50+00:00"
+      "asOf": "2026-12-18T17:17:19+00:00"
      },
      "f": {
       "etf": false,
@@ -3211,28 +3181,28 @@
      },
      "news": [
       {
-       "title": "Huntsville approves $230 million TIF plan for west Huntsville, Eli Lilly area",
-       "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNalN5Z2N6cEJ0QXZ4Z3Vwb01CLWx6RWlNS2ZBdTNlYmF5Vkl5ZlV5QnZCbE9mcGdIcFBrSkZSdTR1TWxZSzhmcktWUFZZanZBeV8tSE93Y20welotZ0ZVdDFoUEVYSVpaZTY3SzFFNlhyZ3VzZW41dmVyRWlXQVNrd1JobEp3eXpSYkZRNlFjWElwdEQzVW4yblFZYlVIWTdOT3NPZF9BclFDNzFpNGpjNTZUT0JBbFFXbWRtelF4Z2hnbjVCZl9WRHZlN3BSeFlJQTUxNWNsUk9JZ0V5OERVMGNmaUNrQnFGbmplUWRHVFpTdFkydkE?oc=5",
-       "source": "rocketcitynow.com",
-       "date": "2026-12-18T12:23:15+00:00"
+       "title": "Novo to undercut Lilly on price with new obesity drug",
+       "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPZlRLTldCSVplMkZGT0hEZVdGRnE4X3FCbEg3clZ6NUUycHhKVTN0R3liQ3E0dDQ3c284TWFzNTVGNl9HekxRZzNkaDllU19ILWdZbWZmNUtuWXpDX3JJYWZwSnNaM1pSREpmZXFINlptY0lZX2NXajNFbmxKc0RTM0hLclFHNjJIT3JxTWpxX29ReEpS?oc=5",
+       "source": "BioPharma Dive",
+       "date": "2026-12-18T17:04:21+00:00"
       },
       {
-       "title": "Edison Scientific teams with Lilly to build AI agents for molecule discovery",
-       "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPbzdFRGxDSXBHUGxNN09nOEpBZllaT3lEZFoxUDAzWHhDZmM3aERMWHhTc0VCdVJKbDl6UUo2WkNhU0JfWjctZFJ2MHhfQ0Y0UTlfcEdITTV1Xzk2X3JHTGt3LVozaV8yQVoyNGVEVElFMlJlSWQybVhkX2lmLTZ4Mjl1VnhyVklEMXNmSlIzSWNnaDdNSGN1TzVNS3M2UE0wSGRhVHJTOTJIZklfR0dEOW1IaHhGRHRDRzE1Vg?oc=5",
-       "source": "The Pharma Letter",
-       "date": "2026-12-18T12:19:16+00:00"
+       "title": "Eli Lilly's Zepbound to 'Reign Supreme' Over Novo Nordisk Despite New Weight Loss Drug Approval: Analyst",
+       "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxQZUdBcHVpQmVsNUFGQThKdVNUcjJXYjBieHNxNWEwT19zRml1cUdfN2RyQUtCWGp3cWNScUszRG01NWIxVWxQRHQ4UUFjakQxQ0VyMXB4dE8xSHFhWWswb2thZXZDWklTaElYbEpYbTZHdl9yMUF0QmhEX1RnOFBCa0dGQlFFOTJTR3BzVWp5WVk0UlJiSUt5SXAyaWNRMDBLeVhNelNORjdfdGExUkdPUVNxeWlBQTM3TlE3a3MzUjgxTHRFcWJmcVRPdF9lUzJDLTBXVVZGUXpGcEhlc25IdVJlX2FkdzZfN255M0tIVTk2U2ZNR1lSNGJfMUdoZmlrUllFR2x0aw?oc=5",
+       "source": "Benzinga",
+       "date": "2026-12-18T16:50:30+00:00"
       },
       {
-       "title": "Eli Lilly plans fast rollout of its obesity pill across 30 European countries",
-       "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPTWtpUENSWUNUdjhodjZQSXRPNmZNTGZJb3RUdFdhblpzZy1NVDZIbDdBZHRqSmZRYTVKOG1GMTUwSnZJX3M4QVV0X3hZWTctTlZTTFJqeGp4Q2RQbVpNYXpPUUF0VWJYdGd6ZG03cU1BWG5rNmxvVzVnQ1prczh0d05R?oc=5",
-       "source": "Quartz",
-       "date": "2026-12-18T12:18:33+00:00"
+       "title": "Eli Lilly and Novo Nordisk Stock Fans Have a Major Development to Watch",
+       "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNVjNLamlUS1hIOHNCQnp0VV9qcXRWSHE1QWNybWVHZjM2NU9WV2VyRVF3dWV6TEd4LWZCdDY1Wm9xNDRtREhTM0FEcTVsWUd6dWdGSUhucHVxNnNQcXp6R0lXa0pzUlplUjZYanNjYXdCR0lHNmQ1R2toTE9JeGw0N240bVZMaEZrYkRxZklSVV83ZGRfWmh5SFA1WW9UVnVsQ2d4WkF4YV9DcG93V0NF?oc=5",
+       "source": "GuruFocus",
+       "date": "2026-12-18T16:30:00+00:00"
       },
       {
-       "title": "Eli Lilly to Begin Foundayo Launch in Europe This Month",
-       "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOUTZQMW1wNGo2aUZLeE5PaTFXUTV0blV6SENUU0NraVAzMmtsZ05KdVN3OEprc0xxQnR1cXhDTEJYQm1Fb3VrOXJaU1drbUlNM0hsSkx6eUhZTWp6eHVoSlQyUFZMNFZlQ2FTazRXOGREc0lYVFFLdTlmNFBKbzQwMTlfd1VCbFowLVB1RVQ0U2FQQk0yc2NiQ3psS3Bpc05hdjFKbHctVURYV2lP?oc=5",
-       "source": "marketscreener.com",
-       "date": "2026-12-18T11:49:42+00:00"
+       "title": "Agents abound: Anthropic conjectures and Lilly partners in AI drug discovery",
+       "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQWjVyQ0NBSEcxZ1NLRno1THRZNlNFdEFLVU1WTUNPblVVYVN0d3RzeWhlVmRYX2FSUDJ5cHNwSkZfeVJwMU1IaHI3LWNGVHJQYzVjWERHN3hYVFN3VmtuNW9kUW1MS1FYVUw4WURMYnotczFsWmx0LTJ0UXQ2bmNpUHpONGlqUzhEYnVfOTdkbV9oMGdvNUgwVndKV1Nwc2pud0E?oc=5",
+       "source": "Fierce Biotech",
+       "date": "2026-12-18T15:10:00+00:00"
       }
      ]
     },
@@ -3241,17 +3211,17 @@
      "name": "Johnson & Johnson",
      "note": "Medizintechnik und Pharma, sehr stabil",
      "q": {
-      "price": 252.92,
+      "price": 254.27,
       "currency": "USD",
       "longName": "Johnson & Johnson",
-      "d1": -0.23,
-      "w1": -1.66,
-      "m1": -9.25,
-      "m3": -6.4,
-      "ytd": 22.21,
-      "y1": 21.42,
-      "fromHigh": -11.49,
-      "vsMa200": 0.08,
+      "d1": 0.53,
+      "w1": -1.63,
+      "m1": -6.76,
+      "m3": -5.82,
+      "ytd": 22.87,
+      "y1": 22.06,
+      "fromHigh": -11.02,
+      "vsMa200": 0.58,
       "spark": [
        208.31,
        207.78,
@@ -3316,9 +3286,9 @@
        264.38,
        266.58,
        255.67,
-       252.92
+       254.27
       ],
-      "asOf": "2026-12-17T21:00:02+00:00"
+      "asOf": "2026-12-18T17:17:21+00:00"
      },
      "f": {
       "etf": false,
@@ -3354,28 +3324,28 @@
      },
      "news": [
       {
-       "title": "Airfield Bio Gets $285M to Advance China-Licensed COPD, Asthma Drug Candidate",
-       "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQSkFHNDNRdk1WdndsdlhJQXNhWk1vX1BaWllXTVo0c1VRY0JXblZfa0lZN1I5OS1vaUNidU10b2wxcFZ0bGZoYXotZk14OTlveGlBNmQwUWN3ZHo2LW9zcFhsNDZ4RFBDYlM1Sl9CUmxKbmQtMHdmeHdpLUJOSTU5RHFuMVE1VUU0WnVwNHU1WlRwS280cV83aXpPek85NGlWMmZQZVBSal85VzMySnNIaHNjSXg?oc=5",
-       "source": "citybiz",
-       "date": "2026-12-18T11:02:57+00:00"
+       "title": "Fuschillo v Johnson & Johnson (No 3): High Court rules on disclosure, testing and cut-off dates in talc group litigation",
+       "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxNcVd3QkQ5NkZDNnR5aGNidFBwVjBaN2ltQ3h1aUd3SXVkZUwxaHVFYWdHYk9QNmZ0TXFBQV93REIxRG5HYk9CUUNlMnRsZ2d5bE1JUWU3RmxVNFpoS3VSVXhTTG91QU9xcktwX0tWUnNHVkh1b1FGUkp2cTh1T1UxdG1zem9iNVlva0lSczNLREljaWdGREtSS3lKXzllSnExd185SHh1em82Ul9QX1RZNGlKaHBKWlNGa2RDTS02d0FLdmpIRkRlZXBKajJXek51N2FZMnVtSXpmS09HSFhDUVUyRENSWmZFWENRdGRxelRJQmpzTTdCSnphWkZuc1ZpQVpj?oc=5",
+       "source": "Solicitors Journal",
+       "date": "2026-12-18T16:48:00+00:00"
       },
       {
-       "title": "Nanobiotix: key milestone in its phase 3 trial against head and neck cancers pushed back by three to six months",
-       "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxOYTRpRy1CaVpmbnpEaUl1MERPNFQzYUlrZEJ0a1hfWkxfRVFrRVhSVUFfRFotVUtyM2djaXh1eEN0Tmg3VFZoY1FtaUhNSkhrV3F0MUQwNFo5M09iX3l5cE83SG1XNVFYTkFFZkdDZDlxRzMzemdRV2NCZ2dnTVd1TU94RU9McEtxekNKdk13ZzRyenBJbGM0Y2JxV21pLVR5SmhmLW84cUhSSVN3YkhBdkVNakY1X28xTFU1TXVWOEhfam5mTHdnci0xVFhqLThXNGU4dVZEZ3pPQVE2dHNIeFlQN3NsVHN3S0lSQkRmQnlZcnFXOGoySGF4RVZRUQ?oc=5",
-       "source": "Idéal Investisseur",
-       "date": "2026-12-18T10:28:00+00:00"
+       "title": "Mass Tort Settlements, Bankruptcy Maneuvers, And Non Admission Of Liability In The Johnson & Johnson Talc Litigation",
+       "link": "https://news.google.com/rss/articles/CBMiowJBVV95cUxNdFZBNnhEekZmYUQ1SURfZ3haeHo5dW1UTWUtdDZHa2pXbEFKMXBZdFlGdE1xdDhmb0lOZ2diVGZucnFrcHpSZi1pWG5IbE1JSUFGY3FDaWRfd2hnSlZoWTgwV2JWN1h5ZHhsYWlnV2R4QXNQYkd6c1QtaDlNVERUbkc2MnhJVDZLWjktVl9pYWpkeUZQQy1lY1RuWEg5MV9tSjcxckZHUFFxYy1NaTcwMlJ2TGhiRW9GdkExQkNHOTRVc3hTdUN3MV9JTEJhQ21LYmRWVEhEVTRoQTJEQ1BpQXp1enpkZnVlMWRMOEhYVmUtdjlGSjRya2xvYkRrWWNrakl3YjFFMmhfbUxFVXdDM3d4dkgydGZqcTk5dWloSy1UWWM?oc=5",
+       "source": "Legal 500",
+       "date": "2026-12-18T16:31:06+00:00"
       },
       {
-       "title": "Home Depot or Johnson & Johnson: Only One Gets My Dividend Dollars for the Next 20 Years",
-       "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQQ1BIeDFscE8zdE4zZkFBcWgzQzRDMGNHWTJHWUdkbDRRWnRiWjg4UXl3TXlyYVpNcnRmQktObUhld0VLdnR5QVVHNUQxZ2RKZ2h3Wml2aTlXbFhHdnN5M3pQaFQ1N3hGMDFxRUtDdklBVW14WjFwMmN0Qk9TNE5yTVZ3MXp3YnViVEw0anN5Z2pRN2xoUS1uSnBodGJfRnN2cVZzWE1lbER2QklWUUVReA?oc=5",
-       "source": "TIKR.com",
-       "date": "2026-12-18T00:22:30+00:00"
+       "title": "Nanobiotix Shares Plunge 35% as J&J-Partnered Head and Neck Cancer Trial Slips to Late 2028",
+       "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBVSWFicHU3RXpFRFRGSml1NFRJSXdNakZfWXh0eC1KTFN0dWpFOFNwcm9YY2pkcUxrdUZEenZtam1IYTVOX0U5N2M5Rk9MNGc2Q055REdBNjFOSFRNeVg4OGJZY3JIUVhHTVd6YW5qT01tdUFQUmc?oc=5",
+       "source": "BigGo Finance",
+       "date": "2026-12-18T15:55:00+00:00"
       },
       {
-       "title": "Nanobiotix Provides Operational Update and Next Steps for the JNJ-1900 (NBTXR3) Development Program",
-       "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNSXFRYnlZWFBRcGF6b3dWZFNJWUlVRktwaUlsU2NfN3RiSmVlNF85N2Z0d2tGbGdhYXVNWWJaVkFMQzFQWF9BbXpyTDhZS09EOHhHZG9hbzFlSW1GWGFHdUlEOEFGbTRpam5rRDRwOHRRMENuV1N6eHNuNUVnZzlDYlpEZFVWNi04SFBDemEwZnpJZ005YjFLb19XR2pzWEZ2RFRjaGxlbkJrb1ZkdU00Z0RYWQ?oc=5",
-       "source": "Quantisnow",
-       "date": "2026-12-17T22:49:21+00:00"
+       "title": "Why Is Nanobiotix Stock Plunging Today? - Johnson & Johnson (NYSE:JNJ), Nanobiotix (NASDAQ:NBTX)",
+       "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNbXVjRllZQnNIbUFJQzhRV3BKNlJpLWNDOTBjNXlzUmExUWl4N3lKZTl0YThxTnNEMW5EM2dGcHJEWkcwX1RZR3RwVWJJeTFtZ0ZqY1JXQWdCS2MzdHQtbUZYbGp2SERKQUJ2Zm93emNjaktEVWYwSHR2QVExVnU1TzZoVDRSNjUtT1VtOW5nQlBiTkxXdDJKS3RDc3Y0S184TE0yZVZfS3dEZUNUa2IxN21hSmlRSC13eE9kNnVDUlAydG1KaGtUVQ?oc=5",
+       "source": "Benzinga",
+       "date": "2026-12-18T13:57:10+00:00"
       }
      ]
     }
@@ -3489,17 +3459,17 @@
      "name": "Nestlé",
      "note": "Lebensmittel, Schweiz",
      "q": {
-      "price": 84.7,
+      "price": 85.09,
       "currency": "CHF",
       "longName": "Nestlé S.A.",
-      "d1": 0.24,
-      "w1": -2.99,
-      "m1": -1.55,
-      "m3": 11.05,
-      "ytd": 7.57,
-      "y1": 6.03,
-      "fromHigh": -4.12,
-      "vsMa200": 4.83,
+      "d1": 0.7,
+      "w1": -2.54,
+      "m1": -1.09,
+      "m3": 11.56,
+      "ytd": 8.06,
+      "y1": 6.52,
+      "fromHigh": -3.68,
+      "vsMa200": 5.31,
       "spark": [
        79.88,
        78.74,
@@ -3564,9 +3534,9 @@
        88.34,
        86.37,
        86.34,
-       84.7
+       85.09
       ],
-      "asOf": "2026-12-18T12:17:53+00:00"
+      "asOf": "2026-12-18T16:30:22+00:00"
      },
      "f": {
       "etf": false,
@@ -3602,6 +3572,12 @@
      },
      "news": [
       {
+       "title": "What makes a workplace worth growing with? It starts with purpose",
+       "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOcTZYY09tLTJSRGJ5bFZLdWRwWmVzTGRENm1yWkNjV2hsZFFFMW95OG45eE9EdVBrMkxMOVVGbWtFUGxFeDh6Z202ZmdYOEZPLVZOOU8yUnJRZnlqYzBET1RFWi02T0tqNkRtUE1oN2RZV1gyS3k3MV9RVk5XNzZnWFRlVlZOZWIwNXVQTlNqd1VjSlRoTjBMcjY1MzY4Y0ctM1hF0gGoAUFVX3lxTE9CTmdkei1BWXU5SUhBVy1rMnk3cVE2RzZ4TUxaeldYbmpQSkRpeEI5S1ZXSkJiQ0Q0SkxDQzlXMFBoaDlmazJfMWZCVDRkSUIwdFkwcGZPMXlCSFpRVnhQTU5vZkE5SXNwWWdXQXVTUWlncWxfU2ZTeDFqOW0tN20zXy1iVXprNHdneWNWXzBwc1F6WDRMWThIQ3dJNGlfeGhFcjZuYi1MWA?oc=5",
+       "source": "Inquirer.net",
+       "date": "2026-12-18T12:47:00+00:00"
+      },
+      {
        "title": "Sussex-based global company hacked and employee and customer data accessed",
        "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPTi13YnhpTms1dV9vMUlPUjBpazJOMjdqamVaaXh0Mk9JR1NMMXRTQ25PdXk3dncwWnhieHBUazBfSDMyX2xBVXVZb3Zoc2M4Y2NLckhKUTVOR25VejJBR1l0T2hrWVpMVkhCOTBSRWdwckh4NVVMYktrZXRIdThzczRVcUJJRFNuTGo1RVFPMTNpZmpRMzJv?oc=5",
        "source": "The Argus",
@@ -3618,12 +3594,6 @@
        "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQLUJDV2RITFI3VjhBVDJTcG9walhodmIwckNoMkFYYWp1UGlCS19kb3RnWGFZMUNZaHRQTEhhZ2VyM1VyRkQtWjFxRGw2MEtKdDZlZUY2bGpKS3VHQk9sU0NKRjdWMFQ5aFk0ZWlwMkVBc01vZkowT2VPRVRJYmE0T1FOb25GcDhObGk1bThSbmFoaFZZXy1KU1hCam5iaEVET3h5Rzk4TFhnMHpUMk1PeTU4SWhzZzEzSTFWaVFtLTBmdDBEUXFDN29xUDdxZ9IB0wFBVV95cUxPLU43LVlMRjBvS2NGZ3gyMkdQVlpjSTNvV0MxaVl1OWp2c2dSaldXaVBCYktmV29lenJXTjYxQ09qQ3BmMXJPXzNFMGpoVVg1WW5mN1A0NGZ1NEtNNzQ1STBjTVU3OFJGMUpUZW5KbzhDX1hMemtsNmV6a0xkUzhYamNNWkpSNWJkeDdkRHhYSTVyVW1PT0tHWkJVaVBtZldpSEZjR09qOFlmT1U0Z095dkVqQ0JtS1ZYQ2ptNkEzQzBvNGlqQ3h2MUVmc0plbmlIODdn?oc=5",
        "source": "Simply Wall St",
        "date": "2026-12-18T10:11:32+00:00"
-      },
-      {
-       "title": "‘We have priced and we will price’: After Nestlé told investors it would shrink coffee packs, Nespresso fans say pods taste watered down",
-       "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5mbml2NmxyQWd5S1QtRU11blVtY2VHUmNjcFFrS0lwcFQxZUZEQXFFY0diVWNveU40clpmNnJfSnd6R25xWlZBaHlQUWQ5X3BpOXhrOWhIdUFMOW1CVGJLM3g1WkJqLVcxZUVDbFRWYzloSGhHODFHUUVqaDFLbkk?oc=5",
-       "source": "Fortune",
-       "date": "2026-12-18T08:00:00+00:00"
       }
      ]
     },
@@ -3632,17 +3602,17 @@
      "name": "Procter & Gamble",
      "note": "Hygiene und Haushalt (Gillette, Pampers)",
      "q": {
-      "price": 171.9,
+      "price": 174.64,
       "currency": "USD",
       "longName": "The Procter & Gamble Company",
-      "d1": -0.51,
-      "w1": -1.05,
-      "m1": 0.1,
-      "m3": 16.5,
-      "ytd": 19.95,
-      "y1": 18.13,
-      "fromHigh": -2.93,
-      "vsMa200": 13.55,
+      "d1": 1.59,
+      "w1": 0.91,
+      "m1": 2.55,
+      "m3": 19.3,
+      "ytd": 21.86,
+      "y1": 20.01,
+      "fromHigh": -1.38,
+      "vsMa200": 15.28,
       "spark": [
        145.52,
        144.49,
@@ -3707,9 +3677,9 @@
        175.15,
        176.53,
        171.84,
-       171.9
+       174.64
       ],
-      "asOf": "2026-12-17T21:02:36+00:00"
+      "asOf": "2026-12-18T17:17:17+00:00"
      },
      "f": {
       "etf": false,
@@ -3745,28 +3715,28 @@
      },
      "news": [
       {
-       "title": "P&G to Webcast Discussion of Second Quarter FY 26/27 Earnings Results on January 22",
-       "link": "https://news.google.com/rss/articles/CBMisANBVV95cUxOQTJRMVVSNmNEdThCSDNUQnlqTTIxd3VyLVRkRlpIMkRGcjA5RG90aENVSFVGdVQtQ2hCUHpYd0ltdGZmejFFdU5uUHdzSXo2YjlXV1BubElENmFkOEZVNm11UG5mWVpUc2R6T2tzZXk5el84SjJ4SGZqZHh0WHNoaHpEV1pXanpoeUNhRS1WRXNSTm5sUV9pcnlidUU5c3BhcWY4Qldtb3RnaXdqWFFBaWJZWURGMDVfRGJ6Mnh3enkyN2U3VVFObnVNZDhHWDRRazlFbmhSUHZyRnJ6YTdIcnIwNElmMjhmR19ib2FFVGctVDRTVm5kclRiLWs1Uy1EaFRsZW5IM2ZzeFlWZFZfZVJ1MjRvQkdCa24zYTZ1UUR6UXM2Nm45VW8wdm5oTDFXZVkyOUVCMnV4bG4zeFZoUWg2ckpwcTVSeFBLdHNSR3ozU0xmZ1U5djlJRXJQTWo4dVh4NTNLQlBRZjdVMFhYMlRhTUdzUjhSX1U2Z3ozQW5UVEpqSXQwM0lrRGZWZnBsRDY2MjRFb2o2RUh4TFZPenBsZE0zQ1NLMEJfMHpMTkc?oc=5",
-       "source": "Business Wire",
-       "date": "2026-12-18T12:00:00+00:00"
-      },
-      {
-       "title": "What Procter & Gamble (PG) Holders Bought Into",
-       "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNUlUweHAzcjlsS25EMnk4cVAzWk9wSUZpSWFlTGZZdXZwVDIxcllUNlU5Qk0tWEJIOF9meFVtUkxBandTLXROcEkzbHV1aHFUZ21IVFVLcWduTUZYMFBPZ1Bxb0hMZGl6MGlpSm03VEdQRnlLQzRxekRNZnNzT3B0LTVQemZiREwySUlaNDhLWTltNUFLd1dPdTUtaGxDSWRQUms0aW1VMll2UXdsSUtXZ0Fn0gG3AUFVX3lxTFBiaUZoYnZiMXBhSHkxX1dFaG5wdEkyMFRvek5aRkRPVUdBNjVhTHRJelJac3ZfcXFuVnJYQlhjeGFnQkdjUXpyc3Q1Uk9CR3VJemtfTDg4bXhxYjVESGFxc0pKZk5nVUcydkR6b2xHcUx0OVhicFVidThwRlhGVVduWG1WU0J3Z1RIYVhYbjBqbHpIeDc0c0JESzFRc1RBZXFWVHpOclhqZjJ3M0I2QzJkRzNCN0RDbw?oc=5",
-       "source": "Simply Wall St",
-       "date": "2026-12-18T10:11:25+00:00"
-      },
-      {
-       "title": "Procter & Gamble stock gains to EUR 161.64, up 0.91%",
-       "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQbUNneTdXWmFCQUVySDVRd2h5d0ZNVVJtczJUYTM2a1d2MG90TkVYMVFCMEtwYllmc1JPY29GS1BSTzY1YUhhRlNZT2psVk95dnpKc0hFUGlGM0Myd0ROUklsa2lldGFFYnZqZ2NMVzFwSW9zSTBMSTViRndhUlBrZE1oSWRTOXgzd1VEM2xBMmVjTnltR3VCRzhoTGd6N1g5VEpEZ25qTlhZVks4S3gteGtZbVQ1bUltekE?oc=5",
+       "title": "P&G Draws Twin Upgrades as Citigroup and Piper Sandler Raise Targets",
+       "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNajYwUWJoTmozcXlYYU5LZ2VXSEVtNmFvS2R2cnZvcUN6MktXcGtxZ2tacm16ZERISXhwNUU3M1BQYWlmN296bnItNENPWW9wU01tOHRxelFoMW1uR1ZuRHNTVkFxR0VoNHUxSk1jUVAtbmM1dVEtN0tkRW1tWjM2dG9HeEQ5REtGSG1rdER5UHhMbWNYQl9HNExDMTRHRkVuOGNjdXR3T0lWVm9tQldYd0dOd0wzM2s0SHhDU0hDekJBRWhfUzljQXFYam1DVFpJeGlqckxIbWFMYVQ3?oc=5",
        "source": "AD HOC NEWS",
-       "date": "2026-12-18T07:25:41+00:00"
+       "date": "2026-12-18T16:33:23+00:00"
       },
       {
-       "title": "Procter & Gamble to Acquire Dermatologist-Backed Skin Care Brand DRMTLGY",
-       "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOVGNWT0ZOaVJJRTZnYWNTMmh0X1RRb1FERy1rMzc4T1VDcFkydWktZmRnRFpnQzVRTDRJYUNmZU5FQkdSd1AtRGQ0bXhLYWNIQVdIdlZiajhNdWhoYWhGNmdLdUYxUGo3X0dHd2d2My1wSTFFM1N6TW9sVlMzclZQcWowYjVFa25xU3R6UldUXzdKUzRLMHdYNnFac2lTTkRZZVlEbndCdkNsdFU?oc=5",
-       "source": "Global Cosmetics News",
-       "date": "2026-12-18T01:17:40+00:00"
+       "title": "Procter & Gamble Becomes Walmart's First Partner in New Content Creator Marketing Program",
+       "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOT2xmbzJWNXpRamJvNHdXQ0k0c2VmX1FaN1FvanJQZGRxeV9SYlRxWTZsNHBhc1ROQ3gzckNFMnJBQ2g5bWZIdkZOdlFqd01xRnYzNXJFZi1xeWZVR1FBTVl5WGNUR0I2VWxGV1pDY0NqSVpHT1ZHYXFSalIzYTVrbmZBOUNwSWlCU21lQ1phXzN2dnoyb0lYM1BvYlc2TDdSWUN6Q3F4QnhIWEtmWWxkMTZuekNQeWlo?oc=5",
+       "source": "RetailWire",
+       "date": "2026-12-18T14:57:00+00:00"
+      },
+      {
+       "title": "BofA Securities Adjusts Procter & Gamble Price Target to $205 From $190, Maintains Buy Rating",
+       "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQenUwWGpxNF9CUWlkSVhKUTV1TVIzRTRvRUlFV2FuTGJFSWhQUXZGbFg3ekdBdmR6SXFIUnU5UFptNEVQY3lwMlpBUFBLMF9iTlRWSURkX0Q3anZ1RmtyRFVGbXFIU1VNMXNSNFpuS3NfekRJV0VOLTNBMXp1WlhBZnJZQXg1MV9UdEJUaTNGWUxkMk95WXZ5aEo3RHJUb2J2YkhYYzVJSEhTWG1BdFRwTVFpel9mOXZNZ19VVVVNUi1qeUF2ZGdkT0N5QkFqa2lHMENaTHVrRTM?oc=5",
+       "source": "marketscreener.com",
+       "date": "2026-12-18T14:33:25+00:00"
+      },
+      {
+       "title": "Procter & Gamble stock to acquire Drmtlgy skincare brand",
+       "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQUFVxcmh2TF9zeHcwVVp2ajlMSHRsQXdodVBSOW5iVDY0S1UwVGYzZ1JTWHVwOXhYbjVPY2haT01TMzZfVDhIdWpwQUMzN3UxQ1FUTkRkR2lwLURRdURGSHUtVmJEZDFLazFYM2l5RjRzbWFpV3NmZWJwT2htbVJiR2pLelJ0UHZiTTlrc3dFUE8wMWRBNHRvczF5MWxQZnh4MDAxa1k4SlJtNS1FSTZ5M2RzRXRJOEYzWXc0NzR3?oc=5",
+       "source": "AD HOC NEWS",
+       "date": "2026-12-18T13:18:36+00:00"
       }
      ]
     },
@@ -3775,17 +3745,17 @@
      "name": "Coca-Cola",
      "note": "Getränke, Dividende seit Jahrzehnten steigend",
      "q": {
-      "price": 92.79,
+      "price": 93.9,
       "currency": "USD",
       "longName": "The Coca-Cola Company",
-      "d1": -0.38,
-      "w1": -2.51,
-      "m1": -6.07,
-      "m3": 5.37,
-      "ytd": 32.73,
-      "y1": 31.88,
-      "fromHigh": -6.72,
-      "vsMa200": 8.76,
+      "d1": 1.2,
+      "w1": -0.3,
+      "m1": -4.27,
+      "m3": 6.4,
+      "ytd": 34.32,
+      "y1": 33.46,
+      "fromHigh": -5.61,
+      "vsMa200": 9.96,
       "spark": [
        70.36,
        70.11,
@@ -3850,9 +3820,9 @@
        94.85,
        96.08,
        93.33,
-       92.79
+       93.9
       ],
-      "asOf": "2026-12-17T21:00:02+00:00"
+      "asOf": "2026-12-18T17:17:22+00:00"
      },
      "f": {
       "etf": false,
@@ -3888,28 +3858,28 @@
      },
      "news": [
       {
-       "title": "Coca-Cola’s iconic Christmas truck is on the way 🎄",
-       "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPdlc5UUlPWFVPVG9Ub2p2ckI0R0RSclBQOHpnZ1NLMENzYWw2endZaGxTS3hyWl9ERnprQkVUWDQtUndISjVOUkN6Z2xBdk5FLW1rbkoyUW56S255ejMzbTlWMUpyRTMwcC1ZRzl4MEtPYTBlS0VZX2twemVXSGd4WFdOdF9pTGkxZ1dWdVNkcDlfYTA1VEdwQ3hFT1htN2ZwbDVkVzJPNEROUE9FcW5VZmFMQjNfUQ?oc=5",
-       "source": "Facebook",
-       "date": "2026-12-18T11:37:18+00:00"
+       "title": "Class action lawsuit claims Coca-Cola violated TCPA by texting after opt-out requests",
+       "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPTHJLSVlKZkY0ZkZIV3J1dnZDX2p5SVM3RWlkemJJREItT0I2QktqUjdQM3g3aXV1T0JpenQweUdlQ0hiVzZkYkhZT0pBWGIzMlBYd2JHUy0tMTktaUtiU0FqMUF0Y1FDdk1XYnVvMnkxQWRhY3pKalBNNFU1d3h0ZGRPeVJZdjZTTHo3T050enV0SmhTd3ZBbjRpS05RWlo1bHZyMDhKeXVZUFJQVTZubXdfMWY4XzM2MzF5WmlYM0Z0Q0NhcFdQT3NBV3V1UTUwMkg4X2tERFVQQ0ZYSXI2Qw?oc=5",
+       "source": "Top Class Actions",
+       "date": "2026-12-18T17:04:55+00:00"
       },
       {
-       "title": "Coca-Cola is giving away free limited-edition holiday ornaments: How to enter",
-       "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOTkltLU5XNWVPOFMwcW5lSHM2cjJGdC1NS0N5YzJTV29PQ0wxY202WW1zZm1PY0U5Zkc0LTVaMjRwR0JxTlBSYkN3OURLMUxQRFA5TkNPRFNDSVpjTFlWVW9oRkp2SHZFOW5qWVJJSWlraFpWTHFHcFBTWDhrSXdUNmhuYkVqUklha01sWlRFT3AxUG1GMlE?oc=5",
-       "source": "Mashable",
-       "date": "2026-12-18T11:33:58+00:00"
+       "title": "Five Companies That Have Raised Their Dividends for 50-Plus Years, and What $250,000 Spread Across Them Pays Each Month",
+       "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxONlY4bk5fTDBPaXdlX3hvRkdtb0VJaXBMR3Njb2tmTFdDVzBIMjBLaW1kdjA4TUpjWS1MZEhFRTlpR1hVWGVtREhIN0pfWWxZLVVwX0pXZHphaElqQndBak5odjJRWkJ1NEc0WnhNUkVfZVZmWVZYZllFNFh3TFIxTi1Vd1FDeXFHRjRLTEZxYWNpOGxBenpORGlraml6R3lEWVpUTjIwWXVwZ3NqZTY1M2hrSEpHZ3o4a3dteUkzNWRMd0N6TmFHTEpTTTBkd19Qc1VtU25PUy0wZS1ZZGIxVF9kYmtEMWpiSzRvTWN0WWJscnlpUkxpNTJqRQ?oc=5",
+       "source": "24/7 Wall St.",
+       "date": "2026-12-18T16:12:00+00:00"
       },
       {
-       "title": "Coca-Cola is giving away limited-edition holiday ornaments for free: How to enter",
-       "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNRDZKVWhsY1l0S2tWemV6R0duaFExZzltdzkyTEtVRENXTVR5aGFPMHdIM0xUanhSUFZqWnhDTjYwMGM3Mnk0Y05ZM1JVcUU0SDF4VE1ITTNNcXNNXzUwSlRFc0VoWllieDFsRENjMnFVZXVpcm9mR1p4UGUtNmJOeWQzUVIwWGpVVEE?oc=5",
-       "source": "Mashable",
-       "date": "2026-12-18T11:13:39+00:00"
+       "title": "A Coke and a smile",
+       "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBEdnVEM1hDNUx2NGxIQ2xmamtkQUR0ZDZGSUptd05DUXp3OTM4UDdfV21ua0pUU01tNThVMUN5TUNnRUJNMVlyQ0xKcFQzUGNXQl9WREtjcTczOGFIN3FLdk13?oc=5",
+       "source": "Lehigh Valley Press",
+       "date": "2026-12-18T15:38:22+00:00"
       },
       {
-       "title": "Coca-Cola HBC takes 75% of African bottler CCBA, leaving Coca-Cola with a quarter",
-       "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQWnB5UnVzMlVGSTJGZUNRU1Nza1RXTVFtRHo1cHVaRlB4c2hYM3lyQ1JHbzJvV1BaNGZ4aGtVRk9rRFZ6SU80ZjRVYTRUeExNcEZWZTduc0xqYVVzcEVWOEpIX0RPbVNEOGk0SDc2VEg4M1pCYUZTeVUzMG10MTFKOGFwUVBPcmd0dGJj?oc=5",
-       "source": "Tokyo Brief",
-       "date": "2026-12-18T11:09:37+00:00"
+       "title": "Coca-Cola Holiday Instant Win: Prizes, Odds and End Date",
+       "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1tTjBIcS1GV1kxcHJWTXZMaWdFUjdvOGxNV2N0bTlpTVVMTC1lR21ndGNOQUJmN1VmVzdJRmRjWlBJeTdlZlBhVEwzVzVUei1oWkpqeGRaS2c4WDFzUWQ0OGVBR2NCQllJTVFrUllBbnROY1U?oc=5",
+       "source": "Digital Boom",
+       "date": "2026-12-18T15:19:41+00:00"
       }
      ]
     },
@@ -3918,17 +3888,17 @@
      "name": "Walmart",
      "note": "Detailhandel, profitiert, wenn Leute sparen müssen",
      "q": {
-      "price": 120.12,
+      "price": 122.2,
       "currency": "USD",
       "longName": "Walmart Inc.",
-      "d1": 0.58,
-      "w1": -3.61,
-      "m1": -5.8,
-      "m3": 12.48,
-      "ytd": 7.82,
-      "y1": 4.61,
-      "fromHigh": -10.49,
-      "vsMa200": 1.06,
+      "d1": 1.73,
+      "w1": -1.59,
+      "m1": -4.05,
+      "m3": 14.49,
+      "ytd": 9.68,
+      "y1": 6.42,
+      "fromHigh": -8.94,
+      "vsMa200": 2.82,
       "spark": [
        114.83,
        111.61,
@@ -3993,9 +3963,9 @@
        126.04,
        126.22,
        120.36,
-       120.12
+       122.2
       ],
-      "asOf": "2026-12-17T21:00:01+00:00"
+      "asOf": "2026-12-18T17:17:26+00:00"
      },
      "f": {
       "etf": false,
@@ -4031,28 +4001,28 @@
      },
      "news": [
       {
-       "title": "Kuka Home names VP to manage Walmart, Sam’s Club business",
-       "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOaGtIVTNtdjRrbFBSNzA0UTlHNU9UdndnTUJucDhRYVNzdXJFNVZWbGUzUi03LUowN3p2WWZQZmlJcURpeFF2dDctdGNUUmxadG1LclB6c1drNnJnSHk4RUs1WkxwaE9hYkh2c2NMVkZyTUlsbUhyX0JtZ18xS1B3R2ZNYkZLYkFudjlVWGpCMmw3d1Vva3BsQVFDX2dtM0ZldDdkMkhsaw?oc=5",
-       "source": "Furniture Today",
-       "date": "2026-12-18T12:27:38+00:00"
+       "title": "4 Things To Buy at Walmart After Christmas",
+       "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQSmVOT3d2dG1Va0prOUtqTUpHOXhQaXJDbWJ1aVVMTXJRYkFNaG9rVlQ3amVpdF9USkZMTml3ZW5BNURwd0ZabGNNZUpNa0lRWjBjRVFUem0yYTVFR2FKUURvTkFOZ2gwOTI3UEl4LTNXR2JqcUQ4WHRHSTdkZjJMWA?oc=5",
+       "source": "MoneyLion",
+       "date": "2026-12-18T16:59:03+00:00"
       },
       {
-       "title": "1 in custody after police chase ends near Walmart in Montgomery County",
-       "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNRVZtZUt5aWl5OTFkeXNiX2tfSEVMaEs4SXlSVmhrMXhjRlVxRzFnV3g5U05hZUJxZW9ydF8za0doaTJCLWwxTzdIS1F6Y3JMdkQzbzZyakJ6OVRldFVWZlhVVzlwZ3c2dm9lN2ZGbF9OdENPenlUVEZPWVVCMDFvTFRVbDR6cUd4b3JfeVhjODB5SmEtMnZPXzlyQTRLY09TdEQxVUpJWXpvNUxFTjhjbVcwaVBOTTBzbnlGaVN0dVJqS1dLSFRz?oc=5",
-       "source": "WHIO TV",
-       "date": "2026-12-18T12:23:57+00:00"
+       "title": "We found celeb-approved Christmas gift ideas at Walmart from Drew Barrymore, The Pioneer Woman and more",
+       "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPTWY5empVYWtWVmVYelpPRUN3THEzdkNuR3RhSEphVGdzLUhsbDJxaUY0czdTMFp1RF9mMHQxUDZfeWVncHR4d3lNS3pVN091Q213bXA3aUZRc0JYY1dTSk8wS2hwQVRXV2drM2FuZEVkTWVCVzAycmlOemVmdHR4S2IycXRQMTJLSnR0NXhDYkZKY2pWZ1pmVGd0amlrTXZsdk9JV1dnYjdFbTNhS19oWWs3VlMyTC1CNTdUcnNMT0FlQTBnLWlWQ1o5eWZicl9nZVJqczVaZG1wUjZJMXdzVkZkc3lib2wwc2EwcGhod2xBZ2VVQXc?oc=5",
+       "source": "Yahoo",
+       "date": "2026-12-18T16:54:16+00:00"
       },
       {
-       "title": "Two women charged with felony shoplifting at Byram Walmart",
-       "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOeUtSeW5LTFJXQTEwMlJGaWliQk81S3ZXLUpWX2hkb25KaUprZlpNNnhDbGsyTGpWREdZRjRfLXhtTnZkNFlaeS1QdmpYVmdlWHRYS3BxX3NFVzJzWlBRLXdSYVQxQkZZeDkzS0IybDBIaHZ2MVY1ZVZvY19BSkduSUZDeVlsUnVxUVF1TnpCSUtXZGZlV2Y3eDVyTkRaMUw5aFdOQjdaRVo?oc=5",
-       "source": "Darkhorse Press",
-       "date": "2026-12-18T12:19:05+00:00"
+       "title": "9-month-old dies after being found unresponsive in Defiance Walmart parking lot",
+       "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQcEp6OWl2dkxtdWVPNHN0U1k1a3RqQlN2dlhodDNOdGpFUkFGZDBrQ3hiS3g3b2xfcFVseEpmVGo1aURfNTNXMDJpQTYwTXdEUnF1VWR3MWtmb19ZbXhZcDl3MUc5RFpraE5XdHl5VlFITm45Vkdkd2RZMDQ5cFRGVkpBcDR0V2czSUUtaE0tb2J2Wm5Tbng0OXRTalRzdw?oc=5",
+       "source": "WOWO",
+       "date": "2026-12-18T16:54:12+00:00"
       },
       {
-       "title": "Best Pokémon TCG deal: 30th Celebration ETB is almost $60 off at Walmart",
-       "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOZ091WEtnSkFoS1RJdlhydmZMbFlxMGRuTVVtUVhXdE9VLXFSSXltOXdQUVQwMVZJdWlyVVdHNDBWc0lUUjhwaWluUHoxWWY0YkloZ2VraTdQRG5sWWZqR05ETm80RGpXeURFdkNNek4wQkxSVHh3bTJYUjlxUEJIa0g1cmd1WWdfVHNETA?oc=5",
-       "source": "Mashable",
-       "date": "2026-12-18T11:59:33+00:00"
+       "title": "Shop the trending Christmas gifts everyone wants from Walmart, starting at just $12",
+       "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQbldBaElVQ2huMUJzUnZqZVJlREdyZHdrZnZyMDYyd3VDUVNuM0dEVFJ4WnVSX0tGODVBR2hjSy0tOHJ2RVBILVdpb0hoOXJRQ3RXenNOd2xQYVl1X3Ewd0RSbWUteDhmU3RRbUdVaWdfeFJEU1JZQXVGUDQxN3lmUGs5ZlBZenN2QUtGSE9Ja0I1aHZUbDF0bDBjT25DeWR3bkJOSUFmSkxHeWVEeHVFZGtXVUJHSVlzaGdzM2dxOFA3RFE3dml0RWNWd2VicDF3eWptbE0ya1dvUQ?oc=5",
+       "source": "Yahoo",
+       "date": "2026-12-18T16:52:32+00:00"
       }
      ]
     },
@@ -4061,17 +4031,17 @@
      "name": "Zurich Insurance",
      "note": "Versicherung, Schweiz, hohe Dividende",
      "q": {
-      "price": 671.6,
+      "price": 673.0,
       "currency": "CHF",
       "longName": "Zurich Insurance Group AG",
-      "d1": 1.05,
-      "w1": 2.94,
-      "m1": 4.55,
-      "m3": 12.57,
-      "ytd": 11.6,
-      "y1": 13.37,
-      "fromHigh": -0.15,
-      "vsMa200": 13.4,
+      "d1": 1.26,
+      "w1": 3.16,
+      "m1": 4.76,
+      "m3": 12.81,
+      "ytd": 11.83,
+      "y1": 13.61,
+      "fromHigh": 0.0,
+      "vsMa200": 13.63,
       "spark": [
        592.4,
        599.4,
@@ -4136,9 +4106,9 @@
        661.0,
        663.2,
        660.4,
-       671.6
+       673.0
       ],
-      "asOf": "2026-12-18T12:17:34+00:00"
+      "asOf": "2026-12-18T16:30:22+00:00"
      },
      "f": {
       "etf": false,
@@ -4175,9 +4145,9 @@
      "news": [
       {
        "title": "Zurich reshapes broker-facing leadership at both ends of the group ahead of 2027",
-       "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPZnY4RmhsQTFrU21fb0VRUjVJdkJrUHRnMGNMcnR1d1dWelNMSDR6Y3VaMXJGZTg2M2l3bkdwdHREa0xETzdGeW5FTGc4ekJfLWstU0JCdlpUaWgxS2lhTVlod2lac2hVZE9PMGNrX29sVUtvWDI3b2ZWTnJOZlRwWFNmcTlIczRqWU9lWXZRVllZZlU5dXdMdmVObDBKbnVSVUQtVEZRaHduM3hDWnVMQnRKSDhWMm1jWVNCMGt1SktpakRJMlM5b1hqcXlFQTJuYTJIRXg2WEVGVU9rS2Y0RV80S0U?oc=5",
+       "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNWWhNVVFBYUVFV3pnd2ZpUjJYellYSlZaOGdZV1ltYjIyU3JLczFzNkI2Q25CWjJ3aTdiRG5CWS1uaDFhU3d2ZFBUX2Ywal9aXzBKNXBHVFNCLW9hX2VkWWVzRXZucEM0N1VHcTc0LVJ3QUpoUUUxNXBnYzFWM3IySVd2OG9tdWoyOEFyQllwaEdqYXh0OFZOUXlmMnRhd1AyZXd2SEJhT1dwUEVpa1pnY2h2b2g2SERpZmRVNmpEd1puSXVzbnJMamU1dUd6T3JqTmVkUVE4Q1pCUGY5aVpjLXFpazk?oc=5",
        "source": "Insurance Business",
-       "date": "2026-12-18T08:54:13+00:00"
+       "date": "2026-12-18T08:51:28+00:00"
       },
       {
        "title": "Zurich's Partnership With Sixth Street Expands Reinsurance Capacity",
@@ -4211,17 +4181,17 @@
      "name": "SMI",
      "note": "Schweizer Leitindex",
      "q": {
-      "price": 14761.38,
+      "price": 14810.32,
       "currency": "CHF",
       "longName": "SMI PR",
-      "d1": 0.64,
-      "w1": -0.72,
-      "m1": -0.84,
-      "m3": 7.07,
-      "ytd": 11.26,
-      "y1": 12.37,
-      "fromHigh": -2.84,
-      "vsMa200": 5.63,
+      "d1": 0.97,
+      "w1": -0.39,
+      "m1": -0.51,
+      "m3": 7.42,
+      "ytd": 11.63,
+      "y1": 12.75,
+      "fromHigh": -2.52,
+      "vsMa200": 5.98,
       "spark": [
        13136.0801,
        13240.5898,
@@ -4286,9 +4256,9 @@
        15175.4199,
        14918.2197,
        14643.6104,
-       14761.38
+       14810.32
       ],
-      "asOf": "2026-12-18T12:19:03+00:00"
+      "asOf": "2026-12-18T16:30:22+00:00"
      },
      "f": null,
      "news": []
@@ -4298,17 +4268,17 @@
      "name": "S&P 500",
      "note": "500 grösste US-Firmen",
      "q": {
-      "price": 7196.6,
+      "price": 7309.74,
       "currency": "USD",
       "longName": "S&P 500",
-      "d1": 3.19,
-      "w1": 2.13,
-      "m1": -1.96,
-      "m3": -5.78,
-      "ytd": 5.13,
-      "y1": 6.23,
-      "fromHigh": -7.96,
-      "vsMa200": -2.45,
+      "d1": 1.57,
+      "w1": 3.45,
+      "m1": -0.19,
+      "m3": -4.45,
+      "ytd": 6.78,
+      "y1": 7.9,
+      "fromHigh": -6.51,
+      "vsMa200": -0.94,
       "spark": [
        6774.7598,
        6932.0498,
@@ -4373,9 +4343,9 @@
        7405.98,
        7258.0698,
        6893.46,
-       7196.6
+       7309.74
       ],
-      "asOf": "2026-12-17T22:04:54+00:00"
+      "asOf": "2026-12-18T17:17:29+00:00"
      },
      "f": null,
      "news": []
@@ -4385,17 +4355,17 @@
      "name": "Nasdaq-100",
      "note": "US-Tech",
      "q": {
-      "price": 27406.295,
+      "price": 27767.955,
       "currency": "USD",
       "longName": "NASDAQ-100",
-      "d1": 4.39,
-      "w1": 5.49,
-      "m1": 1.5,
-      "m3": -6.93,
-      "ytd": 8.54,
-      "y1": 9.54,
-      "fromHigh": -12.23,
-      "vsMa200": -2.9,
+      "d1": 1.32,
+      "w1": 5.53,
+      "m1": 2.4,
+      "m3": -6.33,
+      "ytd": 9.97,
+      "y1": 10.99,
+      "fromHigh": -11.07,
+      "vsMa200": -1.67,
       "spark": [
        25019.3691,
        25656.1504,
@@ -4460,9 +4430,9 @@
        27610.9902,
        26852.4395,
        25728.4805,
-       27406.295
+       27767.955
       ],
-      "asOf": "2026-12-17T22:15:59+00:00"
+      "asOf": "2026-12-18T17:17:28+00:00"
      },
      "f": null,
      "news": []
@@ -4472,17 +4442,17 @@
      "name": "Bitcoin",
      "note": "Risikoappetit (und dein Krypto)",
      "q": {
-      "price": 44407.21,
+      "price": 45280.72,
       "currency": "USD",
       "longName": "Bitcoin USD",
-      "d1": -0.82,
-      "w1": -5.38,
-      "m1": -29.5,
-      "m3": -45.11,
-      "ytd": -49.25,
-      "y1": -48.04,
-      "fromHigh": -54.19,
-      "vsMa200": -35.63,
+      "d1": 1.14,
+      "w1": -3.52,
+      "m1": -28.11,
+      "m3": -44.03,
+      "ytd": -48.26,
+      "y1": -47.02,
+      "fromHigh": -53.28,
+      "vsMa200": -34.37,
       "spark": [
        85462.5078,
        87611.9609,
@@ -4545,9 +4515,9 @@
        59621.582,
        47403.4336,
        47585.7734,
-       44407.21
+       45280.72
       ],
-      "asOf": "2026-12-18T12:34:01+00:00"
+      "asOf": "2026-12-18T17:17:29+00:00"
      },
      "f": null,
      "news": []
@@ -4557,17 +4527,17 @@
      "name": "USD/CHF",
      "note": "Dollar in Franken: wichtig für US-Aktien",
      "q": {
-      "price": 0.8682,
+      "price": 0.8687,
       "currency": "CHF",
       "longName": "USD/CHF",
-      "d1": -0.51,
-      "w1": 0.36,
-      "m1": 3.2,
-      "m3": 5.25,
-      "ytd": 9.66,
-      "y1": 9.18,
-      "fromHigh": -0.51,
-      "vsMa200": 7.08,
+      "d1": -0.45,
+      "w1": 0.42,
+      "m1": 3.26,
+      "m3": 5.31,
+      "ytd": 9.73,
+      "y1": 9.24,
+      "fromHigh": -0.45,
+      "vsMa200": 7.14,
       "spark": [
        0.7952,
        0.7875,
@@ -4634,9 +4604,9 @@
        0.8483,
        0.8558,
        0.8666,
-       0.8682
+       0.8687
       ],
-      "asOf": "2026-12-18T12:34:05+00:00"
+      "asOf": "2026-12-18T17:17:32+00:00"
      },
      "f": null,
      "news": []
@@ -4649,6 +4619,12 @@
    "id": "blase",
    "name": "KI-Blase?",
    "news": [
+    {
+     "title": "AI Bubble Or Boom? Why The Answer May Lie In Token Economics.",
+     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPZzRsUlVJaTNxVDZpdnJ1cWZyd0hoSEVvS3ZGd2xaU3hndDRUN2Z1VGRSLUJfc2RFdzNpUG53ZVRnWllWdmxYenZ2WkZuUUdrOE13aDdDWFFiTjZ4eUM4eklvZ2ZwR2VWMks0clRlczZ4NEFMYjVTeF9qd1ZTbW01aHJBbUJnSmgxbWRwN0p6bmg2WXN0ZEZxcGVrbG9XRFU?oc=5",
+     "source": "Investor's Business Daily",
+     "date": "2026-12-18T12:34:00+00:00"
+    },
     {
      "title": "6 Myths the AI Bubble Crowd Keep Telling You",
      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNMV92SHNjUk53TWFFS2JsdzVRa1BmdloxbzJkZWxGYnZnd3MwVlhJaFhhM2luUThDQ041cml2T2ZsaXdZMW05cXZYLU01ejY3NWdCckNxSnBIVUtMUktOQjh0TmFXeVFWbk5oZEFmcTJFUHB1SUJ4YzlnSG9VdjZGdFVvXzVBMnhqdUtZUEM3d3MwNUE?oc=5",
@@ -4678,12 +4654,6 @@
      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPZ3YzaVBIWlpaRTcwcjdQUnIwaGlfNnZjOUlXYTBCeFotdjVzRlJkTUFQOUNsVTJqNWVZQUdscnRXaFZjMm1VUklfYmQ3OVMtbmxpMGNpSEZLb0VRTDhVaGFmXzZDbG5NVEVIOUY4cXV1Nng5VEhsSUdESXBXOF9vRVZ3dTFtMVJD?oc=5",
      "source": "Investors' Chronicle",
      "date": "2026-12-17T16:21:55+00:00"
-    },
-    {
-     "title": "The S&P 500 Fell Nearly 12% From Its Record. Apollo's Chief Economist Warns of 2 AI Bubble Risks. Here's What to Do Now.",
-     "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPdDFUQ3Y1RjNZOEE5MmxXWlFiTGdaTGhrcEQxWkFOa0xJU3gtVk5SQ0Y3STNBaVdHbllJVlI3bTJKbkRYT2FOQ2xDZW9xWV9TNW1ZTFVwUk1md1NGR3lWdlRfZ2RveG1BVGM3dVh0ZWFzbk5YV3BqNmExcDJFeG1VUm5VU3QyV1N0dERvWng4MDhFQU1LS0ltaFhIZGJBYU1aVmVwT2QxaUxKUTUtSjZzNXd6ZEplMjhWRFlRckhXdVJKQ1diMnpGSVhGVGZsTjZhcTg0Mk9WZmFKYmZPUF9sUHdRTTZ4U1pVZ2xHN3dUOUpiejZyM1E?oc=5",
-     "source": "The Motley Fool",
-     "date": "2026-12-17T15:37:54+00:00"
     }
    ]
   },
@@ -4692,10 +4662,22 @@
    "name": "Investitionen der Tech-Riesen",
    "news": [
     {
+     "title": "Micron Outlook Underwhelms Investors After AI-Fueled Rally｜Bloomberg Businessweek",
+     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1jTEdyYjVhQTlsR3lUeFVqTmY0eW5zOUpyRU1zTE9EcFhFM05oWFREU2M0M01JQkJVRzNsVDh0WkprNzU3ZUlZeDJRcU9iS1l5aG9JSHY1WVR2UXBWTGlF?oc=5",
+     "source": "finance.biggo.com",
+     "date": "2026-12-18T10:37:15+00:00"
+    },
+    {
+     "title": "Don't rule out Asian chipmakers just yet",
+     "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNZzBTQldsdzhaLXplbFhIcUxxby0tSmNncTZqdU00SVhRTThDVGpWMi1MOEdpbFR3TC12bkpxZGZlcVNkMHRFVGR6YnBsTEhkN2Ryak1EOUtxaDY1a1dfWHA4dUlSRy1YcWYwTERTUWVfa0xWVTZmLUozRk1DZno2VWdUVlI3TFBpZFFZMjJzR0FKdW9EbC00?oc=5",
+     "source": "Awani International",
+     "date": "2026-12-18T05:52:48+00:00"
+    },
+    {
      "title": "Alphabet stock rebounds as Gemini launch offsets concerns over AI spending slowdown",
-     "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPVzY1UEFYWUZUV2pRamNGMFVGdi0wM0QyLXdXNWNvTmFGY2RxMERnTkhVdm90eHZQUkxyOEd1Ni1CQmsybXM0cWNlLXgtMFpndGRiQTJnV2I5RHVQRVFOSXdQWHBoTlZxWmdac18zd2NvcDQ1UHNoV2duN0VZWVFPMVVTQ0JCX1J6TG1JakdRQkZKSGE3V2lnRThlOGhXUEJVTGs1N1hQb2RqNi1VR0h2V3NYQnl6dUVxTTNGSXc4WQ?oc=5",
+     "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNemMyMFJib1hmckZDUXlFb0lmQUM2dzJySUpETWg1akJDekV3eFFDYkFQT0lvMUY2ZEx2ZTQzTlJ6TVFsTTdPOEdQVVI0V29UaHd3bUlfVE16VFZ5ZG8yWEZkRGw5VHZZTzRpNWpkckZhN2tzQlNTRkw0TWNlQUQxdkFWX2FBSFFKUW9iMld5VmFmSGVJU2t6VW5SZlZRYVVuZnRKcm9fb0lZVURuV0hIa29JdTcyT3pkbFB3?oc=5",
      "source": "Invezz",
-     "date": "2026-12-17T20:03:48+00:00"
+     "date": "2026-12-17T19:18:58+00:00"
     },
     {
      "title": "AI demand remains strong, but financing risks are rising: Beansprout AI Tracker December 2026",
@@ -4714,18 +4696,6 @@
      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPOXYyeFRRaUs5bGhLTVZzWTZieDBya3IzcFhjMWxGdWdFbnk3cUYzX2hhTUNIaWlFNWZ0WlIwZS04LXV1Zzg0NzBPaHVoYjdMUjdEYTRFWjVSdUd2N3pVeXJNX29BMlUtMzlKWmcyMHJENF83T005OU45R0lVc0J0N0RvMHo5SzVTbnduajAzX2pRdTF2Wno3dFFNanp1QQ?oc=5",
      "source": "TNGlobal",
      "date": "2026-12-17T09:10:55+00:00"
-    },
-    {
-     "title": "AMZN, GOOGL, NVDA, MU In Focus: AI Capex Growth To Slow Substantially Next Year, Morningstar Says",
-     "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOamFvTjk0aG9EZEZHWGViSkcxVU40TUQ5TmxLbTdkMV9mMnRSN1BERm5qSW92bVV2amFSLWhhOVZwZ1Btc2gzUHk1dEtNWmhKQU55RG5JV1VKRGYydjlqNHZOVEpyZnA1U29IZTJJWW4xTDBGdG5HU29tS2JPRFRIb0lKemkyQ3JHZzlMbnlLY1E5UQ?oc=5",
-     "source": "Yahoo Finance",
-     "date": "2026-12-17T08:57:29+00:00"
-    },
-    {
-     "title": "Wall Street is growing wary of AI debt. Here’s what it will still finance",
-     "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1YX3EtdlpOSGlJRFNkekdIWEFtN3NQUlRpYTJxR1h0a2E4QTZaZ1ZFWWpTbzVZMm9xU0VBMUhLY1JzallSZC1RbGx4RkpKWmtBM2lxYUQwWjh1eXpGcVEtU3Y4ZjhYRVkyX2xaQ0Rfd1E2YlRKd2J3aDVWcWvSAYIBQVVfeXFMT3BMQ0hBQ0RvUTktc19YZGF4TlJUNUV1cjFrd0dOalYyYllQTS1ENWJSeGdpT0lwQktTRFZTeFRsdXllcGx5cndESjd1UDIwdXRHN0R4UExrRUI1SWwwX2ktT21mSEhoZkgySWl0YS1zY0xxM2czM3dZTlNwWFZtLXg1UQ?oc=5",
-     "source": "CNBC",
-     "date": "2026-12-17T06:00:01+00:00"
     }
    ]
   },
@@ -4733,6 +4703,18 @@
    "id": "schulden",
    "name": "Rechenzentren auf Kredit",
    "news": [
+    {
+     "title": "From 195 to 257 bps: The rising price of financing AI data centres",
+     "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxONFJuWkpteldLRVpKUGN1VHVNdGVnZHd1aFhKcWM5RWJ4LTM3YWNUbmNNdE1DaHF1Q1FWcGhlbUNsb0t3RDJLVHBkV1lDank5bVoyVnYzUG90VXNaNHI4Yk41RU5nS05VcVhJdWRWVENnZmpQTE9CSU5lSFBTaVJ4YXBmX25uQkVRazk5V3RPQWJoaF9xNFI5UVhGWERYSTFvUVJDMUwzZmxHbW1POVJMc3hETC1qVkpQejBLei02M05vc2pm0gHLAUFVX3lxTE9EVTY1b2FtbkJxeVNheFpwSGE2bTRYazBLT1Jpd3RqSW8zVVlUU1BLd0cwMUJTdXhfNzFlMnlnZWN0Qnktc2dRci0xYm9YbFhzSFB6dV8tMVFCY2gtcG51TXZQZ055dE1yVnNIdmxTSWd6d2JaMUpPU0x3U0N1OVp1cWd0ZHRJRUFyNnlKaGxDaktVVjI0MVRheDM3VGktSExibnh5SUp0ZHFWSkZLeU4xdXVTd19kUldQdTM0RDdaQTRZZVBVYmE3eE5j?oc=5",
+     "source": "The Financial Express",
+     "date": "2026-12-18T15:07:39+00:00"
+    },
+    {
+     "title": "'In This Stressed Market, We'd Defend $7.50,' Says Freedom Capital's Paul Meeks. TeraWulf Has Tumbled 14% in a Month as It Lands a $5.25 Billion Bond Deal",
+     "link": "https://news.google.com/rss/articles/CBMilwJBVV95cUxQNkliN0lRZkxXdXdFYWhJYzA3eGl2clBveDhPNkptZkx5VUh1eGxGWVFnT2dGbVl5RzNtbVJLcENFcngzRENBNGh2aE5XU1VkZVcwN2VFUndaRjFpZEVzZThxZ1UtM0Z1X3J6T1BzQ0I3N0tDWUlDb2pXaHU2amNrSnB0dWRieEEzQTVJWUZOdldwRXNSV3RaUWpwMHJ5WmVZZExPcjNSeEo1TndPUDNuaTk5cHRvdGZwRUNEeHZUajU4Wm9JNmVIcWY5dEVwUFVJd3RDREVoLWVJTTBiVEtEZUx2UUpfWU01MkFDRUxMTlhOUHZ2aVdNS2ZIXzM5dnIxY2I4RXBBbHBiUktOVHlibVAxSkpLU2c?oc=5",
+     "source": "24/7 Wall St.",
+     "date": "2026-12-18T14:17:00+00:00"
+    },
     {
      "title": "The Year That AI Tanked the Corporate Bond Market",
      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNV0lydTZYd1JnOGJXWXl1YXBDNEhFOTJpN3pLMW45cE02YjBCWlNzOWRSRGV5Q2o5UjhRTVY5Vm91Vm5jX2pPbzlhV2htSHpqRC00R1hrRjZhdngxazVIQWRpWmxNZGc2ZFhULUFXZTZCbkEwdUthWTBRdF9JZzFfb2FNc2Zsa0VwdVU4QUJzMDRUaDhVZWdXbnVWb1k?oc=5",
@@ -4746,28 +4728,16 @@
      "date": "2026-12-18T08:08:07+00:00"
     },
     {
-     "title": "WULF Stock Declines Overnight: This Analyst Thinks TeraWulf’s Bond Pricing Is 'Significant Positive' For Shares, While Another Slashes Price Target",
-     "link": "https://news.google.com/rss/articles/CBMirAJBVV95cUxPVkNBWkFYLVJrdFI4R2Q5MlVSWFluNkM1OGctTHRTWk5sbW8xdk9XUEliRzdiTDY3b2pjUjhFYnZCaUZJMEtrbXZ0RUV5Q1NOWmEwRXFhaVZEaE9WcUJmaVRuRWVNVFFlY0FoRDhQVTIxVVc5MjRoY1J4eUptMElEcUhMTDRLdEdNcU15NzhPVWNFdzJzZWJvYnpiNEFuNloxbDNkZVg2cG5nUEJvLTI1blE0UkVFTFptcFlsRHVfbGFUOTQ0T3NnNWJyZTc4TjdQQm9OSHNUU1RQc1RFOTFNNXF4UlFhY1FZVGZKdVoxSW53TTBQTGFHNzBBVWdJRjVtZUNXejRlMlliSGxKTW92SXQ0aDVMXzBTeTQzN2NhYkhIbkY4UVFONElSYWU?oc=5",
-     "source": "TradingView",
-     "date": "2026-12-18T05:58:00+00:00"
-    },
-    {
      "title": "Morgan Stanley: AI Debt-Financing Boom to Peak in 2027, Funding Pace to Slow From 2028",
      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBKOUtqcWpEdmpWeVRQUVNRN2sxTVJCTjhvNU9VLXduUmk1by1NY3BZaXZBdFFPdDdvUHFxVUxzSTE4YnNJMXZrVXlQYWUxNjZPRUctaFlDcDZ1ZWhvTjdHR1E4ejJPczc5U0VvOFl2SGNVWnFLeGc?oc=5",
      "source": "BigGo Finance",
      "date": "2026-12-18T01:55:00+00:00"
     },
     {
-     "title": "Key Trends And Developments From The Bond Markets During 2025: What Directors Need To Know",
-     "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQYWxVcEd2Y1B6clF2MHhKTzBNM1R2N21qc0hTRDc4MUl4UU9xazBCbDExamZrRFNkeXVVQUtTNUxncDFVc2MzS01HMmJ1OFJwSWRneGEtOWxQczRpSlVmRGM3Ulp6VGc3dFY2dDhOMElwWnNocTVzRXl6bThvN2dFeFBUdEFsMExyMnZDbHFmdkltb1R1VGRERUd6WW5CUDBNLTVWNUpCRlNnQzgtYXh0V3JTR0JNSjlhbHZlN3NKdU56ek1hRVF3RnMwS0FWSVJzSllUZDk2SFZ3Zk9raW1qc0xGVXQtVDFVNUtRek1pMVhncXlXd3B6OGR3?oc=5",
-     "source": "Legal 500",
-     "date": "2026-12-17T17:25:46+00:00"
-    },
-    {
-     "title": "How Anthropic Is Helping TeraWulf Finance Its AI Buildout",
-     "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNTFZJbkcxOEttMEJaeDBNcGdPWU9jaUtzS0tiMnZIbUlKWnRZbDd3VDYxa09vczIzY0hXamEwaVdFOFpxaDZWMFdoOVpOdExNQy1hNUFBb3ozZEh2cnE5Z0pXV24xS1h1VzFlTVFocUlocXV1bnV6eTVBeEtXdTEtaHJMMU5kN3N3TXc?oc=5",
-     "source": "Barron's",
-     "date": "2026-12-17T16:10:00+00:00"
+     "title": "Bloom Energy shares fall 4.5% as AI fears and rate worries persist",
+     "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQT29mLXVBZGpQTmhfZUVxRnQydnJmcVlCMGppQXJzdm0xNVpZMV9SNkhDdDl5Zm14b25qUUVIdUFXMndiVU9rejJ5OWlSbEJEYmJsdlZYS3VseU1WT3JCUnltbFJvOEt6Z25FNldtYVFPZktvUHdFSVFEOS1waFYzZmFqLXQ2MWhQTXRQZG53Nmw4c2Z6VmVwd2lkSFhUZ0xJeG5HdHg5QXVFUGVDUkxSWXFwTzFzdk1EdUhETUtB?oc=5",
+     "source": "scanx.trade",
+     "date": "2026-12-17T18:54:23+00:00"
     }
    ]
   },
@@ -4775,6 +4745,24 @@
    "id": "gpu",
    "name": "GPU-Mietpreise & Überkapazität",
    "news": [
+    {
+     "title": "Nvidia’s Reported AI Chip Rental Proposal Could Capture Major GPU-Rental Revenue",
+     "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPbGtvZkZsTWdUSl9CRnFrMU5HZEZKaXR3VUs1ZE9peUtpdmRUcVdCTmw1TWgwcFNCWUlQZXpVUVl1SEZlNGhDZUxaSHNkTTMxQnBIRldLLWswdE9pWnNJRHhYbWxyVEt1STU0Q1BxYTc4d2owMVR0Q3QwamsyRjhfdDRpMmNzcWYxTVdCb1FOTGdNdUVPZ1VQTzZzMkRybXhHWHlRZDBRRnJkSWM?oc=5",
+     "source": "TipRanks",
+     "date": "2026-12-18T15:44:07+00:00"
+    },
+    {
+     "title": "'A Win for Jensen and NVIDIA,' Says Dan Ives of the Lutnick Hearing. NVDA Has Jumped 8% in a Week, but Social Capital's Chamath Palihapitiya Warns of a 'Downward Spiral'",
+     "link": "https://news.google.com/rss/articles/CBMirAJBVV95cUxNVEVEWUlzMU5PV0k5NWczUzJsZk1Gb0JsVU93MjFDYW16b3BNY0dqRVl0UUNGSlEzWFlKTFp4b3AtaC1lN0pnTjN6TUpvbHpwc0FkLW9RRnNJdjZVZ1ZlYk1VdHl4eFVxYjlxdHRqeVdlZ21ZeHZmY3R3djRlaHM4Wi1FS2Vnc3pqb3RzWVEzUzhVajZ3a3AzOWtUcGNYbzBKX3kwT3BmbHI4WWVZa3VwNVVTUkNjWV82dkk3V2pXUFVLY24xWVoyRmF2X0tFRDRXY0M3cS12c1pQaHlMcHlfZVVESVRrcV9NZ3hEVWRvbmJxRUxTcXRlazJkTmZvM2NVWjZ4TUZsdFkzczA0X0owVWFsbkN5SDZyRjRGOXZkVWlzRGU0ak9KUjdSWFo?oc=5",
+     "source": "24/7 Wall St.",
+     "date": "2026-12-18T14:49:00+00:00"
+    },
+    {
+     "title": "Nvidia stock proposes revenue-sharing model for cloud providers",
+     "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNd2pSME5VUjFwNXFPdjliaV9XM3RzUkI5VUl3YXE2Q2hVdzZlVjRLVE1ZdHcyVmxLTk44YnBVSjdacU1oQ0xqWGlRUGhhbDhIWC1wSFdlUU43X2dxeXA2RHdMNkNRZlF1ME9VM210eVd0VkhMSVRoVm1EdEZCQi1CcjIxWHg3LU9yUXlkWXlFdzN5eUJySVZUdTZkRlhIUngxU3E3cy0zRi1fM3JKR1M1N1I0R2tKeVJxeWw3aHY1ZGVXZlA3?oc=5",
+     "source": "AD HOC NEWS",
+     "date": "2026-12-18T13:19:03+00:00"
+    },
     {
      "title": "Jensen Huang Transforms into \"Rent-Collecting Landlord\": Charging $5 Upfront Fee for Every GPU",
      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE16c1c4OEx5elFaTW56Y2xwOEU4Mnl5R2FXRWU3UjlYcGdDaFJiZ3plLWFlYWhEbUhaeUV4Z1NlNjZiQlRyUkw4cWdkUkk3d2xJYWI0?oc=5",
@@ -4792,24 +4780,6 @@
      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQeXZ0M2tZYWFGZ1dtSHh1Z3BndTh6RlpOSmpzUG4xN0drOUhoQl93bXQyUHlsczJyTWNSSHhWZWFtNTJ6eUtZX1BKOTI5aHR3Q2tsd2w2NkdXajJGOFNVSVd1cVgzVjdnTklRcTBsWjVLMFJtbU8xQ1JTd0hhTE9xZHZpM0pnMDVuRE1ibGZNX0l1U2xQMWdkbFZLOVl2X0ZjTlE?oc=5",
      "source": "Crypto Briefing",
      "date": "2026-12-18T00:27:57+00:00"
-    },
-    {
-     "title": "IREN Touts Repeatable Playbook for Managed AI Cloud After First Customer Handover in Mackenzie",
-     "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPZHpvOFdaZjVObC1pRmFPNDFtUGVYZ1g5enBmUXJ0MFRJWXo5dTJ3RXBvRXE0TE42d2VaTXZrc3VVWElJb0V2RFowOE91VEFrRHFBZzNsenpwM1hhX2FTdEQyWWZ1OWQxaFMtaWd5QmpvQ21oWTFXaHVfRURsNmVjVWdubUtkbXh0eHpLeGg4X2pHd3pUODk3d1JIUjR2clRRU0U3cG0wUlRFRE5hTjdBOG5JZE0tNEVXbUxDcU05SXlyd2VWMnhLRXU2c0ZiMXdaS2ZMMl90MVNUbWtGNUhVRHYzdlR5YkxCcEFQY1lxOHFYMVctY2VMOENn?oc=5",
-     "source": "AD HOC NEWS",
-     "date": "2026-12-17T19:12:39+00:00"
-    },
-    {
-     "title": "Nvidia Proposes Taking the First $5 an Hour of GPU Rentals",
-     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPWWowOEdacUNLeXgzSU9nTHB2VzFfSEs0V2pkM1Z3LVBBdC02SWpCY21CSHJFbERpbVJlbzBMaldHbkNWOFpTd3B3c1JfeUl0MzVZUmcyb3VjUEV3cGNjbHFoMDg2aE5qM21JNjNsc1R0YVE4NWlfNFh4c0EyNjZ5SGViWWRTaVhqM1k5Q01n?oc=5",
-     "source": "FourWeekMBA",
-     "date": "2026-12-17T19:08:26+00:00"
-    },
-    {
-     "title": "Nvidia chip rental plan could slow revenue growth: report",
-     "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNRFgwckxwREhiYjg0UEFsa2s2MU1uTlV1dGItWThtYmhzRS1lQXBaVlM2UUtsa3E4VTJoaTFSMUFQVnZjNE0zNndBN0NlTlQxdXFtaUhrczlSNjI0Q1paVVBJaU1EUUIxRFRwbkUzZm9wRHBITkRial9pT0ZHZTZLcmk2UFJxWlZOVnRfQg?oc=5",
-     "source": "Crypto Briefing",
-     "date": "2026-12-17T17:05:59+00:00"
     }
    ]
   },
@@ -4860,6 +4830,24 @@
    "name": "Strom für KI",
    "news": [
     {
+     "title": "Dangjin Breaks Ground on First AI Data Center amid Coal Phase-Out, Triggering Backlash from Environmental Groups",
+     "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE4tbVRieThKN3g2LVZvR0p4WElFSF8tdFY1VExyQzNDT1ROUDVvYldVTWdjcVp6N2dzQW1BcFM5Y1pVaHIyUXhRQ0M3VHBaUURYaXBDdTd4NG1CNjhGZmxkY3lhUXNrdmdOZXVlNjRHekZuclBQ?oc=5",
+     "source": "Businesskorea",
+     "date": "2026-12-18T16:13:11+00:00"
+    },
+    {
+     "title": "Floating data center will operate off Norway to show how offshore wind could power AI",
+     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOblczdHJ5aWxreDJ6YVVEaHc1ekJRUnZWa29ra1hSYXFsVFMxdjNWT0FpM0FIZm85bG5CSWkwbFRGRmFiWEtJdGtuSWMxdzNRM1ZlNDhBZVZGeENSRS1iSVZGRlhSOW41d1RXT2ZVdVRWQ3dWWkFfU0dnWUFTUFpVRFdwTlhtZGJqaHBSSHg0cDlsWTFhWElHQWtFVzJzMElONmo1ZHpCONIBrAFBVV95cUxNVVVPZ2llQ3BZNVM2cW1seEZ2YjFlTkpYeTJCcV8zaUZqY0Y5VURjd2wxaHppbTRWV2FzQmEtaWp1Y3RpT1owUHZoaHBnVDY4Mm9RemhmQ0lpUnB5ZVZjbHg1MkI0MDU5Q2VXWE9rM1ByZTF4Z2d1UnIwNVRJSFRMU09MTmRDd3YzX29Qelp0LVpHSWMzZzZ6NEUyeGtaMTlaaG1CVXJnNXBFb3ZH?oc=5",
+     "source": "ABC News - Breaking News, Latest News and Videos",
+     "date": "2026-12-18T14:36:11+00:00"
+    },
+    {
+     "title": "US power grid giant warns of mid-2027 blackouts over AI demand — ‘controlled customer outages’ could hit Washington DC region without urgent action",
+     "link": "https://news.google.com/rss/articles/CBMingJBVV95cUxNOE5yZmJOM2NBRDlnbEQwVkJ5cW5MQWlqcEZGTndoZmFGeWFDV19ydkZ5QzlQdzYyZU04bFVzcUlHd01MVUNDNExJOTVsbmQtcHZocDVMU0NzWU5kMzlOcjRsOHpRc1hzRmdTWGw5NzVqSmlyMjRQSzlYMXgyTnVTVld0aS1wSXlyZWN6LVZQbENMdy1QdXJaSmQyZzJ1aUEtUDBVOW9rV2piLVZJU2czRnFYUWQ2Z2dDZ2x4YW5Za0dqcFFVR0w3N1BDbktaZzItMjl1UUFzSHkxVnBVZkhkSm5ic3JQSU1ncjc2NFVyRnlLX0J0dEdPQ2JmTnBwS0tWQnhMVnRIbFFadVhJZHN3TEZaeXJldTJWUmNXWWVn?oc=5",
+     "source": "TechRadar",
+     "date": "2026-12-18T13:31:05+00:00"
+    },
+    {
      "title": "Texas data center boom: What it could mean for S.A.’s power grid",
      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQNXh4Y0lBa0ZiZWV3QmF6YXFRNmtyRFNGNXhmUUhXRUV5alpJczFpZDM4SUE5N3FZd3dMZ2VmRDlLc1RPbTBFZnJtZXVJQWwwTU05QTc3U0M0TTl1RG9TWGR3Y0dxbWJic2lnTk5WT0JLWWgteFRuZXBBeEJDb29ELTVoMmxJRzRfVEt4RVN4VmpWSk5RTFBZWDJSdWo?oc=5",
      "source": "MySA",
@@ -4876,24 +4864,6 @@
      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOejdXa05vaXBZcHpnbG1FQ1lWUDNTaVVGMi1rak1KUFIzbC1jZE1ScVNrcG1iTTktTWJLVVltVmExZHBqNGFvN2xKUjdLTVdCMTRIYk5vOXJSWDhYQ2daRFZYZXg3U1o1eGFpbHVuTkxSZzB4UmkzVU4zNVdqcDFIVWw4Y0YzeEFPWjRxNXRn?oc=5",
      "source": "Vietnam.vn",
      "date": "2026-12-18T10:56:27+00:00"
-    },
-    {
-     "title": "Chevron Wins Texas Permits: Can AI Power Fuel Its Next Growth Leg?",
-     "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQUmhtaWZibVpVT3FzSW5QM1JnRmdDYVpTSGpqT2pOdThKZVlqTmpPRDNWbkZ1ZkNWU2xIV0Nqb0FDUVQwYjFZZUZ6WDVfNER6ZmxrZGVONGIyTnZLWG5TNWxYRkswOWFXSURRS3pVLVp1czdIREVINnBaN2xhUTU0OVJkeDdrYlR5SlRyWHJwNFFkM01xQjQ3TnhrQndKOVZxSXNnaHZfR3hoSVo0SlVRYlM0eVVuUnNnSGtpU0t4cjRLQzh1eEhLR0prWnBab2VyTURYVWltQnp4ZDRRYUtQS09IMFE?oc=5",
-     "source": "The Globe and Mail",
-     "date": "2026-12-18T06:56:15+00:00"
-    },
-    {
-     "title": "Some Texas counties want to halt data centers. The state says no.",
-     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPaUJ2UVVkUHFlR3dwWC1WZUt4NGRHVk5rT0FJNGJqbzBoSzVyR2J1T3c4aUlMYi1HWXktVEh2RGFXeXkwNkRPN1VwUE9JYjlCbVJabXBseGlsRHdQZWpVZkd3OWltZXlSeGdfa20xTGJNTmtWaFI0dTZDd0lMczJENDlnUmJqT3QxN0Q2YzM5ZUV1ZGVfNzFKblRVZ1FoZjRsbVRnWXNIbw?oc=5",
-     "source": "Newsweek",
-     "date": "2026-12-18T03:00:00+00:00"
-    },
-    {
-     "title": "Grid Operator Warns If Power Outages Hit, Data Centers Will Get Their Lights Turned Off",
-     "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNUFB2Z3hpUzBWR0lUcFNJODR1SmQ2MENISV9PbGVwX002TWtmUlhpUUhnMjc1VHZiTHk3dTd5MTM1STVpeXU3dlFSZGsybk9ZRmI1YV8wa1E3RERFMkIyWXdvWVJmRExVYmdLLVktaHI2OU1Zc3NqekJRVUU1Tk1VWXpwWjIzSTdRSGtvRHlKQzRuelBrSVlrV0xuVm1rUHFhN2lxZUxkLUpjWHNEVm1xU2JfZGhVZDZr?oc=5",
-     "source": "Gizmodo",
-     "date": "2026-12-18T01:59:16+00:00"
     }
    ]
   },
@@ -4902,40 +4872,40 @@
    "name": "Wer verdient mit KI?",
    "news": [
     {
-     "title": "Why Microsoft stock is becoming a Wall Street favourite for 2027",
-     "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNa3Z1aVNvOTM5VzQyU3BxN3lvYkNnWEQxNEgtaFRtT0FXUjlxbnliTGN0ck91bzBiSWNyQ1ZueXR1eVhsZTBPNHNFcEJsUTFIbkFwUnJ3M3JtVkRXRWx3MjNOTV9PeDZ4bS1OcDdjZ1VPbmMyVVA2aVY5NW4yWEhsdHozb2wwZTgtdUFubGJOaVR5eFlOQTlaUWZOVUZ6UnRYUno4ZE9n?oc=5",
-     "source": "Invezz",
-     "date": "2026-12-18T09:28:17+00:00"
-    },
-    {
-     "title": "What Snowflake (SNOW) Holders Bought Into",
-     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPZGdycmdwOHQ0UEZIRjVTU3VvTFVIRGxOaUZkaXFvMzR3Q2dDaDh2Nkh3NnF5RHFXR3VMdWdCeVhwYW9OMFU5MFZXMU84MU15NTlWbDhDbHk5ZXFVWHJpSXdQanZhWFpLR05PVWQtZDBDYVZoUnVLeHNFbEgydjJnajhHc3RnLVNWR1RnWUU3RE1PbHNrbEtuU2l3SkJwc1FrVGx5SHJ1dks?oc=5",
-     "source": "Simply Wall St",
-     "date": "2026-12-18T09:10:55+00:00"
-    },
-    {
-     "title": "Morgan Stanley Names Microsoft a Top Software Pick for 2027 With $650 Price Target",
-     "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNTlA2MEhoTzQ4dUxlN29KR05zTkltby1XVlZybV9TeUVabDBfYXV1NU16OVdUb0w1ZGZCLV9SZFFkbVlvQldzMmRoUGtWSG9BZkJXMTZpLWFEdU1ra2NlWUk3WlE5SS1XUDQydzVZckgwMFljYS1Nb0NUdXAtOVkwb08xZ3ZqTlRDOXZqNlMtTlMzUkpsbXhMZlZ4SWJaQkt3ZlpIaFdvdmZaY0NKdWg3dTBzMUJ2Ql9Id2NEV2NhNXVoVU5kTDQ5MmdaajhQZHBOTjd3VnBSbVNFdU0?oc=5",
+     "title": "Palantir Nears Record High of $212 as Wall Street Bullish on AI Commercialization Prospects",
+     "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPOHo3cTZlSGN6QmNxc2NOeHJZMTczV21KWXoyQm9YRktKcFFKV0FNYzA4VkN1ZXpGaWhNdkVNQXo1RE9MaUp4bmg0c0VZRDJuNjlhSmkzQzFuNk9QRUtiSHh0LTRKQ1V4Tkx0RnVuVFVfeEVocC13Q3VYTTdNZktXM0w2RHpyRFFKc1J6WnIzLVVKS0VadGVLczktUjd1bnJOeHlQdG9pQ1VwTncwVmlXMjZ4WUVUaXFoSTI3NW0waVJlOG5IZGFj?oc=5",
      "source": "TradingKey",
-     "date": "2026-12-18T07:26:36+00:00"
+     "date": "2026-12-18T16:31:38+00:00"
     },
     {
-     "title": "Wenxin Agent Platform Shuts Down, Baidu's AI Commercialization Seeks New Grounds",
-     "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFB1M0NET3hlTVlHaVpxRzZwM1NBWkJ6WGFqY09feDRYV2xxbVJnM1Zma1lLdWpZSkZPaERVRV9wVXVaYzNYOE8xOUlPaGZmcURXY2pF?oc=5",
-     "source": "Longbridge",
-     "date": "2026-12-18T02:53:20+00:00"
+     "title": "Accenture PLC Stock (ACN) Moved Up by 6.11% on Dec 18: What Investors Need To Know",
+     "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPYjc4N003Qi1jS2VONDlVQ1pyaVBBaGhsWTd6OWd0c0RmSzVtUFAwMkFSelVPMUtGcC13ZTZyODFnOVB6WlZyLXNrS29HcXdqb21oaVkybHpWT2dqVlJCXzhnQm1GWWtPQ3NlODNYN0oxX0lBa0lSQmRSd09ONEpaTEJUby0yLUp5SUE?oc=5",
+     "source": "TradingKey",
+     "date": "2026-12-18T16:15:28+00:00"
     },
     {
-     "title": "Oracle Cloud Revenues Finally On Track To Surpass Cloud Capex",
-     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOSmlsWjl3NzROSFpEdUlUZHlfN1Q3cGdJTWt1Z3dPTmcxWGJGSGphamkzcmRlOFNQdEQ0MHR6VlFHM0VXM1dZRHFBMlpiUjdDZ2laZFBwdnJZeDc0TTBTQ0FKMmdkS3F2eHNtaGswOVo3M1FJdUZJdzgzbkJrSEdVNGY0dnFWdXJ0SXptLUFkVzNhTC1tWUd4aXktYVB5c0FLeVg0Unh0WUhfV1U4cWEtNlpEbzluQQ?oc=5",
-     "source": "The Next Platform",
-     "date": "2026-12-17T19:29:45+00:00"
+     "title": "Palantir Shares Gain 4.35 Percent as Investors Weigh AI Growth Risks",
+     "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBnSjA3MlhYVXVFbldkUXlOUWFhaUpvcnViYm9uWVZkZ0lER0Fsc1F1bFRaQ2VsZUhJQm9FYkl5R1R6TTdyZVV2MGxTUVMwMkhpV2hCN25xOGI2ZGtWYS1jVzR1Q0c?oc=5",
+     "source": "cwibc.co.id",
+     "date": "2026-12-18T16:02:56+00:00"
     },
     {
-     "title": "Shopify is Overvalued at 11.37X P/S: Buy, Sell or Hold the Stock?",
-     "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOT1I4NXV2Ti16blBCYnB6WEMxLXpVZWhadjB0TnJZeTY4NF9FWDBrbmd3aHUxdVlNQldpR0FSNkNxa0Q5ajMtYjVrNzY2Z1FtSERNbC1PNTNrYnlFUGx2dlE2NExlU016WENzX2g1VzAwOWVvcktRTWVCalFwazZvX2l6Z1ljNERRWm9ud0VxcFU5dC13YVBOdmc5SGpEaUtGTXplcnQ0T1VyRmhZOHRzVjhUNU9FdmFhUlE?oc=5",
+     "title": "Palantir Technologies Inc Stock (PLTR) Moved Up by 4.35% on Dec 18: A Full Analysis",
+     "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNRk1YV0tZTkNLOEttSWpNZlItdVJia3k1X0wzdWs1Tk04VDF1dmllcjRXZU5iY052M3M4bnp2eDQ2c0l2UjE5LWpYdUNiZXZOenlqWVQxZy1HcWhPWTRXbkVZZnk1SnFpai1NN3hTeDhTV1F6WHQ5LUU5elU3b0pqNnU5SW1GbDVjMHc0?oc=5",
+     "source": "TradingKey",
+     "date": "2026-12-18T15:15:23+00:00"
+    },
+    {
+     "title": "Veeva Systems Stock Up Nearly 19% YTD: Can Its Growth Story Continue?",
+     "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOTnBfNnc5UW5lWUt4bFo5VE1SRGZjaURDbF9UdFpBNzJnbG01YnFhMS1MYlF5MWVWZGlvSUpyV3VBUXBGZng2aTRLbC1CUDlIZnNaZHF4MHRmZnhYR3FDTjJuWWxSWVZyRHhnU3p6WnFOYXRtVmlZamtadFppTThFTE1TVzUxUFM2MTZ5c0t0d24tcndrWXVJNGFIUVFDRmVOU1k0SW9fRlJTbkdSQ1ZpZC00bDBEcVk4LVFiTjJUQQ?oc=5",
      "source": "TradingView",
-     "date": "2026-12-17T17:30:00+00:00"
+     "date": "2026-12-18T14:58:00+00:00"
+    },
+    {
+     "title": "SALESFORCE (CRM): Enterprise Ai Adoption And Subscription Growth Shape Software Outlook — What Investors Are Watching Next",
+     "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQZFNPc1BjeDVhSHZ4c01GZVU2QVVPYldtWmlBMHJpQ3pTTlZFaklBSElkaHFFUnlURjNYajR3eEVHYjlOUWw2S0NtblVTX3VtQ1JyZ3l3dHZwZ25fM2tMS0t5VFd0dVljNnpNa2FfeDZaSVBiSjZzUlVnUnpxMVVrVjB4ZWdiYjJpYWlwV19RVFNFUGZNYVByOEU2R19zUy1EV19JTzJxNGF6U1VkSTBhcjh6bDZMRUg0ak45b1pLSFU2WEVzR0hIQnltMXBjRVhlSGQ0TVpRV05aTnZnN1VDd3MwVS13ZUkxQ3c?oc=5",
+     "source": "kalkine.ca",
+     "date": "2026-12-18T14:57:00+00:00"
     }
    ]
   },
@@ -4943,6 +4913,24 @@
    "id": "defensiv",
    "name": "Gesundheit & Konsum",
    "news": [
+    {
+     "title": "These 10 utility stocks are the sector's biggest winners heading into year-end (XLU)",
+     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxObkJ2SU5EWVNvUTVYNDBRLVlwT1UwS3NldzRDWnhsR1paZU1FSWZkRGRoUmM4RDhBeEpoYWVWd1VfVVFtVktWQ3AyclVURTB0UnhfTTRVNHRCbV9wSjZpeTlSUy1LcHB1QTZiRUkyUm9DYXppUkgwRzhibkFUcnBKUUJ6NEx3cy14QWd3ZENURFNSalhPaXVtZjQyNGFacE5hY0VTdTlUWTEyRmQxanhObmp1c0JZQQ?oc=5",
+     "source": "Seeking Alpha",
+     "date": "2026-12-18T15:02:41+00:00"
+    },
+    {
+     "title": "S&P 500 Sector Outlook 2027: Stay Defensive In Staples And Health Care, Sell Energy",
+     "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOREdxX2FZOG8td00wZHEwaDdHbGRZRlN2bnFManNHVGppQkZFb3laLWJYNFRQeTRleVdrbkswRE92LUlVOVZlM1lxbVVheVJrSWtMc001ZlZBekg0ejVOWnZNaTNFSzNpQnlFWkRPX3VtUHAxRllYUzl5T201bmdGbThqWllwRXRYc2JrczRyMkQwUnliM2lidXYtN3ZSelc1QTI5S054OXJNbkRQamctS3RSbGJpQXp6X3dv?oc=5",
+     "source": "Seeking Alpha",
+     "date": "2026-12-18T13:45:02+00:00"
+    },
+    {
+     "title": "3 Simple Portfolio Moves All Investors Should Make Before 2027",
+     "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNZFpXWWRWTXVfelIxLXJ4ZEtkSVRaVVpmUWZvQXpIWm5xa201a0VDOFBzcEtudVZKdmZ6aHptZGt2cEVUNkl3TEdwTjhpRDE4NnVaLV9HOFZEZENUMHRna1FIZUZYRnJWcjJyLWdVSWJRTTRfaXA4NkZJOEtLeWw4T3ZBTUw5Y2dGXzd3UGdYSjFhUkQ4TFM0VDR6RWoxM3VlTk5Nd194b3Rya1NHaFkwRUFIT3ZiSGZFSmNXT1pkUFRxUFQ2YXFQV2RYMGdzWkNNS2pibnRXSHowcXZHUVZPczl6QQ?oc=5",
+     "source": "The Globe and Mail",
+     "date": "2026-12-18T13:24:32+00:00"
+    },
     {
      "title": "Need an investment guide for 2027? Here’s mine",
      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQV2xzVjBkU1Q1bTVTelozVkZ5T3FRRlNiQ0tfLUhTMVYyd2tvWk1iVmNyMi1xSGUzTlM4WENKNjRJbzZ0TEEtSXVFdDNDd1lXVTZJS09DN0hwTmpPVkdtVEpXYXg5UEZuM21WUW1GWktNYUUxaTg1YnpGTURRSG9rZ1JYWVBXUVlZWUpTOTdZX3NZalB2d1VjS0dJS2RGMVZFdEVrM3hHUkFkZGRmekk1WkFYYVV3UEUwZlhKRVl3?oc=5",
@@ -4960,24 +4948,6 @@
      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1lX25rX3cwOE1reXZFcmFJMGlXYVA4VkI5RTE0Rk9OWlUtcUJ6dktEbVlTOE1KNk1oR1lYSXdfblpTemFQQmFJYWUtaG1xVExWV2pObl9KZjQyVlptS1VCNUpYYi1QaDJkczkyazBaVQ?oc=5",
      "source": "AMWatch",
      "date": "2026-12-18T07:00:00+00:00"
-    },
-    {
-     "title": "2027 Outlook: Tech Rebound To Power S&P 500 Past 8,500 (SP500)",
-     "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxORXlSQXJlMUE5SjJHQ2wyTDRSSDJoNWhPLTRVLWtUcW1RUm1hdzJaQlpUZ1BNS0lRLXg0OFZoeS1nbHB0Y3lVWjdEaHBoajVEUjJmUmpqMGljMVBBS1gwdjk5VTdGSUd2czV5aG9TNzZaLUJwTDhnSEdIZGFGVXFaZFk1TENXSzdBU3ZNT1BGbUJLNWlpTEE?oc=5",
-     "source": "Seeking Alpha",
-     "date": "2026-12-17T21:56:29+00:00"
-    },
-    {
-     "title": "Nasdaq Drops 2.86% in Biggest Decline Since June as Investors Sell AI Stocks; Philly Semi Falls Over 7%, Intel Plunges 28%",
-     "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQSngycHlHSUZmOVZ2WTAtakxnM3cwYWk2RXVHdlFDZ3YyaTYtTHdfbFRHSW9VTm9UYUtDMkZlX1I1eXFFWC1fc2RaelBvUnBvSFFpSmRCaHJ5TlVVVTBkM01KaGh2V0NRUjFXaE02a1J6NTZ2ak0tbFlueWpCSi10U2lfb2R5eFJHQXh0WVR2ZlVIZFJBMUdtMmg1VXNSeDBCTEFRUFpMYXVGZTFSSVdja3BZWGVwUHZmR25kNGpOd24tZFVCc2xiTHlmV1ZsYmJuOWtKQm52OEdrY05hMG5haUx3S2kyaUQ2ZklwLUpMMUFHY3BpSWc?oc=5",
-     "source": "TradingKey",
-     "date": "2026-12-17T19:06:00+00:00"
-    },
-    {
-     "title": "Tech stock sentiment sinks to dot-com crash levels | 2026-12-17 | Investing News",
-     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQV3VFdFpGdE00blFFZlBOLW9uWFlmdldlbXJsdm1DQlA2Q2szU0M2RDZzWmxDNXJnVG5KYzhxM0ZOM1ctbjlJVDVoNzBBUTRTM3RkdEUtOTB1SmotMnVKUWpsR1JUbHlaOUk1YkwyV2tHcW8wTTJfQlNLSHFodVMwcklKbl9NVjhHNUhNdTRsSmxrcFZWQ1hkaWNUaDExUDVzOEhKRTI3NFc?oc=5",
-     "source": "Stockhouse",
-     "date": "2026-12-17T16:49:32+00:00"
     }
    ]
   },
@@ -4986,57 +4956,57 @@
    "name": "Schweizer Börse",
    "news": [
     {
+     "title": "Optimismus in Zürich: SMI schlussendlich freundlich",
+     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPa2Q2T2l6cUI1cEQ2Y29TVnZGMWZCSURTSVUwN1Fsc3Nlb2RtOGVuX2l5MnhkS3hpU0lZV1dmSXVEeDR0amlOU0xqM18tZHBhSWZvTVdjWWVSdXFuYjB2Z2dHTnZUSkIwVjJtY0RqX3ZEeFpHdTh2SEdENmRoaVVMVkQ1SjF6ekVHMkNrR2FrcFh4ZGFJYXp6ZXFEa0NEYU1lS2xGSkptQ0M?oc=5",
+     "source": "finanzen.ch",
+     "date": "2026-12-18T16:58:12+00:00"
+    },
+    {
+     "title": "Aufschläge in Zürich: SMI schließt in der Gewinnzone",
+     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOZHB6N0RLZmlqbDN4NXNoNVJKNTdmYUZHMHloZGc5Y2dSQkJWd0NCcnJXMVRIT0tWdG9IS0R2UXk1Tkx6Y3BtWXUtNXI3a3EyN0VzcFFhLXdWejV6RERIU2l6YTZZOW5sTFhaam8wU2F4SHVyZ1J5Uk5uYkZYWWNSb240WGhLYUdyNmhyc1FIaFRJbVNxVmxNbEtiT0NwT2hoS2tGWDVtYjU?oc=5",
+     "source": "Finanzen.net",
+     "date": "2026-12-18T16:57:41+00:00"
+    },
+    {
      "title": "Freitagshandel in Zürich: SMI steigt am Freitagmittag",
      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPc2g5ci1yRGFONUJtSXFJMlMyMDE2NzJVTWR4SEZuNVNvUW9qYXU0aFVEOHF2RzlJekVBU2VWTUJ4ekRPbzZpSm55TkRsU2xTLWZLbE1ZTGpuZG1mSTZabHNGcVRFQktMa09vYVpodEFYbUR0YnhYTWw2QVZWb3gyWkladnY3Q2x1c3lxZ0pvV0JFaHFxMHFxOWdpRUhXRC1mMnNKcm9PRUtCNXM?oc=5",
-     "source": "Finanzen.ch",
+     "source": "finanzen.ch",
      "date": "2026-12-18T11:26:13+00:00"
-    },
-    {
-     "title": "SMI-Titel Richemont-Aktie: So viel Gewinn hätte eine Richemont-Investition von vor 5 Jahren eingebracht",
-     "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPWWFRZW5yQ2oxbXdMZDdmTXFDMUxpSHR3NDREOFF1ZWljYTNraW9fck1VR3ZYQy05dEJXaUhaUXhqS1pWX2xwcmlaWFBJR2JmdnpsWjQyaE85bW81VzhkUHo5a0N1aUtnLTdhdXNnMmkyRjJCekRRRlR3RENqNldFNVl3aTAzcHBoV1czaGgzaFpOSE96aVMtckhMNDRUZ3llT0pPRG1jUTN3Rk02dGRBc3YtV3RjYUMtWnFKNmxxcE4zVjIzZzhfcWNGUnlwYnIwWnVLRHhsdk1aa19WWlV0R2RfQ2RoU1gzMGc?oc=5",
-     "source": "Finanzen.net",
-     "date": "2026-12-18T09:28:51+00:00"
-    },
-    {
-     "title": "SMI-Titel Sika-Aktie: So viel Verlust hätte ein Sika-Investment von vor 3 Jahren eingebracht",
-     "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNVGtkUmVfcXVzd3dVczBNOUFCdFBLdHFCSWcxV3ZqY1RjTmRGNUxqTXNuNFR3OEZ3X1Nub1p3WFNKR0R0SE5GQnQzTFNaeFowb1hMZFFSVmt6RW9jejQ5ZFJZSUt1dmV2dlctb2ZLMWFSYWJmUkJpb1dtRHF4TDhob3RzQWtJaFJzMkhHVGh3S1ptMHdsTnpybFRXLWc0QWl3VFZNTkRBUVBGcmplVFJneC1SWjhsZFpNV1FtRkxhNEpaQlFJZ3M4eTFiZ0lRYW1hblhYRTdjbkZIYlk?oc=5",
-     "source": "Finanzen.net",
-     "date": "2026-12-18T09:00:45+00:00"
-    },
-    {
-     "title": "SMI-Titel Swiss Life-Aktie: So viel Gewinn hätte ein Investment in Swiss Life von vor 5 Jahren abgeworfen",
-     "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOUWcyeFRycVNDUEtKQnRJUEJvOV9tNVRFWjh4enBGdEEzTjg1eU94YWxRU3R3a08xSVdPSmEtUmtaZnpPckVlQWtuSjFrdFppaTdpdkNuaVN6cXZUOVRXbzVRRDI1c1F3QkFkX0ZkSEItN1F3YmtBWUNfVlhrdnNBSWhuY0FVZlh2eFY2XzJob18teDEzU2hxWXM1dk5VTWdwUjZzVlBXdUE1cU5GM0xHSmdoMmRIQ3Y4eTF3OExxWTlsY21LNzJ6eS0yR1UtbGNUdVRTWkhEd01MSFJxY3FPQ1hOdEJFeHpQTGRINg?oc=5",
-     "source": "Finanzen.net",
-     "date": "2026-12-18T09:00:45+00:00"
     },
     {
      "title": "SMI-Titel ABB (Asea Brown Boveri)-Aktie: So viel Gewinn hätte ein Investment in ABB (Asea Brown Boveri) von vor 5 Jahren eingefahren",
      "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxOR3hLTGN1aUhpZm9JOHdYNndtWG81SVNKeFZad1FzcnpyWlFxTVMtVXBkWmQtM3FNQk1zblo0c0xSYXlsUFpBQTd3eHBaMFNIOFQtOUVMN2xjWWFXNDlQU2liUzkwNk9XU3VFdTZfX0NQY2dha1FqZ1k4Y0R5enZzaER4VEFRdjR0dWJDUnBaQVI5YS1FcmJFNm5NeEhRZFY1OWEzQ0xuWEEtQXlIVlZtODVMNmVFc3Yzc3NNeG96Y1RGMjlmT2RYa1EySjJDWUxJOUtDWWV5NkVBTGZ5cXByRjRIYy1aMnlXdXEzYWlqdVZtZ285bk1tUzk3bWNGOFlvYXdjc1NDMHFLazQ?oc=5",
      "source": "Finanzen.net",
-     "date": "2026-12-18T09:00:45+00:00"
+     "date": "2026-12-18T11:02:09+00:00"
     },
     {
-     "title": "Börse Zürich in Grün: SMI zeigt sich zum Start des Freitagshandels fester",
-     "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOdmd1N0laNi0xYXhLeHJZYjZnUVRqZ29fcVNRTTNITWZkVkZtYUpuS2JKQ29iX25vVXZnTm9uZVkyWVRLTXE2UXYyXzNUaWU3N1BHWkNibDBqTUtaSGZuLXJVS3B5cmFRcmItdlJvQkRTX1lMUi1tNWV3RGlaNjhCZXBYckZwTDBId3lJYTBYT1JaYzRXNjFRUnFDMzNZMFJGaTBNVkNnZ2FYTllucjZ4c0Y1WlFKRTd2Zm5vM3lHWGYxaUo0?oc=5",
+     "title": "SMI-Titel Swiss Life-Aktie: So viel Gewinn hätte ein Investment in Swiss Life von vor 5 Jahren abgeworfen",
+     "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOUWcyeFRycVNDUEtKQnRJUEJvOV9tNVRFWjh4enBGdEEzTjg1eU94YWxRU3R3a08xSVdPSmEtUmtaZnpPckVlQWtuSjFrdFppaTdpdkNuaVN6cXZUOVRXbzVRRDI1c1F3QkFkX0ZkSEItN1F3YmtBWUNfVlhrdnNBSWhuY0FVZlh2eFY2XzJob18teDEzU2hxWXM1dk5VTWdwUjZzVlBXdUE1cU5GM0xHSmdoMmRIQ3Y4eTF3OExxWTlsY21LNzJ6eS0yR1UtbGNUdVRTWkhEd01MSFJxY3FPQ1hOdEJFeHpQTGRINg?oc=5",
      "source": "Finanzen.net",
-     "date": "2026-12-18T08:30:14+00:00"
+     "date": "2026-12-18T10:52:08+00:00"
+    },
+    {
+     "title": "SMI-Titel Sika-Aktie: So viel Verlust hätte ein Sika-Investment von vor 3 Jahren eingebracht",
+     "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNVGtkUmVfcXVzd3dVczBNOUFCdFBLdHFCSWcxV3ZqY1RjTmRGNUxqTXNuNFR3OEZ3X1Nub1p3WFNKR0R0SE5GQnQzTFNaeFowb1hMZFFSVmt6RW9jejQ5ZFJZSUt1dmV2dlctb2ZLMWFSYWJmUkJpb1dtRHF4TDhob3RzQWtJaFJzMkhHVGh3S1ptMHdsTnpybFRXLWc0QWl3VFZNTkRBUVBGcmplVFJneC1SWjhsZFpNV1FtRkxhNEpaQlFJZ3M4eTFiZ0lRYW1hblhYRTdjbkZIYlk?oc=5",
+     "source": "Finanzen.net",
+     "date": "2026-12-18T09:39:11+00:00"
     }
    ]
   }
  ],
  "extra": {
   "^VIX": {
-   "price": 20.7,
+   "price": 18.03,
    "currency": "USD",
    "longName": "CBOE Volatility Index",
-   "d1": 1.57,
-   "w1": -10.97,
-   "m1": -15.72,
-   "m3": 39.77,
-   "ytd": 38.46,
-   "y1": 22.7,
-   "fromHigh": -42.32,
-   "vsMa200": 9.79,
+   "d1": -11.53,
+   "w1": -22.45,
+   "m1": -26.59,
+   "m3": 21.74,
+   "ytd": 20.6,
+   "y1": 6.88,
+   "fromHigh": -49.76,
+   "vsMa200": -4.3,
    "spark": [
     16.87,
     13.47,
@@ -5102,102 +5072,102 @@
     21.67,
     26.23,
     23.77,
-    20.7
+    18.03
    ],
-   "asOf": "2026-12-18T12:19:01+00:00"
+   "asOf": "2026-12-18T17:02:31+00:00"
   },
   "^TNX": {
-   "price": 4.971,
+   "price": 4.983,
    "currency": "USD",
    "longName": "CBOE Interest Rate 10 Year T Note",
-   "d1": 1.55,
-   "w1": 0.85,
-   "m1": -2.59,
-   "m3": 0.49,
-   "ytd": 19.41,
-   "y1": 19.75,
-   "fromHigh": -6.4,
-   "vsMa200": 6.19,
+   "d1": 0.24,
+   "w1": 2.05,
+   "m1": -1.64,
+   "m3": -0.3,
+   "ytd": 19.7,
+   "y1": 21.06,
+   "fromHigh": -6.18,
+   "vsMa200": 6.35,
    "spark": [
-    4.151,
-    4.169,
-    4.13,
-    4.179,
-    4.187,
-    4.231,
-    4.239,
-    4.227,
-    4.275,
-    4.147,
-    4.052,
-    4.029,
-    3.962,
-    4.146,
-    4.208,
-    4.202,
-    4.334,
-    4.44,
-    4.313,
-    4.293,
-    4.282,
-    4.292,
-    4.336,
-    4.378,
+    4.116,
+    4.136,
+    4.163,
+    4.138,
+    4.171,
+    4.295,
+    4.213,
+    4.241,
+    4.21,
+    4.172,
+    4.079,
+    4.033,
+    4.048,
+    4.133,
+    4.273,
+    4.259,
     4.392,
+    4.342,
+    4.335,
+    4.317,
+    4.309,
+    4.294,
+    4.354,
+    4.446,
+    4.364,
+    4.461,
+    4.572,
     4.481,
-    4.667,
-    4.493,
+    4.455,
+    4.552,
+    4.487,
+    4.451,
+    4.392,
     4.475,
-    4.536,
-    4.463,
-    4.463,
-    4.402,
-    4.418,
-    4.529,
-    4.609,
-    4.541,
-    4.703,
-    4.622,
-    4.627,
-    4.699,
-    4.696,
-    4.696,
-    4.664,
+    4.569,
+    4.585,
+    4.598,
+    4.679,
+    4.663,
+    4.617,
+    4.684,
+    4.724,
+    4.738,
+    4.672,
     4.796,
-    4.806,
-    4.961,
-    4.998,
-    5.162,
-    5.293,
-    5.269,
-    5.24,
-    5.098,
-    4.953,
-    5.045,
-    4.952,
-    4.864,
-    5.154,
-    5.052,
-    4.848,
+    4.837,
+    4.996,
+    4.963,
+    5.184,
+    5.237,
+    5.277,
+    5.217,
+    5.136,
+    4.988,
+    4.989,
+    4.894,
+    4.983,
+    5.121,
+    4.912,
+    4.936,
     5.076,
-    5.004,
-    4.859,
-    4.971
+    4.937,
+    4.839,
+    4.983
    ],
-   "asOf": "2026-12-17T19:59:55+00:00"
+   "asOf": "2026-12-18T17:02:24+00:00"
   },
   "SMH": {
-   "price": 468.28,
+   "price": 467.84,
    "currency": "USD",
    "longName": "VanEck Semiconductor ETF",
-   "d1": 8.33,
-   "w1": 13.25,
-   "m1": 1.78,
-   "m3": -16.47,
-   "ytd": 30.03,
-   "y1": 34.85,
-   "fromHigh": -29.99,
-   "vsMa200": -11.27,
+   "d1": -0.09,
+   "w1": 9.56,
+   "m1": 1.81,
+   "m3": -18.35,
+   "ytd": 29.91,
+   "y1": 34.73,
+   "fromHigh": -30.06,
+   "vsMa200": -11.42,
    "spark": [
     347.25,
     364.17,
@@ -5262,9 +5232,9 @@
     469.17,
     435.76,
     409.58,
-    468.28
+    467.84
    ],
-   "asOf": "2026-12-17T21:00:00+00:00"
+   "asOf": "2026-12-18T17:17:33+00:00"
   }
  }
 }
