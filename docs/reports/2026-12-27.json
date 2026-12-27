@@ -1,0 +1,65 @@
+{
+  "date": "2026-12-27",
+  "title": "S&P stuft Nvidia herab, Inflation bleibt hoch, Aktien steigen trotzdem",
+  "summary": "Die Ratingagentur S&P hat Nvidia wegen der Garantien für KI-Rechenzentren um eine Stufe herabgestuft. Die Inflation lag mit einer Kernrate von 3,4 % weiter hoch, trotzdem legten die Märkte in der Weihnachtswoche zu. Die wichtigste Erkenntnis: Der Chip-Lieferant wird zum Geldgeber seiner Kunden, und das macht ihn verwundbarer.",
+  "stimmung": "gelb",
+  "stimmung_text": "Märkte freundlich, aber Kredit- und Zinsrisiken wachsen im Hintergrund",
+  "themen": [
+    {
+      "titel": "S&P senkt Nvidias Kreditnote",
+      "text": "S&P hat Nvidia von AA auf AA- gesenkt, der Ausblick ist negativ. Grund sind Garantien über bis zu 118 Milliarden USD für Kunden, davon bis zu 105 Milliarden USD für ein Rechenzentrum in Ohio, in dem OpenAI Mieter ist. Bisher musste Nvidia nichts auszahlen, und die Ohio-Garantie greift erst in einigen Jahren. Die Note bleibt sehr gut, aber der Lieferant trägt jetzt Risiken seiner Kunden.",
+      "bauer": ["OpenAI und SB Energy (Ohio-Campus)", "Nvidia (als Garantiegeber)"],
+      "profiteure": ["Hersteller von Strom- und Netztechnik", "Spätere Mieter günstiger Rechenleistung"],
+      "quellen": [
+        { "titel": "Fortune: S&P downgrades Nvidia credit rating over $118 billion AI guarantees", "url": "https://fortune.com/2026/12/24/sp-downgrades-nvidia-credit-rating-118-billion-ai-guarantees/" },
+        { "titel": "InvestingLive: S&P cuts Nvidia's credit rating, why it matters for $118 billion of AI guarantees", "url": "https://investinglive.com/stocks/icymi-s-p-cuts-nvidia-s-credit-rating-why-it-matters-for-118-billion-of-ai-guarantees/" }
+      ]
+    },
+    {
+      "titel": "Inflation bleibt hoch, Fed-Erhöhung im Januar möglich",
+      "text": "Die Kerninflation (ohne Essen und Energie) stieg im November auf 3,4 % und damit auf ein Dreijahreshoch. Laut Marktberichten bleibt eine weitere Zinserhöhung der Fed im Januar im Spiel. Die Aktienmärkte schlossen am Tag der Zahlen trotzdem höher. Der nächste Inflationsbericht erscheint am 28. Januar 2027.",
+      "bauer": ["US-Notenbank Fed (Zinspolitik)"],
+      "profiteure": ["Sparer mit hohen Zinsen", "Firmen mit eigener Finanzkraft"],
+      "quellen": [
+        { "titel": "InvestingLive: US November core PCE price index 3.4% y/y", "url": "https://investinglive.com/news/us-november-core-pce-price-index-3-4-y-y-vs-3-4-expected/" },
+        { "titel": "InvestmentNews: Latest PCE data show inflation still far above target", "url": "https://investmentnews.com/equities/latest-pce-data-show-inflation-still-elevated-as-2026-draws-to-a-close/269592" }
+      ]
+    },
+    {
+      "titel": "Strom bleibt der Engpass",
+      "text": "Der US-Netzbetreiber PJM warnt weiter vor möglichen kontrollierten Ausfällen ab Sommer 2027, vor allem im Raum Washington D.C. Fast der ganze Anstieg der erwarteten Spitzennachfrage geht auf Rechenzentren zurück. PJM will neue Grosskunden im Notfall abschalten dürfen. Ob das genehmigt wird, ist noch offen.",
+      "bauer": ["Rechenzentrums-Betreiber", "Netzbetreiber PJM"],
+      "profiteure": ["Netz- und Kraftwerksausrüster", "Anbieter von Eigenstrom und Notstrom"],
+      "quellen": [
+        { "titel": "TechRadar: US power grid giant warns of mid-2027 blackouts over AI demand", "url": "https://techradar.com/ai-platforms-assistants/us-power-grid-giant-warns-of-mid-2027-blackouts-over-ai-demand-controlled-customer-outages-could-hit-washington-dc-region-without-urgent-action" },
+        { "titel": "T&D World: PJM warns load shedding risks from data centers could emerge in 2027", "url": "https://www.tdworld.com/policy/news/55426460/reliability-crossroads-pjm-warns-load-shedding-risks-from-data-centers-could-emerge-in-2027-13-state-ferc-complaint-seeks-grid-control" }
+      ]
+    }
+  ],
+  "warnzeichen": [
+    { "name": "Überkapazität (GPU-Mietpreise)", "status": "gelb", "text": "Laut einer Meldung sank der Mietpreis für die Nvidia-H100 über Nacht um rund 10 %. Das ist eine einzelne Zahl aus einer Nebenquelle, aber sie ist einen Blick wert." },
+    { "name": "Schulden für Rechenzentren", "status": "rot", "text": "Der Kredit-Stress-Indikator im Brief steht bei -55 %. Oracle liegt rund 52 % unter dem Hoch, CoreWeave rund 59 %." },
+    { "name": "Investitionen vs. KI-Umsätze", "status": "gelb", "text": "Banken rechnen für 2027 mit sehr hohen Ausgaben der Tech-Riesen und einer Lücke beim freien Geldfluss von rund 930 Milliarden USD bis 2028. Ob die Umsätze mithalten, ist offen." },
+    { "name": "Kreisgeschäfte", "status": "rot", "text": "Nvidia garantiert bis zu 118 Milliarden USD für Kunden, und S&P senkte deswegen die Note. Das ist das deutlichste Kreisgeschäft-Signal bisher." },
+    { "name": "Zinsen & Geldpolitik", "status": "rot", "text": "Die 10-jährige US-Rendite liegt bei rund 5 %, die Kerninflation bei 3,4 %. Eine weitere Fed-Erhöhung im Januar ist möglich." }
+  ],
+  "ideen": [
+    {
+      "titel": "Wer gut kapitalisiert ist, gewinnt bei Kreditstress",
+      "text": "Wenn Lieferanten Kunden finanzieren, trifft ein Rückschlag zuerst die Schwächeren. Hyperscaler mit eigenem Geldfluss könnten später Rechenleistung und Standorte günstig übernehmen, wie Google und Amazon nach dem Glasfaser-Boom. Gegenargument: Auch die Grossen geben 2027 sehr viel aus, und der freie Geldfluss schrumpft.",
+      "horizont": "2–5 Jahre",
+      "risiko": "mittel"
+    },
+    {
+      "titel": "Eigenstrom als Wettbewerbsvorteil",
+      "text": "Wenn Netze knapp werden, haben Rechenzentren mit eigener Stromquelle oder Notstrom einen Vorteil. Das stützt Ausrüster wie ABB, Siemens Energy oder Vertiv. Gegenargument: Vertiv liegt rund 51 % unter dem Hoch, vieles ist wohl schon im Preis, und Genehmigungen dauern.",
+      "horizont": "1–3 Jahre",
+      "risiko": "mittel"
+    }
+  ],
+  "andere_richtungen": [
+    { "titel": "Hohe Inflation und Zinsen", "text": "Kerninflation von 3,4 % und Renditen um 5 % belasten Bewertungen. Der Dollar legte im Monat rund 2,5 % gegenüber dem Franken zu, was Anlegern in CHF bei US-Anlagen Rendite kostet." },
+    { "titel": "Defensive Werte stabil", "text": "Gesundheit und Basiskonsum stiegen diese Woche leicht (Gesundheits-ETF +2,5 %, Roche +4,4 %). Zurich Insurance und Roche liegen nahe ihren Höchstständen, Nestlé bleibt schwach." }
+  ],
+  "fuer_dich": "Es gibt keinen Grund, den 60/40-Sparplan zu ändern. Die Herabstufung zeigt, dass Kredit und Kreisgeschäfte im KI-Bereich ernst genommen werden, aber Nvidia bleibt finanziell sehr stark. Weiter monatlich sparen und nicht auf Schlagzeilen reagieren."
+}
